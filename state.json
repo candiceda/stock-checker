@@ -358,10 +358,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1796891333.0265434,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -376,7 +372,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998273,
+ "full_scan_slot": 998274,
  "last_checked": {
   "Austins": 1796893318.3801322,
   "Hobbycraft": 1796893318.3798687,
@@ -7892,5 +7888,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1796893405.2286685
+ "saved_at": 1796893490.5778735
 }
