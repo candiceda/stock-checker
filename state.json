@@ -1,4 +1,5 @@
 {
+ "announced": {},
  "baselined": [
   "Bigjigs Toys",
   "Jadlam Toys",
@@ -104,6 +105,7 @@
    "lava-squish-n-flow-glow-in-the-dark-stress-relief-sensory-fidget-toy-lava-lamp-for-stress-relief",
    "needoh-advent-calendar-2026",
    "needoh-dohnut-jelly-squeeze-fidget-toy-for-kids-adults-non-toxic-stress-relief-sensory-fun-donut-themed-with-removable-frosting-assorted-colours",
+   "needoh-gumdrop",
    "needoh-hot-shots-football-squishy-perfect-for-stress-relief",
    "needoh-jelly-squish-stretchy-jellyfish-toy-with-glitter-filling-sensory-toys",
    "needoh-marbleez-fidget-toy-the-marvellous-mellow-marble-squeeze-fidget-toy-safe-non-toxic-dough-like-material-5-random-colour-variations",
@@ -144,6 +146,8 @@
    "coming-soon-needoh-nice-cream-cone",
    "coming-soon-needoh-nice-sicle",
    "coming-soon-needoh-squeezza-pizza",
+   "needoh-dream-drop",
+   "needoh-gum-drop",
    "needoh-nice-cube",
    "needoh-nice-cube-glitter-glow",
    "needoh-nice-cube-swirl",
@@ -227,7 +231,6 @@
   "Learning Space": [],
   "Maple Gifts": [
    "bigjigs-fuzz-ball-needoh-copy",
-   "bigjigs-needoh-colour-changing-ball",
    "bigjigs-toys-needoh-candy-swirl-nice-cube",
    "bigjigs-toys-needoh-colour-changing-cube",
    "bigjigs-toys-needoh-glitter-and-glow-nice-cube",
@@ -237,6 +240,7 @@
   ],
   "My Small World Toy Shop": [
    "lava-squish-flow",
+   "needoh-colour-change-cube",
    "speks-tree-gump"
   ],
   "Paper Tiger": [
@@ -250,10 +254,17 @@
    "scrunchems-marshmallow-squishy",
    "speks-tree-gump-24-units-with-display-christmas-the-memory-gel-stress-ball-sensory-fidget"
   ],
-  "Science Museum Shop": [],
+  "Science Museum Shop": [
+   "needoh-niceberg"
+  ],
   "Scribbler": [
-   "needoh-advent-calendar-2026",
-   "sploot-splat-needoh"
+   "nee-doh-snow-crunch-stress-ball-rt6245",
+   "needoh-candy-swirl-nice-cube",
+   "needoh-mello-mallo-rt9818",
+   "needoh-nice-cube-stress-ball",
+   "super-needoh-fuzz-ball",
+   "teenie-needoh-cool-cats",
+   "teenie-needoh-fuzz-ball"
   ],
   "Simply Toys": [],
   "So Realistic": [],
@@ -275,6 +286,7 @@
    "speks-tree-gump-christmas-memory-gel-stress-ball"
   ],
   "The Fidget Works": [
+   "needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget",
    "needoh-sploot-splat",
    "scrunchems-marshmallow-squishy"
   ],
@@ -318,6 +330,7 @@
   "Isaac's Treasures": 1795763365.0403218,
   "John Lewis": 1793217833.1281118,
   "Plush Paradise": 1795717479.5564604,
+  "Toy-Box Hampshire": 1796870438.6679862,
   "Urban Outfitters": 1795147008.0496962
  },
  "failures": {
@@ -334,17 +347,17 @@
    "since": 1793206714.6797936,
    "warned": true
   },
+  "Isaac's Treasures": {
+   "since": 1796870438.6665847,
+   "warned": false
+  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
   },
-  "Jukupop": {
-   "since": 1796484081.1113062,
-   "warned": false
-  },
   "Toy-Box Hampshire": {
    "since": 1796484082.755796,
-   "warned": false
+   "warned": true
   },
   "Urban Outfitters": {
    "since": 1795135986.262788,
@@ -352,13 +365,44 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998046,
+ "full_scan_slot": 998261,
  "last_checked": {
-  "Austins": 1796484084.7917514,
-  "Hobbycraft": 1796484084.6684773,
-  "John Lewis": 1796484084.668466,
-  "Toytown": 1796484081.6114929,
-  "Urban Outfitters": 1796484082.6313145
+  "Austins": 1796870438.797243,
+  "Hobbycraft": 1796870438.7969434,
+  "John Lewis": 1796870438.7969284,
+  "Toytown": 1796870438.6666145,
+  "Urban Outfitters": 1796870438.66775
+ },
+ "oos_since": {
+  "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
+  "JKDIRECT|needoh-candy-swirl-bundle": 1796870438.7968795,
+  "JKDIRECT|needoh-gum-drop": 1796870438.7967963,
+  "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
+  "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
+  "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": 1796870438.7970104
+ },
+ "opt_gone": {
+  "Fidget Fables|scrunchems-marshmallow-squishy": {
+   "54131076170068": 1796870438.6671174
+  },
+  "JKDIRECT|needoh-candy-swirl-bundle": {
+   "55435957403975": 1796870438.7968795
+  },
+  "JKDIRECT|needoh-gum-drop": {
+   "55506058379591": 1796870438.7967963,
+   "55546852802887": 1796870438.7967963
+  },
+  "JKDIRECT|needoh-nice-cube-blue": {
+   "55700378386759": 1796870438.796852,
+   "55700378419527": 1796870438.796852,
+   "55700378452295": 1796870438.796852
+  },
+  "JKDIRECT|world-s-smallest-needoh": {
+   "55817118187847": 1796870438.796866
+  },
+  "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": {
+   "55704737350016": 1796870438.7970104
+  }
  },
  "products": {
   "Ali's Sensory Boxes|bundleteenie-needoh-singles-teenie": {
@@ -1716,6 +1760,13 @@
    "title": "NeeDoh Dohnut",
    "url": "https://fantasticfidgetsuk.com/products/needoh-dohnut-jelly-squeeze-fidget-toy-for-kids-adults-non-toxic-stress-relief-sensory-fun-donut-themed-with-removable-frosting-assorted-colours"
   },
+  "Fantastic Fidgets UK|needoh-gumdrop": {
+   "available": false,
+   "options": {},
+   "price": "£7.99",
+   "title": "NeeDoh Gumdrop",
+   "url": "https://fantasticfidgetsuk.com/products/needoh-gumdrop"
+  },
   "Fantastic Fidgets UK|needoh-hot-shots-football-squishy-perfect-for-stress-relief": {
    "available": false,
    "options": {},
@@ -2074,11 +2125,8 @@
    "url": "https://fidgetfables.com/products/needoh-teenie-nice-ice-baby-4-pack"
   },
   "Fidget Fables|scrunchems-marshmallow-squishy": {
-   "available": true,
-   "checkout": "https://fidgetfables.com/cart/54131076170068:1",
-   "options": {
-    "54131076170068": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£7.00",
    "title": "Scrunchems Marshmallow Squishy",
    "url": "https://fidgetfables.com/products/scrunchems-marshmallow-squishy"
@@ -2250,6 +2298,20 @@
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-candy-swirl-nice-cube"
   },
+  "Funky Fidgets|needoh-dream-drop": {
+   "available": false,
+   "options": {},
+   "price": "£11.00",
+   "title": "NeeDoh Dream Drop",
+   "url": "https://funkyfidgetsshop.co.uk/products/needoh-dream-drop"
+  },
+  "Funky Fidgets|needoh-gum-drop": {
+   "available": false,
+   "options": {},
+   "price": "£11.00",
+   "title": "NeeDoh Gum Drop",
+   "url": "https://funkyfidgetsshop.co.uk/products/needoh-gum-drop"
+  },
   "Funky Fidgets|needoh-nice-cube": {
    "available": false,
    "options": {},
@@ -2344,14 +2406,14 @@
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": {
    "available": false,
    "options": {},
-   "price": "£20.00",
+   "price": "£19.00",
    "title": "NeeDoh Dream Drop Sparkle Fidget Toy",
    "url": "https://www.funkytoystore.com/products/needoh-dream-drop-sparkle-fidget-toy"
   },
   "Funkytoystore|needoh-glitter-and-glow-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£20.00",
+   "price": "£22.00",
    "title": "NeeDoh Glitter and Glow Nice Cube",
    "url": "https://www.funkytoystore.com/products/needoh-glitter-and-glow-nice-cube"
   },
@@ -2400,7 +2462,7 @@
   "Funkytoystore|needoh-super-fuzzball-velvet-squeeze-large-soft-cloud-squishy-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£43.00",
+   "price": "£42.00",
    "title": "NeeDoh Super Fuzzball Velvet Squeeze Large Soft-Cloud Squishy Stress Ball",
    "url": "https://www.funkytoystore.com/products/needoh-super-fuzzball-velvet-squeeze-large-soft-cloud-squishy-stress-ball"
   },
@@ -2414,7 +2476,7 @@
   "Funkytoystore|needoh-teenie-swirl-fidget-toy-4-pack": {
    "available": false,
    "options": {},
-   "price": "£22.00",
+   "price": "£24.00",
    "title": "NeeDoh Teenie Swirl Fidget Toy 4 Pack",
    "url": "https://www.funkytoystore.com/products/needoh-teenie-swirl-fidget-toy-4-pack"
   },
@@ -2487,14 +2549,14 @@
   "Giftology|stress-ball-nice-icle-ice-lolly-individual-multi-needoh": {
    "available": false,
    "options": {},
-   "price": "£23.00",
+   "price": "£22.00",
    "title": "Stress Ball: Nice-icle Ice Lolly Individual - Multi - Needoh",
    "url": "https://giftology-uk.com/products/stress-ball-nice-icle-ice-lolly-individual-multi-needoh"
   },
   "Giftology|stress-ball-peace-o-cake-toy-individual-multi-needoh": {
    "available": false,
    "options": {},
-   "price": "£20.00",
+   "price": "£22.00",
    "title": "Stress Ball: Peace O' Cake Toy Individual - Multi - Needoh",
    "url": "https://giftology-uk.com/products/stress-ball-peace-o-cake-toy-individual-multi-needoh"
   },
@@ -3800,11 +3862,8 @@
    "url": "https://jkdirectstore.com/products/needoh-candy-cane"
   },
   "JKDIRECT|needoh-candy-swirl-bundle": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55435957403975:1",
-   "options": {
-    "55435957403975": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£20.00",
    "title": "NeeDoh Candy Swirl Bundle",
    "url": "https://jkdirectstore.com/products/needoh-candy-swirl-bundle"
@@ -3863,10 +3922,13 @@
    "url": "https://jkdirectstore.com/products/needoh-colour-change-bundle-6-items"
   },
   "JKDIRECT|needoh-colour-change-cube-random-colour": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56070223495495:1",
+   "options": {
+    "56070223495495": "Default Title"
+   },
    "price": "£23.00",
-   "title": "NeeDoh Colour Change CUBE! - Random Colour",
+   "title": "NeeDoh Colour Change CUBE! - Random Colour - Pre Order Ships 14/12",
    "url": "https://jkdirectstore.com/products/needoh-colour-change-cube-random-colour"
   },
   "JKDIRECT|needoh-colour-change-random-colour": {
@@ -3905,9 +3967,11 @@
   },
   "JKDIRECT|needoh-dream-drop": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55500523635015:1",
+   "checkout": "https://jkdirectstore.com/cart/55500523602247:1",
    "options": {
-    "55500523635015": "Blue"
+    "55500523602247": "Pink",
+    "55500523635015": "Blue",
+    "55500523667783": "Purple"
    },
    "price": "£27.00",
    "title": "NeeDoh Dream Drop",
@@ -3924,7 +3988,10 @@
    "available": true,
    "checkout": "https://jkdirectstore.com/cart/55435987517767:1",
    "options": {
-    "55435987517767": "Blue"
+    "55435987517767": "Blue",
+    "55435987550535": "Pink",
+    "55435987583303": "Orange",
+    "55435987648839": "Purple"
    },
    "price": "£30.00",
    "title": "NeeDoh Fuzzball (All Variants) w/ Sticker Sheet",
@@ -3949,15 +4016,15 @@
   "JKDIRECT|needoh-galactic-glow-dream-drops-us-exclusive": {
    "available": false,
    "options": {},
-   "price": "£53.00",
+   "price": "£54.00",
    "title": "NeeDoh Galactic Glow Dream Drops - US Exclusive",
    "url": "https://jkdirectstore.com/products/needoh-galactic-glow-dream-drops-us-exclusive"
   },
   "JKDIRECT|needoh-gobs-of-globs-18-teenie-groovy-globs": {
    "available": false,
    "options": {},
-   "price": "£60.00",
-   "title": "NeeDoh Gobs Of Globs 18 Teenie Groovy Globs",
+   "price": "£67.00",
+   "title": "NeeDoh Gobs Of Globs 18 Teenie Groovy Globs - 18 NEEDOHS IN 1!",
    "url": "https://jkdirectstore.com/products/needoh-gobs-of-globs-18-teenie-groovy-globs"
   },
   "JKDIRECT|needoh-green-bundle-4-items-included": {
@@ -3982,12 +4049,8 @@
    "url": "https://jkdirectstore.com/products/needoh-groovy-the-glowman-rare-discontinued"
   },
   "JKDIRECT|needoh-gum-drop": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55506058379591:1",
-   "options": {
-    "55506058379591": "Blue",
-    "55546852802887": "Orange"
-   },
+   "available": false,
+   "options": {},
    "price": "£22.00",
    "title": "NeeDoh Gumdrop",
    "url": "https://jkdirectstore.com/products/needoh-gum-drop"
@@ -4005,7 +4068,7 @@
    "options": {
     "55505951162695": "Default Title"
    },
-   "price": "£166.00",
+   "price": "£167.00",
    "title": "NeeDoh Hot Shots Football - RARE DISCONTINUED",
    "url": "https://jkdirectstore.com/products/needoh-hot-shots-football-rare-discontinued"
   },
@@ -4067,8 +4130,11 @@
    "url": "https://jkdirectstore.com/products/needoh-mellow-mallow"
   },
   "JKDIRECT|needoh-nice-berg": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55436028576071:1",
+   "options": {
+    "55436028576071": "Default Title"
+   },
    "price": "£27.00",
    "title": "NeeDoh Nice Berg Blue",
    "url": "https://jkdirectstore.com/products/needoh-nice-berg"
@@ -4094,13 +4160,8 @@
    "url": "https://jkdirectstore.com/products/needoh-nice-cream-cone"
   },
   "JKDIRECT|needoh-nice-cube-blue": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55700378386759:1",
-   "options": {
-    "55700378386759": "Blue",
-    "55700378419527": "Pink",
-    "55700378452295": "Purple"
-   },
+   "available": false,
+   "options": {},
    "price": "£20.00",
    "title": "NeeDoh Nice Cube",
    "url": "https://jkdirectstore.com/products/needoh-nice-cube-blue"
@@ -4245,7 +4306,7 @@
    "options": {
     "55500721291591": "Pink"
    },
-   "price": "£53.00",
+   "price": "£54.00",
    "title": "NeeDoh Super Fuzzball",
    "url": "https://jkdirectstore.com/products/needoh-super-fuzzball"
   },
@@ -4433,11 +4494,8 @@
    "url": "https://jkdirectstore.com/products/untitled-30-oct-at-20-33"
   },
   "JKDIRECT|world-s-smallest-needoh": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55817118187847:1",
-   "options": {
-    "55817118187847": "Orange"
-   },
+   "available": false,
+   "options": {},
    "price": "£27.00",
    "title": "World’s Smallest NeeDoh",
    "url": "https://jkdirectstore.com/products/world-s-smallest-needoh"
@@ -4802,11 +4860,18 @@
    "title": "Halloween Sensory Bundles",
    "url": "https://jukupop.com/products/halloween-sensory-bundle"
   },
+  "Jukupop|jukupop-soft-squish-bundle-includes-needoh-jack-glow-lantern": {
+   "available": false,
+   "options": {},
+   "price": "£18.99",
+   "title": "JUKUPOP Soft Squish Bundle – Includes NeeDoh Jack-Glow Lantern",
+   "url": "https://jukupop.com/products/jukupop-soft-squish-bundle-includes-needoh-jack-glow-lantern"
+  },
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": {
    "available": false,
    "options": {},
-   "price": "£39.99",
-   "title": "JUKUPOP Stocking Filler Bundle – Includes NeeDoh & 4 More Sensory Toys",
+   "price": "£24.99",
+   "title": "JUKUPOP Stocking Filler Bundle - Includes NeeDoh – 4 Sensory Squishy Toys",
    "url": "https://jukupop.com/products/jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys"
   },
   "Jukupop|jukupop-sugar-filled-bundle-includes-needoh-4-more-sensory-toys-copy": {
@@ -4840,7 +4905,7 @@
   "Jukupop|needoh-colour-change-stress-ball-fidget-sensory-toy": {
    "available": false,
    "options": {},
-   "price": "£4.99",
+   "price": "£6.99",
    "title": "NeeDoh Colour Change STRESS BALL Fidget Sensory Toy",
    "url": "https://jukupop.com/products/needoh-colour-change-stress-ball-fidget-sensory-toy"
   },
@@ -4963,6 +5028,13 @@
    "title": "Needoh Sploot Splat Squishy Fidget Toy For Stress, Anxiety, ADHD & Autism",
    "url": "https://jukupop.com/products/needoh-sploot-splat-squishy-fidget-toy-for-stress-anxiety-adhd-autism"
   },
+  "Jukupop|needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy": {
+   "available": false,
+   "options": {},
+   "price": "£7.99",
+   "title": "NeeDoh Teenie Fuzz Ball (3 Pack)- Mini Fuzzy Sensory Toy",
+   "url": "https://jukupop.com/products/needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy"
+  },
   "Jukupop|needoh-teenie-fuzz-ball-multipack-sensory-fidget-toy": {
    "available": false,
    "options": {},
@@ -4983,6 +5055,48 @@
    "price": "£9.99",
    "title": "NeeDoh Teenie Swirl Multipack - Mini Squishy Stress Balls Sensory Toy Pack",
    "url": "https://jukupop.com/products/needoh-teenie-swirl-multipack-mini-stress-balls-sensory-toy-pack"
+  },
+  "Jukupop|needoh®-fuzz-ball-wild-cats": {
+   "available": false,
+   "options": {},
+   "price": "£7.99",
+   "title": "NeeDoh® Fuzz Ball Wild Cats",
+   "url": "https://jukupop.com/products/needoh®-fuzz-ball-wild-cats"
+  },
+  "Jukupop|needoh®-melt-my-heart-sensory-squishy-fidget-toy": {
+   "available": false,
+   "options": {},
+   "price": "£7.99",
+   "title": "NeeDoh® Melt My Heart – Sensory Squishy Fidget Toy",
+   "url": "https://jukupop.com/products/needoh®-melt-my-heart-sensory-squishy-fidget-toy"
+  },
+  "Jukupop|needoh®-nice-cream-cone-sensory-squishy-fidget-toy": {
+   "available": false,
+   "options": {},
+   "price": "£7.99",
+   "title": "NeeDoh® Nice Cream Cone – Sensory Squishy Fidget Toy",
+   "url": "https://jukupop.com/products/needoh®-nice-cream-cone-sensory-squishy-fidget-toy"
+  },
+  "Jukupop|needoh®-nice-sicle": {
+   "available": false,
+   "options": {},
+   "price": "£7.99",
+   "title": "NeeDoh® Nice-sicle",
+   "url": "https://jukupop.com/products/needoh®-nice-sicle"
+  },
+  "Jukupop|needoh®-peace-o-cake-sensory-squishy-fidget-toy": {
+   "available": false,
+   "options": {},
+   "price": "£7.99",
+   "title": "NeeDoh® Peace O’ Cake – Sensory Squishy Fidget Toy",
+   "url": "https://jukupop.com/products/needoh®-peace-o-cake-sensory-squishy-fidget-toy"
+  },
+  "Jukupop|needoh®-squeeza-pepperoni-pizza-sensory-squishy-toy": {
+   "available": false,
+   "options": {},
+   "price": "£7.99",
+   "title": "NeeDoh® Squeeza – Pepperoni Pizza Sensory Squishy Toy",
+   "url": "https://jukupop.com/products/needoh®-squeeza-pepperoni-pizza-sensory-squishy-toy"
   },
   "Jukupop|scrunchems-marshmallow-squishy": {
    "available": true,
@@ -5138,11 +5252,8 @@
    "url": "https://learningspace.co.uk/products/needoh-nice-cube-swirl-fidget-toy"
   },
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": {
-   "available": true,
-   "checkout": "https://learningspace.co.uk/cart/55704737350016:1",
-   "options": {
-    "55704737350016": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£12.99",
    "title": "NeeDoh Niceberg – Jumbo Ice Cube Fidget Toy",
    "url": "https://learningspace.co.uk/products/needoh-niceberg-jumbo-ice-cube-fidget-toy"
@@ -5307,6 +5418,13 @@
    "price": "£7.00",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://mysmallworld.co.uk/products/needoh-candy-swirl-nice-cube"
+  },
+  "My Small World Toy Shop|needoh-colour-change-cube": {
+   "available": false,
+   "options": {},
+   "price": "£6.00",
+   "title": "Needoh Colour Change Cube",
+   "url": "https://mysmallworld.co.uk/products/needoh-colour-change-cube"
   },
   "My Small World Toy Shop|needoh-colour-changing": {
    "available": false,
@@ -5910,7 +6028,7 @@
    "available": false,
    "options": {},
    "price": "£19.99",
-   "title": "Roskai Sensory Fidgets Bundle including 1 Random Needoh",
+   "title": "Roskai Sensory Squishy Fidgets Bundle including 1 Random Needoh",
    "url": "https://roskai.com/products/sensory-fidgets-bundle-including-1-random-needoh"
   },
   "Roskai|speks-tree-gump-24-units-with-display-christmas-the-memory-gel-stress-ball-sensory-fidget": {
@@ -5976,6 +6094,23 @@
    "title": "Teenie Singles Nice Ice Baby Needoh",
    "url": "https://roskai.com/products/teenie-singles-nice-ice-baby-needoh-assorted-colours"
   },
+  "Science Museum Shop|needoh-niceberg": {
+   "available": true,
+   "checkout": "https://shop.sciencemuseum.org.uk/cart/55310193951104:1",
+   "options": {
+    "55310193951104": "NA / NA"
+   },
+   "price": "£15.00",
+   "title": "NeeDoh Niceberg Large Cube - Super Solid Squish Sensory Toy",
+   "url": "https://shop.sciencemuseum.org.uk/products/needoh-niceberg"
+  },
+  "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
+   "available": false,
+   "options": {},
+   "price": "£7.97",
+   "title": "Needoh Snow Crunch Stress Ball",
+   "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
+  },
   "Scribbler|needoh-advent-calendar-2026": {
    "available": false,
    "options": {},
@@ -5986,9 +6121,23 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£9.57",
+   "price": "£9.30",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
+  },
+  "Scribbler|needoh-mello-mallo-rt9818": {
+   "available": false,
+   "options": {},
+   "price": "£7.97",
+   "title": "NeeDoh Mello Mallo",
+   "url": "https://www.scribbler.com/products/needoh-mello-mallo-rt9818"
+  },
+  "Scribbler|needoh-nice-cube-stress-ball": {
+   "available": false,
+   "options": {},
+   "price": "£9.30",
+   "title": "NeeDoh Nice Cube Stress Ball",
+   "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
   "Scribbler|sploot-splat-needoh": {
    "available": false,
@@ -5996,6 +6145,27 @@
    "price": "£10.59",
    "title": "Sploot Splat Needoh",
    "url": "https://www.scribbler.com/products/sploot-splat-needoh"
+  },
+  "Scribbler|super-needoh-fuzz-ball": {
+   "available": false,
+   "options": {},
+   "price": "£19.94",
+   "title": "Super Needoh Fuzz Ball",
+   "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
+  },
+  "Scribbler|teenie-needoh-cool-cats": {
+   "available": false,
+   "options": {},
+   "price": "£9.30",
+   "title": "Teenie Needoh Cool Cats",
+   "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
+  },
+  "Scribbler|teenie-needoh-fuzz-ball": {
+   "available": false,
+   "options": {},
+   "price": "£9.30",
+   "title": "Teenie Needoh Fuzz Ball",
+   "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
   "Simply Toys|new-tree-gump-christmas-order-by-1st-april-2026-the-memory-gel-stress-ball": {
    "available": false,
@@ -6007,8 +6177,8 @@
   "So Realistic|1729438089614625850": {
    "available": false,
    "options": {},
-   "price": "£12.00",
-   "title": "NeeDoh AUTHENTIC Original Nice Cube (please allow 7 days for delivery due to high demand)",
+   "price": "£14.00",
+   "title": "NeeDoh AUTHENTIC Original Nice Cube 1 RANDOM colour",
    "url": "https://sorealistic.co.uk/products/1729438089614625850"
   },
   "So Realistic|1729441321026096186": {
@@ -6231,7 +6401,7 @@
   "So Realistic|official-authentic-needoh-advent-calendar-2026": {
    "available": false,
    "options": {},
-   "price": "£53.00",
+   "price": "£54.00",
    "title": "Official Authentic NEEDOH Advent Calendar 2026",
    "url": "https://sorealistic.co.uk/products/official-authentic-needoh-advent-calendar-2026"
   },
@@ -6821,6 +6991,13 @@
    "title": "NeeDoh Advent Calendar 2026",
    "url": "https://thefidgetworks.co.uk/products/needoh-advent-calendar-2026"
   },
+  "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
+   "available": false,
+   "options": {},
+   "price": "£24.99",
+   "title": "NeeDoh Nice Berg",
+   "url": "https://thefidgetworks.co.uk/products/needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget"
+  },
   "The Fidget Works|needoh-sploot-splat": {
    "available": false,
    "options": {},
@@ -7298,7 +7475,7 @@
   "Tinker & Tot|nice-ice-baby-teenie-needoh-multi-pack": {
    "available": false,
    "options": {},
-   "price": "£11.00",
+   "price": "£12.00",
    "title": "Nice Ice Baby Teenie NeeDoh - Pack of 4",
    "url": "https://tinkerandtot.co.uk/products/nice-ice-baby-teenie-needoh-multi-pack"
   },
@@ -7522,7 +7699,7 @@
   "Toys4you|needoh-2026-christmas-advent-calendar-stress-ball-set": {
    "available": false,
    "options": {},
-   "price": "£102.00",
+   "price": "£103.00",
    "title": "Needoh 2026 Christmas Advent Calendar Stress Ball Set",
    "url": "https://www.toys4you.co.uk/products/needoh-2026-christmas-advent-calendar-stress-ball-set"
   },
@@ -7542,7 +7719,7 @@
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": {
    "available": false,
    "options": {},
-   "price": "£19.00",
+   "price": "£22.00",
    "title": "Schylling NeeDoh Gumdrop Squishy Fidget Toy",
    "url": "https://www.toys4you.co.uk/products/schylling-needoh-gumdrop-squishy-fidget-toy"
   },
@@ -7666,5 +7843,6 @@
    "title": "Niceberg NeeDoh Cube",
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
- }
+ },
+ "saved_at": 1796870438.9193
 }
