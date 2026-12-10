@@ -9,7 +9,8 @@
   "stock|JKDIRECT|needoh teenie groovy glob": 1796890841.3354213,
   "stock|JKDIRECT|needoh teenie ripples": 1796890116.5862699,
   "stock|JKDIRECT|needoh teenie swirl": 1796890467.5272722,
-  "stock|JKDIRECT|needoh teenie twirl the groovy glob": 1796889619.924575
+  "stock|JKDIRECT|needoh teenie twirl the groovy glob": 1796889619.924575,
+  "stock|The Fidget Works|needoh nice berg": 1796925867.62419
  },
  "baselined": [
   "Bigjigs Toys",
@@ -374,7 +375,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998291,
+ "full_scan_slot": 998292,
  "last_checked": {
   "Austins": 1796925717.2303522,
   "Hobbycraft": 1796925717.2301,
@@ -7051,8 +7052,11 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-advent-calendar-2026"
   },
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thefidgetworks.co.uk/cart/55588184326529:1",
+   "options": {
+    "55588184326529": "Default Title"
+   },
    "price": "£24.99",
    "title": "NeeDoh Nice Berg",
    "url": "https://thefidgetworks.co.uk/products/needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget"
