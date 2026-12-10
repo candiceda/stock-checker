@@ -357,6 +357,10 @@
    "since": 1793206714.6797936,
    "warned": true
   },
+  "Isaac's Treasures": {
+   "since": 1796932654.9332676,
+   "warned": false
+  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -373,11 +377,11 @@
  },
  "full_scan_slot": 998295,
  "last_checked": {
-  "Austins": 1796932172.641689,
-  "Hobbycraft": 1796932172.641365,
-  "John Lewis": 1796932172.6413548,
-  "Toytown": 1796932172.6396563,
-  "Urban Outfitters": 1796932172.6408634
+  "Austins": 1796932654.9352605,
+  "Hobbycraft": 1796932654.9348242,
+  "John Lewis": 1796932654.9347973,
+  "Toytown": 1796932654.9332993,
+  "Urban Outfitters": 1796932654.934247
  },
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
