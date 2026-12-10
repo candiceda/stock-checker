@@ -1,6 +1,8 @@
 {
  "announced": {
-  "stock|JKDIRECT|needoh teenie cool cube": 1796889492.5754278
+  "stock|JKDIRECT|needoh mini groovy jewel - random colour": 1796889619.9563994,
+  "stock|JKDIRECT|needoh teenie cool cube": 1796889492.5754278,
+  "stock|JKDIRECT|needoh teenie twirl the groovy glob": 1796889619.924575
  },
  "baselined": [
   "Bigjigs Toys",
@@ -378,6 +380,7 @@
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
   "JKDIRECT|needoh-candy-swirl-bundle": 1796870438.7968795,
+  "JKDIRECT|needoh-colour-change-cube-random-colour": 1796889619.924566,
   "JKDIRECT|needoh-gum-drop": 1796870438.7967963,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
@@ -389,6 +392,9 @@
   },
   "JKDIRECT|needoh-candy-swirl-bundle": {
    "55435957403975": 1796870438.7968795
+  },
+  "JKDIRECT|needoh-colour-change-cube-random-colour": {
+   "56070223495495": 1796889619.924566
   },
   "JKDIRECT|needoh-gum-drop": {
    "55506058379591": 1796870438.7967963,
@@ -3924,13 +3930,10 @@
    "url": "https://jkdirectstore.com/products/needoh-colour-change-bundle-6-items"
   },
   "JKDIRECT|needoh-colour-change-cube-random-colour": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/56070223495495:1",
-   "options": {
-    "56070223495495": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£23.00",
-   "title": "NeeDoh Colour Change CUBE! - Random Colour - Pre Order Ships 14/12",
+   "title": "NeeDoh Colour Change CUBE! - Random Colour",
    "url": "https://jkdirectstore.com/products/needoh-colour-change-cube-random-colour"
   },
   "JKDIRECT|needoh-colour-change-random-colour": {
@@ -4456,8 +4459,12 @@
    "url": "https://jkdirectstore.com/products/needoh-teenie-swirl"
   },
   "JKDIRECT|needoh-teenie-twirl-the-groovy-glob": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55651812901191:1",
+   "options": {
+    "55651812901191": "Green",
+    "55651812933959": "Yellow"
+   },
    "price": "£16.00",
    "title": "NeeDoh Teenie Twirl The Groovy Glob",
    "url": "https://jkdirectstore.com/products/needoh-teenie-twirl-the-groovy-glob"
@@ -4494,8 +4501,11 @@
    "url": "https://jkdirectstore.com/products/untitled-30-oct-at-15-03"
   },
   "JKDIRECT|untitled-30-oct-at-20-33": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55645745512775:1",
+   "options": {
+    "55645745512775": "Default Title"
+   },
    "price": "£31.00",
    "title": "NeeDoh Mini Groovy Jewel - Random Colour",
    "url": "https://jkdirectstore.com/products/untitled-30-oct-at-20-33"
@@ -7851,5 +7861,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1796889578.7609477
+ "saved_at": 1796889619.9864345
 }
