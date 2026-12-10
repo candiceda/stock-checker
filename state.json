@@ -1,9 +1,11 @@
 {
  "announced": {
+  "stock|JKDIRECT|needoh colour change cube! - random colour": 1796890467.431027,
   "stock|JKDIRECT|needoh mini groovy jewel - random colour": 1796889619.9563994,
   "stock|JKDIRECT|needoh teenie cool cube": 1796889492.5754278,
   "stock|JKDIRECT|needoh teenie groovy glob": 1796890340.166121,
   "stock|JKDIRECT|needoh teenie ripples": 1796890116.5862699,
+  "stock|JKDIRECT|needoh teenie swirl": 1796890467.5272722,
   "stock|JKDIRECT|needoh teenie twirl the groovy glob": 1796889619.924575
  },
  "baselined": [
@@ -382,10 +384,10 @@
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
   "JKDIRECT|needoh-candy-swirl-bundle": 1796870438.7968795,
-  "JKDIRECT|needoh-colour-change-cube-random-colour": 1796889619.924566,
   "JKDIRECT|needoh-gum-drop": 1796870438.7967963,
   "JKDIRECT|needoh-nice-berg": 1796890340.1356294,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
+  "JKDIRECT|needoh-teenie-groovy-glob": 1796890467.5572035,
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": 1796870438.7970104
@@ -396,9 +398,6 @@
   },
   "JKDIRECT|needoh-candy-swirl-bundle": {
    "55435957403975": 1796870438.7968795
-  },
-  "JKDIRECT|needoh-colour-change-cube-random-colour": {
-   "56070223495495": 1796889619.924566
   },
   "JKDIRECT|needoh-gum-drop": {
    "55506058379591": 1796870438.7967963,
@@ -411,6 +410,12 @@
    "55700378386759": 1796870438.796852,
    "55700378419527": 1796870438.796852,
    "55700378452295": 1796870438.796852
+  },
+  "JKDIRECT|needoh-teenie-cool-cube": {
+   "56323118170439": 1796890467.5272396
+  },
+  "JKDIRECT|needoh-teenie-groovy-glob": {
+   "55705072795975": 1796890467.5572035
   },
   "JKDIRECT|needoh-teenie-ripples": {
    "55804852207943": 1796890340.1958492
@@ -3940,8 +3945,11 @@
    "url": "https://jkdirectstore.com/products/needoh-colour-change-bundle-6-items"
   },
   "JKDIRECT|needoh-colour-change-cube-random-colour": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56070223495495:1",
+   "options": {
+    "56070223495495": "Default Title"
+   },
    "price": "£23.00",
    "title": "NeeDoh Colour Change CUBE! - Random Colour",
    "url": "https://jkdirectstore.com/products/needoh-colour-change-cube-random-colour"
@@ -4381,8 +4389,7 @@
    "options": {
     "55651766075719": "Blue",
     "55651766141255": "Green",
-    "56323118137671": "Yellow",
-    "56323118170439": "Purple"
+    "56323118137671": "Yellow"
    },
    "price": "£16.00",
    "title": "NeeDoh Teenie Cool Cube",
@@ -4438,11 +4445,8 @@
    "url": "https://jkdirectstore.com/products/needoh-teenie-glow-in-the-dark"
   },
   "JKDIRECT|needoh-teenie-groovy-glob": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55705072795975:1",
-   "options": {
-    "55705072795975": "Green"
-   },
+   "available": false,
+   "options": {},
    "price": "£14.00",
    "title": "NeeDoh Teenie Groovy Glob",
    "url": "https://jkdirectstore.com/products/needoh-teenie-groovy-glob"
@@ -4465,8 +4469,12 @@
    "url": "https://jkdirectstore.com/products/needoh-teenie-ripples"
   },
   "JKDIRECT|needoh-teenie-swirl": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55704994840903:1",
+   "options": {
+    "55704994840903": "Orange",
+    "55704994873671": "Pink"
+   },
    "price": "£16.00",
    "title": "NeeDoh Teenie Swirl",
    "url": "https://jkdirectstore.com/products/needoh-teenie-swirl"
@@ -7875,5 +7883,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1796890426.696462
+ "saved_at": 1796890467.5574293
 }
