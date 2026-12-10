@@ -1,5 +1,7 @@
 {
- "announced": {},
+ "announced": {
+  "stock|JKDIRECT|needoh teenie cool cube": 1796889492.5754278
+ },
  "baselined": [
   "Bigjigs Toys",
   "Jadlam Toys",
@@ -4362,8 +4364,13 @@
    "url": "https://jkdirectstore.com/products/needoh-teenie-cool-cats-3-pack"
   },
   "JKDIRECT|needoh-teenie-cool-cube": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55651766141255:1",
+   "options": {
+    "55651766141255": "Green",
+    "56323118137671": "Yellow",
+    "56323118170439": "Purple"
+   },
    "price": "£16.00",
    "title": "NeeDoh Teenie Cool Cube",
    "url": "https://jkdirectstore.com/products/needoh-teenie-cool-cube"
@@ -7844,5 +7851,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1796889450.8731716
+ "saved_at": 1796889492.6367347
 }
