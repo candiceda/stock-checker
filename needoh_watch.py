@@ -41,6 +41,12 @@ PAGE_SHOP_EVERY_MINUTES = 10  # shops checked page-by-page are checked less ofte
 FULL_SCAN_EVERY = 30 * 60  # seconds between whole-shop searches for new NeeDoh
 RUN_BUDGET = 9 * 60  # stop starting new work after this, so results always get saved
 PARALLEL_SHOPS = 10  # shops checked at the same time
+REARM_SECONDS = 0  # repeat guard OFF. Set e.g. 3 * 60 to ignore a product that sells out and comes straight back within 3 minutes
+NTFY_DEDUPE_MINUTES = 0  # repeat guard OFF. Set e.g. 5 to skip an alert identical to one sent to the phone topic in the last 5 minutes
+LISTING_ALERT_WINDOW = 0  # repeat guard OFF. Set e.g. 24 * 3600 to announce the same "new listing" (shop + title) at most once a day
+NEWSTOCK_ALERT_WINDOW = 0  # repeat guard OFF. Set e.g. 10 * 60 to announce the same "new & in stock" (shop + title) at most once per 10 minutes
+STALE_STATE_HOURS = 6  # if saved state is older than this, catch up silently once instead of replaying old changes
+NOTIFY_ATTEMPTS = 3  # tries per phone alert before giving up until the next check
 
 
 # --------------------------------------------------------------------------
@@ -93,6 +99,18 @@ def load_json(path, default):
         return json.loads(path.read_text())
     except (FileNotFoundError, json.JSONDecodeError):
         return default
+
+
+def _announced_key(kind, shop, title):
+    return f"{kind}|{shop}|" + " ".join((title or "").split()).lower()
+
+
+def save_state(state):
+    # write to a temp file first so a crash mid-write can't leave a half-written state.json
+    state["saved_at"] = time.time()
+    tmp = STATE_FILE.with_suffix(".tmp")
+    tmp.write_text(json.dumps(state, indent=1, sort_keys=True, ensure_ascii=False) + "\n")
+    tmp.replace(STATE_FILE)
 
 
 # --------------------------------------------------------------------------
@@ -376,28 +394,84 @@ CHECKERS = {"shopify": check_shopify, "product_pages": check_product_pages,
 # alerts
 # --------------------------------------------------------------------------
 
-def notify(title, message, click=None, priority="high", tags="tada", product_url=None):
+def _ascii_url(url):
+    # HTTP headers must be latin-1/ASCII; percent-encode anything else in a link
+    return urllib.parse.quote(url, safe=":/?&=%#@+,;~!$'()*")
+
+
+def _already_sent(server, topic, title, message, minutes):
+    """Ask ntfy what was recently sent to this topic. This works even if the saved state was lost,
+    because ntfy itself remembers. If ntfy can't be asked, return False (better a repeat than a miss)."""
+    try:
+        text = http_get(f"{server}/{topic}/json?poll=1&since={int(minutes)}m", accept="*/*", timeout=10)
+        for line in text.splitlines():
+            try:
+                m = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if (m.get("event") == "message" and (m.get("title") or "") == title
+                    and (m.get("message") or "").strip() == message.strip()):
+                return True
+    except Exception as e:  # noqa: BLE001
+        log(f"Couldn't check recent alerts ({e}); sending anyway")
+    return False
+
+
+def notify(title, message, click=None, priority="high", tags="tada", product_url=None, dedupe_minutes=0):
+    """Send a phone alert. Returns True if sent (or intentionally not sent), False if it failed.
+    Never raises, so one failed alert can't crash the run before state is saved."""
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
     if os.environ.get("DRY_RUN") == "1" or not topic:
         log(f"ALERT (not sent{'' if topic else ', no NTFY_TOPIC set'}): {title} | {message} | {click}")
-        return
+        return True
+    title = re.sub(r"[\x00-\x1f\x7f]", " ", title)  # no control characters in a header
     headers = {
         # ntfy headers must be latin-1; the body can be full UTF-8
         "Title": title.encode("latin-1", "replace").decode("latin-1"),
         "Priority": priority,
         "Tags": tags,
     }
+    link_headers = {}
     if click:
-        headers["Click"] = click
-        if product_url and product_url != click:
-            headers["Actions"] = f"view, Checkout now, {click}; view, See product, {product_url}"
+        click = _ascii_url(click)
+        link_headers["Click"] = click
+        if product_url and _ascii_url(product_url) != click:
+            link_headers["Actions"] = f"view, Checkout now, {click}; view, See product, {_ascii_url(product_url)}"
         else:
-            headers["Actions"] = f"view, Open shop, {click}"
-    req = urllib.request.Request(f"{server}/{topic}", data=message.encode("utf-8"),
-                                 headers=headers, method="POST")
-    urllib.request.urlopen(req, timeout=20).read()
-    log(f"Alert sent: {title}")
+            link_headers["Actions"] = f"view, Open shop, {click}"
+    if dedupe_minutes and _already_sent(server, topic, headers["Title"], message, dedupe_minutes):
+        log(f"Skipped repeat alert (identical one sent in the last {dedupe_minutes} min): {title}")
+        return True
+
+    # Try 1: the full alert. If ntfy rejects it (HTTP 400, e.g. an odd character in a link), try 2 sends it
+    # with the link written into the message instead of as buttons, and try 3 also simplifies the title,
+    # so the alert still reaches you instead of being lost.
+    plain_title = title.encode("ascii", "replace").decode("ascii")
+    tries = [
+        (headers, link_headers, message),
+        (headers, {}, message + (f"\n{click}" if click else "")),
+        ({**headers, "Title": plain_title}, {}, message.encode("ascii", "replace").decode("ascii")
+         + (f"\n{click}" if click else "")),
+    ]
+    for attempt, (hdrs, links, body) in enumerate(tries[:NOTIFY_ATTEMPTS], 1):
+        try:
+            req = urllib.request.Request(f"{server}/{topic}", data=body.encode("utf-8"),
+                                         headers={**hdrs, **links}, method="POST")
+            urllib.request.urlopen(req, timeout=20).read()
+            log(f"Alert sent{'' if attempt == 1 else f' (simplified, try {attempt})'}: {title}")
+            return True
+        except Exception as e:  # noqa: BLE001 - includes ntfy rate limits (429) and timeouts
+            reason = ""
+            if isinstance(e, urllib.error.HTTPError):
+                try:
+                    reason = " - " + e.read().decode("utf-8", "replace")[:200]
+                except Exception:  # noqa: BLE001
+                    pass
+            log(f"Alert failed (attempt {attempt}/{NOTIFY_ATTEMPTS}): {title} - {e}{reason}")
+            if attempt < NOTIFY_ATTEMPTS and not (isinstance(e, urllib.error.HTTPError) and e.code == 400):
+                time.sleep(2 * attempt)
+    return False
 
 
 # --------------------------------------------------------------------------
@@ -421,6 +495,13 @@ def main():
     for k in ("products", "failures", "baselined"):
         state.setdefault(k, {} if k != "baselined" else [])
     first_run = not state["baselined"]
+    # If the saved state is very old (e.g. it stopped being saved), replaying every change since then
+    # would be a flood of out-of-date alerts. Catch up silently once and send one summary instead.
+    catch_up = (not first_run and "--fast" not in sys.argv
+                and time.time() - state.get("saved_at", 0) > STALE_STATE_HOURS * 3600)
+    if catch_up:
+        log("Saved state is old - catching up silently this run, then sending one summary")
+    log(f"State loaded: {len(state['products'])} products tracked across {len(state['baselined'])} shops")
 
     # search every shop's whole catalogue roughly every 30 minutes
     fast = "--fast" in sys.argv  # quick extra look at the busiest shops between full rounds
@@ -495,54 +576,112 @@ def main():
         log(f"{name}: {len(results)} NeeDoh products, {avail} in stock")
 
         # the first time we see a shop, just remember what it has (no alert storm)
-        baseline = name not in state["baselined"]
-        if baseline:
+        new_shop = name not in state["baselined"]
+        baseline = new_shop or catch_up
+        if new_shop:
             state["baselined"].append(name)
             new_shops.append(name)
 
+        oos_since = state.setdefault("oos_since", {})  # key -> when it sold out (for the flicker guard)
+        opt_gone = state.setdefault("opt_gone", {})    # key -> {variant id: when that option sold out}
+        # (kind|shop|title) -> when announced. Guards against a shop re-creating a listing under a new
+        # web address each time, which would otherwise look like a brand-new product on every check.
+        announced = state.setdefault("announced", {})
+        for k in [k for k, t in announced.items() if time.time() - t > 2 * 86400]:
+            del announced[k]
         for key, item in results.items():
+            now = time.time()
             before = state["products"].get(key)
             was_available = before["available"] if before else False
             if item["available"]:
                 in_stock_now.append(f"{item['title']} ({name})")
+            delivered = None  # None = no alert needed; True/False = alert sent / failed (a failed one is retried)
             if not baseline:
                 price = f" - {item['price']}" if item["price"] else ""
                 if item["available"] and not was_available:
-                    label = "NEW & IN STOCK" if before is None else "BACK IN STOCK"
-                    checkout = item.get("checkout")
-                    tap = "Tap to go straight to checkout." if checkout else "Tap to open the shop."
-                    opts = ", ".join(x for x in item.get("options", {}).values() if x and x != "Default Title")
-                    notify(f"{label}: {item['title']}"[:120],
-                           f"{item['title']}{price}\n{('In stock: ' + opts + chr(10)) if opts else ''}"
-                           f"at {name}\n{tap}",
-                           click=checkout or item["url"], product_url=item["url"],
-                           priority="urgent", tags="rotating_light,tada")
+                    gone_for = now - oos_since[key] if key in oos_since else None
+                    akey = _announced_key("stock", name, item["title"])
+                    if before is not None and gone_for is not None and gone_for < REARM_SECONDS:
+                        # sold out and came straight back: shops' feeds flicker, so don't re-alert
+                        log(f"{name}: {item['title']} flickered back after {gone_for:.0f}s - not alerting again")
+                    elif before is None and now - announced.get(akey, 0) < NEWSTOCK_ALERT_WINDOW:
+                        log(f"{name}: {item['title']} already announced as in stock recently - not alerting again")
+                        announced[akey] = now
+                    else:
+                        label = "NEW & IN STOCK" if before is None else "BACK IN STOCK"
+                        checkout = item.get("checkout")
+                        tap = "Tap to go straight to checkout." if checkout else "Tap to open the shop."
+                        opts = ", ".join(x for x in item.get("options", {}).values() if x and x != "Default Title")
+                        delivered = notify(f"{label}: {item['title']}"[:120],
+                                           f"{item['title']}{price}\n{('In stock: ' + opts + chr(10)) if opts else ''}"
+                                           f"at {name}\n{tap}",
+                                           click=checkout or item["url"], product_url=item["url"],
+                                           priority="urgent", tags="rotating_light,tada",
+                                           dedupe_minutes=NTFY_DEDUPE_MINUTES)
+                        if delivered:
+                            announced[akey] = now
                 elif item["available"] and "options" in before and "options" in item:
-                    new_opts = {k: v for k, v in item["options"].items() if k not in before["options"]}
+                    gone = opt_gone.get(key, {})
+                    new_opts = {k: v for k, v in item["options"].items()
+                                if k not in before["options"] and now - gone.get(k, 0) >= REARM_SECONDS}
                     if new_opts:
                         vid, label = next(iter(new_opts.items()))
                         names = ", ".join(x for x in new_opts.values() if x and x != "Default Title")
                         base = item["url"].split("/products/")[0]
                         checkout = f"{base}/cart/{vid}:1"
-                        notify(f"MORE IN STOCK: {item['title']}"[:120],
-                               f"{item['title']}{price}\n{('Now also: ' + names + chr(10)) if names else ''}"
-                               f"at {name}\nTap to go straight to checkout.",
-                               click=checkout, product_url=item["url"],
-                               priority="urgent", tags="rotating_light,tada")
+                        delivered = notify(f"MORE IN STOCK: {item['title']}"[:120],
+                                           f"{item['title']}{price}\n{('Now also: ' + names + chr(10)) if names else ''}"
+                                           f"at {name}\nTap to go straight to checkout.",
+                                           click=checkout, product_url=item["url"],
+                                           priority="urgent", tags="rotating_light,tada",
+                                           dedupe_minutes=NTFY_DEDUPE_MINUTES)
                 elif before is None:
-                    notify(f"New listing: {item['title']}"[:120],
-                           f"{name} has just added {item['title']}{price}. It's not buyable yet, "
-                           "but you'll get a loud alert the moment it is.",
-                           click=item["url"], priority="default", tags="new")
-            state["products"][key] = item  # only changes on real changes, so few commits
+                    akey = _announced_key("listing", name, item["title"])
+                    if now - announced.get(akey, 0) < LISTING_ALERT_WINDOW:
+                        log(f"{name}: {item['title']} already announced as a new listing - not alerting again")
+                        announced[akey] = now
+                    else:
+                        delivered = notify(f"New listing: {item['title']}"[:120],
+                                           f"{name} has just added {item['title']}{price}. It's not buyable yet, "
+                                           "but you'll get a loud alert the moment it is.",
+                                           click=item["url"], priority="default", tags="new",
+                                           dedupe_minutes=NTFY_DEDUPE_MINUTES)
+                        if delivered:
+                            announced[akey] = now
+            if delivered is False:
+                continue  # keep the old state, so this one alert is retried next check (and nothing else repeats)
 
+            # remember when things sold out, for the flicker guard above
+            if before is not None and before["available"] and not item["available"]:
+                oos_since[key] = now
+            elif item["available"]:
+                oos_since.pop(key, None)
+            gone = opt_gone.setdefault(key, {})
+            for vid in (before or {}).get("options", {}):
+                if vid not in item.get("options", {}):
+                    gone.setdefault(vid, now)
+            for vid in item.get("options", {}):
+                gone.pop(vid, None)
+            if not gone:
+                opt_gone.pop(key, None)
+
+            state["products"][key] = item  # only changes on real changes, so few commits
+            if delivered:
+                save_state(state)  # saved straight after each alert, so a later crash can never cause a repeat
+
+    if catch_up:
+        stock = (("In stock right now:\n- " + "\n- ".join(in_stock_now)) if in_stock_now
+                 else "Everything is sold out at the moment.")
+        notify("NeeDoh watcher caught up after a gap",
+               "It had been a while since the last successful save, so old changes were skipped. "
+               + stock[:3300], priority="default", tags="eyes")
     if new_shops:
         title = "NeeDoh watcher started" if first_run else f"Now also watching {len(new_shops)} more shop(s)"
         stock = ("In stock right now:\n- " + "\n- ".join(in_stock_now)) if in_stock_now \
             else "Everything is sold out at the moment. You'll hear the second that changes."
         notify(title, stock[:3500], priority="default", tags="eyes")
 
-    STATE_FILE.write_text(json.dumps(state, indent=1, sort_keys=True, ensure_ascii=False) + "\n")
+    save_state(state)
     return 0
 
 
