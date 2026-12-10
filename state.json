@@ -5,6 +5,7 @@
   "stock|JKDIRECT|needoh colour change cube! - random colour": 1796890467.431027,
   "stock|JKDIRECT|needoh mini groovy jewel - random colour": 1796889619.9563994,
   "stock|JKDIRECT|needoh nice berg blue": 1796890602.3441896,
+  "stock|JKDIRECT|needoh snowball crunch bundle w/ sticker pack": 1796926967.2688024,
   "stock|JKDIRECT|needoh teenie cool cube": 1796889492.5754278,
   "stock|JKDIRECT|needoh teenie groovy glob": 1796890841.3354213,
   "stock|JKDIRECT|needoh teenie ripples": 1796890116.5862699,
@@ -356,6 +357,10 @@
   "Hobbycraft": {
    "since": 1793206714.6797936,
    "warned": true
+  },
+  "Isaac's Treasures": {
+   "since": 1796926967.2676945,
+   "warned": false
   },
   "John Lewis": {
    "since": 1793206714.6797817,
@@ -4306,8 +4311,11 @@
    "url": "https://jkdirectstore.com/products/needoh-purple-nice-cube-bundle-7-items-included"
   },
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55392445497671:1",
+   "options": {
+    "55392445497671": "Default Title"
+   },
    "price": "£33.00",
    "title": "Needoh Snowball Crunch Bundle w/ Sticker Pack",
    "url": "https://jkdirectstore.com/products/needoh-snowball-crunch-bundle-w-sticker-pack"
