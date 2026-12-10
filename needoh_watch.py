@@ -107,7 +107,9 @@ def _announced_key(kind, shop, title):
 
 def save_state(state):
     # write to a temp file first so a crash mid-write can't leave a half-written state.json
-    state["saved_at"] = time.time()
+    # only refresh this stamp every 20 minutes, so quiet checks don't change state.json (and don't make a commit each time)
+    if time.time() - state.get("saved_at", 0) > 20 * 60:
+        state["saved_at"] = time.time()
     tmp = STATE_FILE.with_suffix(".tmp")
     tmp.write_text(json.dumps(state, indent=1, sort_keys=True, ensure_ascii=False) + "\n")
     tmp.replace(STATE_FILE)

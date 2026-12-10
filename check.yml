@@ -1,0 +1,86 @@
+name: Check NeeDoh stock
+
+# How it keeps running:
+# each run checks all shops every ~2 minutes (the busiest every ~15 seconds)
+# for about 45 minutes, then
+# starts the next run itself. The schedule below is only a backup that
+# restarts it if the chain ever stops.
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      test_alert:
+        description: "Just send a test notification to my phone"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # save state.json so you aren't alerted twice
+  actions: write    # start the next run when this one finishes
+
+concurrency:
+  group: needoh-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Send test notification
+        if: ${{ inputs.test_alert }}
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TEST_ALERT: "1"
+        run: python needoh_watch.py
+
+      - name: Check shops every 2 minutes for 45 minutes
+        if: ${{ !inputs.test_alert }}
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          git config user.name "needoh-bot"
+          git config user.email "needoh-bot@users.noreply.github.com"
+          save() {
+            git add state.json
+            if ! git diff --cached --quiet; then
+              git commit --quiet -m "Update stock state"
+              git push --quiet || (git pull --quiet --rebase && git push --quiet) || true
+            fi
+          }
+          end=$((SECONDS + 45*60))
+          while [ $SECONDS -lt $end ]; do
+            git pull --quiet --rebase || true          # pick up any shop-list changes
+            python needoh_watch.py || echo "check had an error, trying again next round"
+            save
+            # between full rounds, look at the busiest shops (marked "fast") every 15 seconds
+            for i in 1 2 3 4 5; do
+              sleep 15
+              python needoh_watch.py --fast || true
+              save
+            done
+          done
+
+      - name: Start the next run
+        if: ${{ !cancelled() && !inputs.test_alert }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # try several times, and say so loudly if it can't, instead of failing silently
+          for i in 1 2 3 4 5; do
+            if gh workflow run check.yml --ref "${{ github.ref_name }}"; then
+              echo "Next run started"
+              exit 0
+            fi
+            echo "Could not start the next run (try $i of 5), retrying in 20 seconds..."
+            sleep 20
+          done
+          echo "::warning::Could not start the next run. The backup schedule will restart it, but it can be slow."
