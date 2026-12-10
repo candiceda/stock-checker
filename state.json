@@ -1,6 +1,7 @@
 {
  "announced": {
   "listing|JKDIRECT|needoh nice lump of coal - us exclusive": 1796890841.0805757,
+  "stock|Chocoloons|needoh nice cube swirl - assorted": 1796934130.0053537,
   "stock|Funhouse Toys|needoh swirl cube - set of 4": 1796925233.426816,
   "stock|JKDIRECT|needoh colour change cube! - random colour": 1796890467.431027,
   "stock|JKDIRECT|needoh mini groovy jewel - random colour": 1796889619.9563994,
@@ -377,11 +378,11 @@
  },
  "full_scan_slot": 998296,
  "last_checked": {
-  "Austins": 1796933649.3640583,
-  "Hobbycraft": 1796933649.3636525,
-  "John Lewis": 1796933649.3636334,
-  "Toytown": 1796933649.361701,
-  "Urban Outfitters": 1796933649.3631291
+  "Austins": 1796934130.2082608,
+  "Hobbycraft": 1796934130.2078686,
+  "John Lewis": 1796934130.207849,
+  "Toytown": 1796934130.0042615,
+  "Urban Outfitters": 1796934130.2073593
  },
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
@@ -1234,8 +1235,11 @@
    "url": "https://chocoloonstoys.com/products/needoh-snow-ball-crunch"
   },
   "Chocoloons|nice-cube-swirl-needoh": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://chocoloonstoys.com/cart/56270510260608:1",
+   "options": {
+    "56270510260608": "Default Title"
+   },
    "price": "£8.99",
    "title": "NeeDoh Nice Cube Swirl - Assorted",
    "url": "https://chocoloonstoys.com/products/nice-cube-swirl-needoh"
