@@ -395,6 +395,7 @@
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": 1796870438.7970104,
   "Science Museum Shop|needoh-niceberg": 1796905876.6355236,
+  "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1796941662.513702,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1796923768.2458646
  },
  "opt_gone": {
@@ -442,6 +443,9 @@
   },
   "Science Museum Shop|needoh-niceberg": {
    "55310193951104": 1796905876.6355236
+  },
+  "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
+   "55588184326529": 1796941662.513702
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
    "55797200355713": 1796923768.2458646
@@ -7059,11 +7063,8 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-advent-calendar-2026"
   },
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
-   "available": true,
-   "checkout": "https://thefidgetworks.co.uk/cart/55588184326529:1",
-   "options": {
-    "55588184326529": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£24.99",
    "title": "NeeDoh Nice Berg",
    "url": "https://thefidgetworks.co.uk/products/needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget"
