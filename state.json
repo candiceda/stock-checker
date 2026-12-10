@@ -1,6 +1,7 @@
 {
  "announced": {
   "listing|JKDIRECT|needoh nice lump of coal - us exclusive": 1796890841.0805757,
+  "stock|Funhouse Toys|needoh swirl cube - set of 4": 1796925233.426816,
   "stock|JKDIRECT|needoh colour change cube! - random colour": 1796890467.431027,
   "stock|JKDIRECT|needoh mini groovy jewel - random colour": 1796889619.9563994,
   "stock|JKDIRECT|needoh nice berg blue": 1796890602.3441896,
@@ -375,11 +376,11 @@
  },
  "full_scan_slot": 998291,
  "last_checked": {
-  "Austins": 1796924762.2912984,
-  "Hobbycraft": 1796924762.2909834,
-  "John Lewis": 1796924762.290973,
-  "Toytown": 1796924762.2895823,
-  "Urban Outfitters": 1796924762.2906017
+  "Austins": 1796925233.7210858,
+  "Hobbycraft": 1796925233.720873,
+  "John Lewis": 1796925233.7208617,
+  "Toytown": 1796925233.4261172,
+  "Urban Outfitters": 1796925233.7205195
  },
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
@@ -2266,8 +2267,11 @@
    "url": "https://funhousetoys.co.uk/products/needoh-piece-o-cake-new-for-2026-launching-august"
   },
   "Funhouse Toys|needoh-swirl-cube-set-of-4": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funhousetoys.co.uk/cart/60571884912985:1",
+   "options": {
+    "60571884912985": "Default Title"
+   },
    "price": "£34.99",
    "title": "Needoh Swirl Cube - SET OF 4",
    "url": "https://funhousetoys.co.uk/products/needoh-swirl-cube-set-of-4"
