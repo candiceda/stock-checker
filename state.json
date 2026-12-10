@@ -200,6 +200,7 @@
    "needoh-nice-cube-glow-random-colours",
    "needoh-nice-ice-baby",
    "needoh-nice-ice-baby-4-pack",
+   "needoh-nice-lump-of-coal-us-exclusive",
    "needoh-nice-sicle",
    "needoh-pink-bundle-5-items-included",
    "needoh-pink-bundle-5-items-included-1",
@@ -230,8 +231,7 @@
    "needoh-wow-flake-us-exclusive",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh",
-   "needoh-nice-lump-of-coal-us-exclusive"
+   "world-s-smallest-needoh"
   ],
   "Jadlam Toys": [],
   "Jukupop": [
@@ -376,7 +376,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998272,
+ "full_scan_slot": 998273,
  "last_checked": {
   "Austins": 1796891333.0282123,
   "Hobbycraft": 1796891333.0279205,
@@ -389,6 +389,7 @@
   "JKDIRECT|needoh-candy-swirl-bundle": 1796870438.7968795,
   "JKDIRECT|needoh-gum-drop": 1796870438.7967963,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
+  "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": 1796870438.7970104
@@ -412,10 +413,14 @@
   "JKDIRECT|needoh-teenie-cool-cube": {
    "55651766075719": 1796891333.027804,
    "55651766141255": 1796891333.027804,
+   "56323118137671": 1796891494.2299116,
    "56323118170439": 1796890467.5272396
   },
   "JKDIRECT|needoh-teenie-ripples": {
    "55804852207943": 1796890340.1958492
+  },
+  "JKDIRECT|needoh-teenie-twirl-the-groovy-glob": {
+   "55651812868423": 1796891494.2299082
   },
   "JKDIRECT|world-s-smallest-needoh": {
    "55817118187847": 1796870438.796866
@@ -4391,11 +4396,8 @@
    "url": "https://jkdirectstore.com/products/needoh-teenie-cool-cats-3-pack"
   },
   "JKDIRECT|needoh-teenie-cool-cube": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/56323118137671:1",
-   "options": {
-    "56323118137671": "Yellow"
-   },
+   "available": false,
+   "options": {},
    "price": "£16.00",
    "title": "NeeDoh Teenie Cool Cube",
    "url": "https://jkdirectstore.com/products/needoh-teenie-cool-cube"
@@ -4489,9 +4491,8 @@
   },
   "JKDIRECT|needoh-teenie-twirl-the-groovy-glob": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55651812868423:1",
+   "checkout": "https://jkdirectstore.com/cart/55651812901191:1",
    "options": {
-    "55651812868423": "Pink",
     "55651812901191": "Green",
     "55651812933959": "Yellow"
    },
@@ -7891,5 +7892,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1796891420.0165555
+ "saved_at": 1796891494.2302964
 }
