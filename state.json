@@ -365,13 +365,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998268,
+ "full_scan_slot": 998269,
  "last_checked": {
-  "Austins": 1796883945.1672559,
-  "Hobbycraft": 1796883945.1668708,
-  "John Lewis": 1796883945.1668534,
-  "Toytown": 1796883945.165232,
-  "Urban Outfitters": 1796883945.166436
+  "Austins": 1796884464.7649677,
+  "Hobbycraft": 1796884464.7646132,
+  "John Lewis": 1796884464.7646005,
+  "Toytown": 1796884464.7628582,
+  "Urban Outfitters": 1796884464.7642186
  },
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
@@ -7844,5 +7844,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1796884305.096177
+ "saved_at": 1796884464.7649822
 }
