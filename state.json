@@ -2,6 +2,7 @@
  "announced": {
   "stock|JKDIRECT|needoh colour change cube! - random colour": 1796890467.431027,
   "stock|JKDIRECT|needoh mini groovy jewel - random colour": 1796889619.9563994,
+  "stock|JKDIRECT|needoh nice berg blue": 1796890602.3441896,
   "stock|JKDIRECT|needoh teenie cool cube": 1796889492.5754278,
   "stock|JKDIRECT|needoh teenie groovy glob": 1796890340.166121,
   "stock|JKDIRECT|needoh teenie ripples": 1796890116.5862699,
@@ -385,7 +386,6 @@
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
   "JKDIRECT|needoh-candy-swirl-bundle": 1796870438.7968795,
   "JKDIRECT|needoh-gum-drop": 1796870438.7967963,
-  "JKDIRECT|needoh-nice-berg": 1796890340.1356294,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|needoh-teenie-groovy-glob": 1796890467.5572035,
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
@@ -402,9 +402,6 @@
   "JKDIRECT|needoh-gum-drop": {
    "55506058379591": 1796870438.7967963,
    "55546852802887": 1796870438.7967963
-  },
-  "JKDIRECT|needoh-nice-berg": {
-   "55436028576071": 1796890340.1356294
   },
   "JKDIRECT|needoh-nice-cube-blue": {
    "55700378386759": 1796870438.796852,
@@ -4153,8 +4150,11 @@
    "url": "https://jkdirectstore.com/products/needoh-mellow-mallow"
   },
   "JKDIRECT|needoh-nice-berg": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55436028576071:1",
+   "options": {
+    "55436028576071": "Default Title"
+   },
    "price": "£27.00",
    "title": "NeeDoh Nice Berg Blue",
    "url": "https://jkdirectstore.com/products/needoh-nice-berg"
@@ -7883,5 +7883,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1796890560.0823252
+ "saved_at": 1796890602.375993
 }
