@@ -355,10 +355,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1796907966.0071025,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -373,13 +369,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998283,
+ "full_scan_slot": 998290,
  "last_checked": {
-  "Austins": 1796909956.7527874,
-  "Hobbycraft": 1796909956.7524948,
-  "John Lewis": 1796909956.7524788,
-  "Toytown": 1796909956.7511363,
-  "Urban Outfitters": 1796909956.7520814
+  "Austins": 1796923768.2466862,
+  "Hobbycraft": 1796923768.246288,
+  "John Lewis": 1796923768.2462747,
+  "Toytown": 1796923768.2445593,
+  "Urban Outfitters": 1796923768.245743
  },
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
@@ -390,7 +386,8 @@
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": 1796870438.7970104,
-  "Science Museum Shop|needoh-niceberg": 1796905876.6355236
+  "Science Museum Shop|needoh-niceberg": 1796905876.6355236,
+  "The Fidget Works|scrunchems-marshmallow-squishy": 1796923768.2458646
  },
  "opt_gone": {
   "Fidget Fables|scrunchems-marshmallow-squishy": {
@@ -398,6 +395,9 @@
   },
   "JKDIRECT|needoh-candy-swirl-bundle": {
    "55435957403975": 1796870438.7968795
+  },
+  "JKDIRECT|needoh-dream-drop": {
+   "55500523667783": 1796923768.2461488
   },
   "JKDIRECT|needoh-fuzzball-flower-power": {
    "55435987550535": 1796897022.0642562
@@ -431,6 +431,9 @@
   },
   "Science Museum Shop|needoh-niceberg": {
    "55310193951104": 1796905876.6355236
+  },
+  "The Fidget Works|scrunchems-marshmallow-squishy": {
+   "55797200355713": 1796923768.2458646
   }
  },
  "products": {
@@ -3999,8 +4002,7 @@
    "checkout": "https://jkdirectstore.com/cart/55500523602247:1",
    "options": {
     "55500523602247": "Pink",
-    "55500523635015": "Blue",
-    "55500523667783": "Purple"
+    "55500523635015": "Blue"
    },
    "price": "£27.00",
    "title": "NeeDoh Dream Drop",
@@ -4044,7 +4046,7 @@
   "JKDIRECT|needoh-galactic-glow-dream-drops-us-exclusive": {
    "available": false,
    "options": {},
-   "price": "£54.00",
+   "price": "£53.00",
    "title": "NeeDoh Galactic Glow Dream Drops - US Exclusive",
    "url": "https://jkdirectstore.com/products/needoh-galactic-glow-dream-drops-us-exclusive"
   },
@@ -4086,7 +4088,7 @@
   "JKDIRECT|needoh-gummy-bear": {
    "available": false,
    "options": {},
-   "price": "£38.00",
+   "price": "£37.00",
    "title": "NeeDoh Gummy Bear",
    "url": "https://jkdirectstore.com/products/needoh-gummy-bear"
   },
@@ -4244,7 +4246,7 @@
   "JKDIRECT|needoh-nice-sicle": {
    "available": false,
    "options": {},
-   "price": "£38.00",
+   "price": "£37.00",
    "title": "NeeDoh Nice-Sicle - Random Colour",
    "url": "https://jkdirectstore.com/products/needoh-nice-sicle"
   },
@@ -4343,7 +4345,7 @@
     "55500721324359": "Purple",
     "55500721357127": "Green"
    },
-   "price": "£54.00",
+   "price": "£53.00",
    "title": "NeeDoh Super Fuzzball",
    "url": "https://jkdirectstore.com/products/needoh-super-fuzzball"
   },
@@ -6155,7 +6157,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£7.95",
+   "price": "£7.91",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -6169,21 +6171,21 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£9.28",
+   "price": "£9.23",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
   "Scribbler|needoh-mello-mallo-rt9818": {
    "available": false,
    "options": {},
-   "price": "£7.95",
+   "price": "£7.91",
    "title": "NeeDoh Mello Mallo",
    "url": "https://www.scribbler.com/products/needoh-mello-mallo-rt9818"
   },
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£9.28",
+   "price": "£9.23",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
@@ -6204,14 +6206,14 @@
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£9.28",
+   "price": "£9.23",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£9.28",
+   "price": "£9.23",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
@@ -6449,7 +6451,7 @@
   "So Realistic|official-authentic-needoh-advent-calendar-2026": {
    "available": false,
    "options": {},
-   "price": "£54.00",
+   "price": "£53.00",
    "title": "Official Authentic NEEDOH Advent Calendar 2026",
    "url": "https://sorealistic.co.uk/products/official-authentic-needoh-advent-calendar-2026"
   },
@@ -7054,11 +7056,8 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-sploot-splat"
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
-   "available": true,
-   "checkout": "https://thefidgetworks.co.uk/cart/55797200355713:1",
-   "options": {
-    "55797200355713": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£4.99",
    "title": "Scrunchems Marshmallow Squishy",
    "url": "https://thefidgetworks.co.uk/products/scrunchems-marshmallow-squishy"
@@ -7747,7 +7746,7 @@
   "Toys4you|needoh-2026-christmas-advent-calendar-stress-ball-set": {
    "available": false,
    "options": {},
-   "price": "£103.00",
+   "price": "£102.00",
    "title": "Needoh 2026 Christmas Advent Calendar Stress Ball Set",
    "url": "https://www.toys4you.co.uk/products/needoh-2026-christmas-advent-calendar-stress-ball-set"
   },
@@ -7892,5 +7891,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1796910043.4057176
+ "saved_at": 1796923768.2467098
 }
