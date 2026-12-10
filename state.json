@@ -358,6 +358,10 @@
    "since": 1793206714.6797936,
    "warned": true
   },
+  "Isaac's Treasures": {
+   "since": 1796891333.0265434,
+   "warned": false
+  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -374,11 +378,11 @@
  },
  "full_scan_slot": 998272,
  "last_checked": {
-  "Austins": 1796890841.61591,
-  "Hobbycraft": 1796890841.6156375,
-  "John Lewis": 1796890841.6156251,
-  "Toytown": 1796890841.0795681,
-  "Urban Outfitters": 1796890841.0804298
+  "Austins": 1796891333.0282123,
+  "Hobbycraft": 1796891333.0279205,
+  "John Lewis": 1796891333.0279133,
+  "Toytown": 1796891333.026569,
+  "Urban Outfitters": 1796891333.0275636
  },
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
@@ -406,6 +410,8 @@
    "55700378452295": 1796870438.796852
   },
   "JKDIRECT|needoh-teenie-cool-cube": {
+   "55651766075719": 1796891333.027804,
+   "55651766141255": 1796891333.027804,
    "56323118170439": 1796890467.5272396
   },
   "JKDIRECT|needoh-teenie-ripples": {
@@ -4386,10 +4392,8 @@
   },
   "JKDIRECT|needoh-teenie-cool-cube": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55651766075719:1",
+   "checkout": "https://jkdirectstore.com/cart/56323118137671:1",
    "options": {
-    "55651766075719": "Blue",
-    "55651766141255": "Green",
     "56323118137671": "Yellow"
    },
    "price": "£16.00",
@@ -7887,5 +7891,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1796891194.1448395
+ "saved_at": 1796891333.028226
 }
