@@ -376,7 +376,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998275,
+ "full_scan_slot": 998276,
  "last_checked": {
   "Austins": 1796896854.8528636,
   "Hobbycraft": 1796896854.8526537,
@@ -400,6 +400,9 @@
   },
   "JKDIRECT|needoh-candy-swirl-bundle": {
    "55435957403975": 1796870438.7968795
+  },
+  "JKDIRECT|needoh-fuzzball-flower-power": {
+   "55435987550535": 1796897022.0642562
   },
   "JKDIRECT|needoh-gum-drop": {
    "55506058379591": 1796870438.7967963,
@@ -4014,7 +4017,6 @@
    "checkout": "https://jkdirectstore.com/cart/55435987517767:1",
    "options": {
     "55435987517767": "Blue",
-    "55435987550535": "Pink",
     "55435987583303": "Orange",
     "55435987648839": "Purple"
    },
@@ -7892,5 +7894,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1796896945.7165248
+ "saved_at": 1796897022.0645814
 }
