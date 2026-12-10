@@ -377,11 +377,11 @@
  },
  "full_scan_slot": 998292,
  "last_checked": {
-  "Austins": 1796925717.2303522,
-  "Hobbycraft": 1796925717.2301,
-  "John Lewis": 1796925717.230083,
-  "Toytown": 1796925717.228971,
-  "Urban Outfitters": 1796925717.2297502
+  "Austins": 1796926213.285228,
+  "Hobbycraft": 1796926213.285019,
+  "John Lewis": 1796926213.285008,
+  "Toytown": 1796926213.2836497,
+  "Urban Outfitters": 1796926213.284659
  },
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
@@ -3871,7 +3871,7 @@
   "JKDIRECT|needoh-baby-boos-3-pack": {
    "available": false,
    "options": {},
-   "price": "£34.00",
+   "price": "£33.00",
    "title": "NeeDoh Baby Boos 3 Pack",
    "url": "https://jkdirectstore.com/products/needoh-baby-boos-3-pack"
   },
@@ -3945,7 +3945,7 @@
   "JKDIRECT|needoh-color-change-4-pack": {
    "available": false,
    "options": {},
-   "price": "£34.00",
+   "price": "£33.00",
    "title": "NeeDoh Color Change - 4 Pack",
    "url": "https://jkdirectstore.com/products/needoh-color-change-4-pack"
   },
@@ -3989,14 +3989,14 @@
   "JKDIRECT|needoh-dohjees-series-2-random-character-rare": {
    "available": false,
    "options": {},
-   "price": "£34.00",
+   "price": "£33.00",
    "title": "NeeDoh Dohjees Series 2 - Random Character RARE!",
    "url": "https://jkdirectstore.com/products/needoh-dohjees-series-2-random-character-rare"
   },
   "JKDIRECT|needoh-donut-holes-6-needohs-in-1-us-edition": {
    "available": false,
    "options": {},
-   "price": "£67.00",
+   "price": "£66.00",
    "title": "NeeDoh Donut Holes - 6 NeeDohs in 1 - US Edition",
    "url": "https://jkdirectstore.com/products/needoh-donut-holes-6-needohs-in-1-us-edition"
   },
@@ -4021,7 +4021,7 @@
   "JKDIRECT|needoh-funky-pup": {
    "available": false,
    "options": {},
-   "price": "£30.00",
+   "price": "£29.00",
    "title": "NeeDoh Funky Pup",
    "url": "https://jkdirectstore.com/products/needoh-funky-pup"
   },
@@ -4033,7 +4033,7 @@
     "55435987583303": "Orange",
     "55435987648839": "Purple"
    },
-   "price": "£30.00",
+   "price": "£29.00",
    "title": "NeeDoh Fuzzball (All Variants) w/ Sticker Sheet",
    "url": "https://jkdirectstore.com/products/needoh-fuzzball-flower-power"
   },
@@ -4063,7 +4063,7 @@
   "JKDIRECT|needoh-gobs-of-globs-18-teenie-groovy-globs": {
    "available": false,
    "options": {},
-   "price": "£67.00",
+   "price": "£66.00",
    "title": "NeeDoh Gobs Of Globs 18 Teenie Groovy Globs - 18 NEEDOHS IN 1!",
    "url": "https://jkdirectstore.com/products/needoh-gobs-of-globs-18-teenie-groovy-globs"
   },
@@ -4108,7 +4108,7 @@
    "options": {
     "55505951162695": "Default Title"
    },
-   "price": "£166.00",
+   "price": "£165.00",
    "title": "NeeDoh Hot Shots Football - RARE DISCONTINUED",
    "url": "https://jkdirectstore.com/products/needoh-hot-shots-football-rare-discontinued"
   },
@@ -4152,7 +4152,7 @@
   "JKDIRECT|needoh-knittens": {
    "available": false,
    "options": {},
-   "price": "£34.00",
+   "price": "£33.00",
    "title": "NeeDoh Knittens",
    "url": "https://jkdirectstore.com/products/needoh-knittens"
   },
@@ -4312,7 +4312,7 @@
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": {
    "available": false,
    "options": {},
-   "price": "£34.00",
+   "price": "£33.00",
    "title": "Needoh Snowball Crunch Bundle w/ Sticker Pack",
    "url": "https://jkdirectstore.com/products/needoh-snowball-crunch-bundle-w-sticker-pack"
   },
@@ -4542,7 +4542,7 @@
   "JKDIRECT|untitled-30-oct-at-15-03": {
    "available": false,
    "options": {},
-   "price": "£34.00",
+   "price": "£33.00",
    "title": "NeeDoh Jelly Squish",
    "url": "https://jkdirectstore.com/products/untitled-30-oct-at-15-03"
   },
