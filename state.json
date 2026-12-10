@@ -384,6 +384,7 @@
  },
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
+  "Funhouse Toys|needoh-swirl-cube-set-of-4": 1796925367.4475884,
   "JKDIRECT|needoh-candy-swirl-bundle": 1796870438.7968795,
   "JKDIRECT|needoh-gum-drop": 1796870438.7967963,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
@@ -397,6 +398,9 @@
  "opt_gone": {
   "Fidget Fables|scrunchems-marshmallow-squishy": {
    "54131076170068": 1796870438.6671174
+  },
+  "Funhouse Toys|needoh-swirl-cube-set-of-4": {
+   "60571884912985": 1796925367.4475884
   },
   "JKDIRECT|needoh-candy-swirl-bundle": {
    "55435957403975": 1796870438.7968795
@@ -2267,11 +2271,8 @@
    "url": "https://funhousetoys.co.uk/products/needoh-piece-o-cake-new-for-2026-launching-august"
   },
   "Funhouse Toys|needoh-swirl-cube-set-of-4": {
-   "available": true,
-   "checkout": "https://funhousetoys.co.uk/cart/60571884912985:1",
-   "options": {
-    "60571884912985": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£34.99",
    "title": "Needoh Swirl Cube - SET OF 4",
    "url": "https://funhousetoys.co.uk/products/needoh-swirl-cube-set-of-4"
