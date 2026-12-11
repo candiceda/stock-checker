@@ -414,6 +414,7 @@
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": 1796984708.6565976,
   "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": 1796984088.382327,
   "Jukupop|speks-gump-christmas-tree": 1796982196.3547282,
+  "Jukupop|teenie-needoh-cool-cats-fidget-toy-set-pack-of-3-sensory-toy": 1796991372.1171997,
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": 1796870438.7970104,
   "Science Museum Shop|needoh-niceberg": 1796905876.6355236,
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": 1796983943.6203628,
@@ -481,6 +482,9 @@
   },
   "Jukupop|speks-gump-christmas-tree": {
    "57951782469956": 1796982196.3547282
+  },
+  "Jukupop|teenie-needoh-cool-cats-fidget-toy-set-pack-of-3-sensory-toy": {
+   "57797842501956": 1796991372.1171997
   },
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": {
    "55704737350016": 1796870438.7970104
@@ -5260,11 +5264,8 @@
    "url": "https://jukupop.com/products/super-needoh-fuzz-ball-giant-fuzzy-stress-ball-sensory-toy"
   },
   "Jukupop|teenie-needoh-cool-cats-fidget-toy-set-pack-of-3-sensory-toy": {
-   "available": true,
-   "checkout": "https://jukupop.com/cart/57797842501956:1",
-   "options": {
-    "57797842501956": "3PK"
-   },
+   "available": false,
+   "options": {},
    "price": "£7.99",
    "title": "Teenie NeeDoh Cool Cats Kittens Fidget Toy Set - Sensory Toy",
    "url": "https://jukupop.com/products/teenie-needoh-cool-cats-fidget-toy-set-pack-of-3-sensory-toy"
