@@ -427,6 +427,7 @@
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": 1796982643.177986,
   "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
   "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
+  "JKDIRECT|needoh-teenie-groovy-glob": 1797032931.4998796,
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
   "JKDIRECT|speks-gump-tree": 1797029101.2557228,
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
@@ -497,6 +498,9 @@
    "55651766141255": 1796891333.027804,
    "56323118137671": 1796891494.2299116,
    "56323118170439": 1796890467.5272396
+  },
+  "JKDIRECT|needoh-teenie-groovy-glob": {
+   "55705072795975": 1797032931.4998796
   },
   "JKDIRECT|needoh-teenie-ripples": {
    "55804852207943": 1796890340.1958492
@@ -4602,11 +4606,8 @@
    "url": "https://jkdirectstore.com/products/needoh-teenie-glow-in-the-dark"
   },
   "JKDIRECT|needoh-teenie-groovy-glob": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55705072795975:1",
-   "options": {
-    "55705072795975": "Green"
-   },
+   "available": false,
+   "options": {},
    "price": "£14.00",
    "title": "NeeDoh Teenie Groovy Glob",
    "url": "https://jkdirectstore.com/products/needoh-teenie-groovy-glob"
