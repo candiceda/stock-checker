@@ -1,6 +1,7 @@
 {
  "announced": {
   "listing|Funhouse Toys|needoh cool cats teenie velvet squeeze mini cat fidget toy 4 pack": 1797020868.4410658,
+  "listing|Funhouse Toys|needoh nice cream squishy fidget toy - one colour picked at random": 1797029923.6075742,
   "listing|Funhouse Toys|needoh niceberg swirl super solid squish large cube sensory fidget toy": 1797020265.2194836,
   "listing|Funhouse Toys|needoh peace o'cake fidget toy - colour design picked randomly": 1797021242.7438922,
   "listing|JKDIRECT|needoh nice lump of coal - us exclusive": 1796890841.0805757,
@@ -175,7 +176,8 @@
    "needoh-piece-o-cake-new-for-2026-launching-august",
    "needoh-swirl-cube-set-of-4",
    "scrunchems-marshmallow-foam-squishy",
-   "super-needoh-fuzzball"
+   "super-needoh-fuzzball",
+   "needoh-nice-cream-squishy-fidget-toy-one-colour-picked-at-random"
   ],
   "Funky Fidgets": [
    "coming-soon",
@@ -2354,6 +2356,13 @@
    "price": "£0.00",
    "title": "Coming Soon... Needoh Nice Cream Cone NEW FOR 2026",
    "url": "https://funhousetoys.co.uk/products/needoh-nice-cream-cone"
+  },
+  "Funhouse Toys|needoh-nice-cream-squishy-fidget-toy-one-colour-picked-at-random": {
+   "available": false,
+   "options": {},
+   "price": "£0.00",
+   "title": "NeeDoh Nice Cream Squishy Fidget Toy - One Colour Picked at Random",
+   "url": "https://funhousetoys.co.uk/products/needoh-nice-cream-squishy-fidget-toy-one-colour-picked-at-random"
   },
   "Funhouse Toys|needoh-nice-ice-baby-cube": {
    "available": false,
