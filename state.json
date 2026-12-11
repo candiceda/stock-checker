@@ -285,11 +285,11 @@
    "needoh-candy-swirl-nice-cube",
    "needoh-mello-mallo-rt9818",
    "needoh-nice-cube-stress-ball",
-   "teenie-needoh-cool-cats",
-   "teenie-needoh-fuzz-ball",
-   "sploot-splat-needoh",
    "needoh-nice-cube-swirl-rt9817",
-   "super-needoh-fuzz-ball"
+   "sploot-splat-needoh",
+   "super-needoh-fuzz-ball",
+   "teenie-needoh-cool-cats",
+   "teenie-needoh-fuzz-ball"
   ],
   "Simply Toys": [],
   "So Realistic": [],
@@ -389,7 +389,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998324,
+ "full_scan_slot": 998325,
  "last_checked": {
   "Austins": 1796984880.1095176,
   "Hobbycraft": 1796984880.1092784,
