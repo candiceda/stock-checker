@@ -20,6 +20,7 @@
   "stock|Jukupop|needoh nice cube candy swirl fidget toy": 1796983961.9862263,
   "stock|Jukupop|speks gump christmas tree": 1796982089.9253445,
   "stock|Jukupop|teenie needoh cool cats kittens fidget toy set - sensory toy": 1796991297.5647054,
+  "stock|Plush Paradise|needoh dream drop sensory fidget toy (x1 supplied) approx 2.25 inch – limited to x1 colour per customer/household": 1797008629.7384775,
   "stock|Scribbler|needoh nice cube stress ball": 1796983721.6586971,
   "stock|Scribbler|needoh nice cube swirl": 1796983721.5872886,
   "stock|Scribbler|needoh snow crunch stress ball": 1796983721.6939874,
@@ -277,7 +278,9 @@
    "needoh-advent-calendar-2025",
    "teeny-jack-glow-lanterns-pack-of-three-needoh"
   ],
-  "Plush Paradise": [],
+  "Plush Paradise": [
+   "needoh-dream-drop-sensory-fidget-toy"
+  ],
   "Polhill Garden Centre": [],
   "Rainbow Nation": [],
   "Roskai": [
@@ -394,7 +397,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998337,
+ "full_scan_slot": 998338,
  "last_checked": {
   "Austins": 1797008464.4934886,
   "Hobbycraft": 1797008464.493211,
@@ -5841,6 +5844,17 @@
    "price": "£4.75",
    "title": "Teeny Jack-Glow Lanterns Pack of Three Needoh",
    "url": "https://papertiger.co.uk/products/teeny-jack-glow-lanterns-pack-of-three-needoh"
+  },
+  "Plush Paradise|needoh-dream-drop-sensory-fidget-toy": {
+   "available": true,
+   "checkout": "https://plushparadise.co.uk/cart/68302720958845:1",
+   "options": {
+    "68302720958845": "Blue",
+    "68302721057149": "Purple"
+   },
+   "price": "£9.99",
+   "title": "NeeDoh Dream Drop Sensory Fidget Toy (x1 Supplied) Approx 2.25 Inch – Limited to x1 Colour per Customer/Household",
+   "url": "https://plushparadise.co.uk/products/needoh-dream-drop-sensory-fidget-toy"
   },
   "Plush Paradise|needoh-gumdrop-sensory-fidget-toy": {
    "available": false,
