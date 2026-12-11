@@ -410,6 +410,7 @@
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
   "Jadlam Toys|needoh-polar-glow-penguins-squishy-sensory-toy": 1796945893.0008123,
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": 1796983996.530698,
+  "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": 1796984088.382327,
   "Jukupop|speks-gump-christmas-tree": 1796982196.3547282,
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": 1796870438.7970104,
   "Science Museum Shop|needoh-niceberg": 1796905876.6355236,
@@ -470,6 +471,9 @@
   },
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": {
    "57655225418052": 1796983996.530698
+  },
+  "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": {
+   "57411892773188": 1796984088.382327
   },
   "Jukupop|speks-gump-christmas-tree": {
    "57951782469956": 1796982196.3547282
@@ -5100,11 +5104,8 @@
    "url": "https://jukupop.com/products/needoh-nice-cube-anti-stress-sensory-adhd-fidget-toy-3-translucent-colors-1-sent-non-toxic-maltose-sugar"
   },
   "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": {
-   "available": true,
-   "checkout": "https://jukupop.com/cart/57411892773188:1",
-   "options": {
-    "57411892773188": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£7.99",
    "title": "NeeDoh Nice Cube Candy Swirl Fidget Toy",
    "url": "https://jukupop.com/products/needoh-nice-cube-candy-swirl-fidget-toy"
