@@ -3,6 +3,7 @@
   "listing|JKDIRECT|needoh nice lump of coal - us exclusive": 1796890841.0805757,
   "stock|Chocoloons|needoh nice cube swirl - assorted": 1796934130.0053537,
   "stock|Funhouse Toys|needoh swirl cube - set of 4": 1796925233.426816,
+  "stock|Funkytoystore|needoh dream drop sparkle fidget toy": 1796974700.7127156,
   "stock|JKDIRECT|needoh colour change cube! - random colour": 1796890467.431027,
   "stock|JKDIRECT|needoh mini groovy jewel - random colour": 1796889619.9563994,
   "stock|JKDIRECT|needoh nice berg blue": 1796890602.3441896,
@@ -2454,8 +2455,11 @@
    "url": "https://www.funkytoystore.com/products/needoh-candy-swirl-nice-cube"
   },
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.funkytoystore.com/cart/58084253368651:1",
+   "options": {
+    "58084253368651": "Blue"
+   },
    "price": "£20.00",
    "title": "NeeDoh Dream Drop Sparkle Fidget Toy",
    "url": "https://www.funkytoystore.com/products/needoh-dream-drop-sparkle-fidget-toy"
