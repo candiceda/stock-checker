@@ -13,6 +13,7 @@
   "stock|JKDIRECT|needoh teenie ripples": 1796890116.5862699,
   "stock|JKDIRECT|needoh teenie swirl": 1796890467.5272722,
   "stock|JKDIRECT|needoh teenie twirl the groovy glob": 1796889619.924575,
+  "stock|The Dyslexia Shop|needoh gumdrop": 1796976477.0341854,
   "stock|The Fidget Works|needoh nice berg": 1796975045.3502922
  },
  "baselined": [
@@ -4034,7 +4035,7 @@
   "JKDIRECT|needoh-funky-pup": {
    "available": false,
    "options": {},
-   "price": "£29.00",
+   "price": "£30.00",
    "title": "NeeDoh Funky Pup",
    "url": "https://jkdirectstore.com/products/needoh-funky-pup"
   },
@@ -4046,7 +4047,7 @@
     "55435987583303": "Orange",
     "55435987648839": "Purple"
    },
-   "price": "£29.00",
+   "price": "£30.00",
    "title": "NeeDoh Fuzzball (All Variants) w/ Sticker Sheet",
    "url": "https://jkdirectstore.com/products/needoh-fuzzball-flower-power"
   },
@@ -4121,7 +4122,7 @@
    "options": {
     "55505951162695": "Default Title"
    },
-   "price": "£165.00",
+   "price": "£166.00",
    "title": "NeeDoh Hot Shots Football - RARE DISCONTINUED",
    "url": "https://jkdirectstore.com/products/needoh-hot-shots-football-rare-discontinued"
   },
@@ -6180,7 +6181,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£7.89",
+   "price": "£7.91",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -6194,21 +6195,21 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£9.21",
+   "price": "£9.23",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
   "Scribbler|needoh-mello-mallo-rt9818": {
    "available": false,
    "options": {},
-   "price": "£7.89",
+   "price": "£7.91",
    "title": "NeeDoh Mello Mallo",
    "url": "https://www.scribbler.com/products/needoh-mello-mallo-rt9818"
   },
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£9.21",
+   "price": "£9.23",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
@@ -6229,14 +6230,14 @@
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£9.21",
+   "price": "£9.23",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£9.21",
+   "price": "£9.23",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
@@ -6800,8 +6801,11 @@
    "url": "https://www.thedyslexiashop.co.uk/products/needoh-good-vibes-only"
   },
   "The Dyslexia Shop|needoh-gumdrop": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.thedyslexiashop.co.uk/cart/45314258665721:1",
+   "options": {
+    "45314258665721": "Default Title"
+   },
    "price": "£9.98",
    "title": "NeeDoh Gumdrop",
    "url": "https://www.thedyslexiashop.co.uk/products/needoh-gumdrop"
