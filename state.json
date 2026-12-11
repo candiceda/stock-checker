@@ -380,11 +380,11 @@
  },
  "full_scan_slot": 998322,
  "last_checked": {
-  "Austins": 1796979684.8299851,
-  "Hobbycraft": 1796979684.8295593,
-  "John Lewis": 1796979684.8295412,
-  "Toytown": 1796979684.8275657,
-  "Urban Outfitters": 1796979684.829028
+  "Austins": 1796980179.1669369,
+  "Hobbycraft": 1796980179.1665733,
+  "John Lewis": 1796980179.1665456,
+  "Toytown": 1796980179.164776,
+  "Urban Outfitters": 1796980179.1660378
  },
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
@@ -3889,7 +3889,7 @@
   "JKDIRECT|needoh-baby-boos-3-pack": {
    "available": false,
    "options": {},
-   "price": "£33.00",
+   "price": "£34.00",
    "title": "NeeDoh Baby Boos 3 Pack",
    "url": "https://jkdirectstore.com/products/needoh-baby-boos-3-pack"
   },
@@ -3963,7 +3963,7 @@
   "JKDIRECT|needoh-color-change-4-pack": {
    "available": false,
    "options": {},
-   "price": "£33.00",
+   "price": "£34.00",
    "title": "NeeDoh Color Change - 4 Pack",
    "url": "https://jkdirectstore.com/products/needoh-color-change-4-pack"
   },
@@ -4007,14 +4007,14 @@
   "JKDIRECT|needoh-dohjees-series-2-random-character-rare": {
    "available": false,
    "options": {},
-   "price": "£33.00",
+   "price": "£34.00",
    "title": "NeeDoh Dohjees Series 2 - Random Character RARE!",
    "url": "https://jkdirectstore.com/products/needoh-dohjees-series-2-random-character-rare"
   },
   "JKDIRECT|needoh-donut-holes-6-needohs-in-1-us-edition": {
    "available": false,
    "options": {},
-   "price": "£66.00",
+   "price": "£67.00",
    "title": "NeeDoh Donut Holes - 6 NeeDohs in 1 - US Edition",
    "url": "https://jkdirectstore.com/products/needoh-donut-holes-6-needohs-in-1-us-edition"
   },
@@ -4081,7 +4081,7 @@
   "JKDIRECT|needoh-gobs-of-globs-18-teenie-groovy-globs": {
    "available": false,
    "options": {},
-   "price": "£66.00",
+   "price": "£67.00",
    "title": "NeeDoh Gobs Of Globs 18 Teenie Groovy Globs - 18 NEEDOHS IN 1!",
    "url": "https://jkdirectstore.com/products/needoh-gobs-of-globs-18-teenie-groovy-globs"
   },
@@ -4116,7 +4116,7 @@
   "JKDIRECT|needoh-gummy-bear": {
    "available": false,
    "options": {},
-   "price": "£37.00",
+   "price": "£38.00",
    "title": "NeeDoh Gummy Bear",
    "url": "https://jkdirectstore.com/products/needoh-gummy-bear"
   },
@@ -4170,7 +4170,7 @@
   "JKDIRECT|needoh-knittens": {
    "available": false,
    "options": {},
-   "price": "£33.00",
+   "price": "£34.00",
    "title": "NeeDoh Knittens",
    "url": "https://jkdirectstore.com/products/needoh-knittens"
   },
@@ -4274,7 +4274,7 @@
   "JKDIRECT|needoh-nice-sicle": {
    "available": false,
    "options": {},
-   "price": "£37.00",
+   "price": "£38.00",
    "title": "NeeDoh Nice-Sicle - Random Colour",
    "url": "https://jkdirectstore.com/products/needoh-nice-sicle"
   },
@@ -4333,7 +4333,7 @@
    "options": {
     "55392445497671": "Default Title"
    },
-   "price": "£33.00",
+   "price": "£34.00",
    "title": "Needoh Snowball Crunch Bundle w/ Sticker Pack",
    "url": "https://jkdirectstore.com/products/needoh-snowball-crunch-bundle-w-sticker-pack"
   },
@@ -4563,7 +4563,7 @@
   "JKDIRECT|untitled-30-oct-at-15-03": {
    "available": false,
    "options": {},
-   "price": "£33.00",
+   "price": "£34.00",
    "title": "NeeDoh Jelly Squish",
    "url": "https://jkdirectstore.com/products/untitled-30-oct-at-15-03"
   },
@@ -6185,7 +6185,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£7.91",
+   "price": "£7.92",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -6199,21 +6199,21 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£9.23",
+   "price": "£9.24",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
   "Scribbler|needoh-mello-mallo-rt9818": {
    "available": false,
    "options": {},
-   "price": "£7.91",
+   "price": "£7.92",
    "title": "NeeDoh Mello Mallo",
    "url": "https://www.scribbler.com/products/needoh-mello-mallo-rt9818"
   },
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£9.23",
+   "price": "£9.24",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
@@ -6234,14 +6234,14 @@
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£9.23",
+   "price": "£9.24",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£9.23",
+   "price": "£9.24",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
