@@ -388,11 +388,11 @@
  },
  "full_scan_slot": 998324,
  "last_checked": {
-  "Austins": 1796983474.6774058,
-  "Hobbycraft": 1796983474.6769724,
-  "John Lewis": 1796983474.6769497,
-  "Toytown": 1796983474.6748707,
-  "Urban Outfitters": 1796983474.6762214
+  "Austins": 1796983943.6212068,
+  "Hobbycraft": 1796983943.6207652,
+  "John Lewis": 1796983943.6207478,
+  "Toytown": 1796983943.618519,
+  "Urban Outfitters": 1796983943.620077
  },
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
@@ -409,6 +409,9 @@
   "Jukupop|speks-gump-christmas-tree": 1796982196.3547282,
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": 1796870438.7970104,
   "Science Museum Shop|needoh-niceberg": 1796905876.6355236,
+  "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": 1796983943.6203628,
+  "Scribbler|sploot-splat-needoh": 1796983943.6203384,
+  "Scribbler|teenie-needoh-fuzz-ball": 1796983943.6203504,
   "The Dyslexia Shop|needoh-gumdrop": 1796976819.579967,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1796923768.2458646
  },
@@ -469,6 +472,15 @@
   },
   "Science Museum Shop|needoh-niceberg": {
    "55310193951104": 1796905876.6355236
+  },
+  "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
+   "43198001021135": 1796983943.6203628
+  },
+  "Scribbler|sploot-splat-needoh": {
+   "65379146269049": 1796983943.6203384
+  },
+  "Scribbler|teenie-needoh-fuzz-ball": {
+   "64768970129785": 1796983943.6203504
   },
   "The Dyslexia Shop|needoh-gumdrop": {
    "45314258665721": 1796976819.579967
@@ -6203,11 +6215,8 @@
    "url": "https://shop.sciencemuseum.org.uk/products/needoh-niceberg"
   },
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
-   "available": true,
-   "checkout": "https://www.scribbler.com/cart/43198001021135:1",
-   "options": {
-    "43198001021135": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£13.21",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
@@ -6254,11 +6263,8 @@
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
   "Scribbler|sploot-splat-needoh": {
-   "available": true,
-   "checkout": "https://www.scribbler.com/cart/65379146269049:1",
-   "options": {
-    "65379146269049": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£13.21",
    "title": "Sploot Splat Needoh",
    "url": "https://www.scribbler.com/products/sploot-splat-needoh"
@@ -6278,11 +6284,8 @@
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
-   "available": true,
-   "checkout": "https://www.scribbler.com/cart/64768970129785:1",
-   "options": {
-    "64768970129785": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£13.21",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
