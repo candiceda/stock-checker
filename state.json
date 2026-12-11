@@ -378,11 +378,11 @@
  },
  "full_scan_slot": 998318,
  "last_checked": {
-  "Austins": 1796972523.6903026,
-  "Hobbycraft": 1796972523.6899657,
-  "John Lewis": 1796972523.689938,
-  "Toytown": 1796972523.6882148,
-  "Urban Outfitters": 1796972523.6894276
+  "Austins": 1796973021.9874573,
+  "Hobbycraft": 1796973021.9870439,
+  "John Lewis": 1796973021.9870183,
+  "Toytown": 1796973021.9852035,
+  "Urban Outfitters": 1796973021.9864085
  },
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
@@ -4470,7 +4470,7 @@
   "JKDIRECT|needoh-teenie-fuzzball-barnyard-damaged-box": {
    "available": false,
    "options": {},
-   "price": "£79.00",
+   "price": "£80.00",
    "title": "NeeDoh Teenie Fuzzball Farmyard",
    "url": "https://jkdirectstore.com/products/needoh-teenie-fuzzball-barnyard-damaged-box"
   },
@@ -6193,7 +6193,7 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£9.20",
+   "price": "£9.21",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
@@ -6207,7 +6207,7 @@
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£9.20",
+   "price": "£9.21",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
@@ -6228,14 +6228,14 @@
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£9.20",
+   "price": "£9.21",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£9.20",
+   "price": "£9.21",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
