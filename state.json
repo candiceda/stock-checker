@@ -379,10 +379,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1797006695.5530877,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -399,11 +395,11 @@
  },
  "full_scan_slot": 998338,
  "last_checked": {
-  "Austins": 1797008464.4934886,
-  "Hobbycraft": 1797008464.493211,
-  "John Lewis": 1797008464.4932003,
-  "Toytown": 1797008464.4922366,
-  "Urban Outfitters": 1797008464.4929585
+  "Austins": 1797008992.5593843,
+  "Hobbycraft": 1797008992.558934,
+  "John Lewis": 1797008992.558917,
+  "Toytown": 1797008992.5568407,
+  "Urban Outfitters": 1797008992.5583417
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -6270,7 +6266,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£13.17",
+   "price": "£13.16",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -6284,56 +6280,56 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£13.17",
+   "price": "£13.16",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
   "Scribbler|needoh-mello-mallo-rt9818": {
    "available": false,
    "options": {},
-   "price": "£13.17",
+   "price": "£13.16",
    "title": "NeeDoh Mello Mallo",
    "url": "https://www.scribbler.com/products/needoh-mello-mallo-rt9818"
   },
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£13.17",
+   "price": "£13.16",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£13.17",
+   "price": "£13.16",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
   "Scribbler|sploot-splat-needoh": {
    "available": false,
    "options": {},
-   "price": "£13.17",
+   "price": "£13.16",
    "title": "Sploot Splat Needoh",
    "url": "https://www.scribbler.com/products/sploot-splat-needoh"
   },
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.76",
+   "price": "£19.75",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£13.17",
+   "price": "£13.16",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£13.17",
+   "price": "£13.16",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
