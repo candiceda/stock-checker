@@ -394,11 +394,11 @@
  },
  "full_scan_slot": 998331,
  "last_checked": {
-  "Austins": 1796996398.32048,
-  "Hobbycraft": 1796996398.3201447,
-  "John Lewis": 1796996398.3201344,
-  "Toytown": 1796996398.3187065,
-  "Urban Outfitters": 1796996398.3197389
+  "Austins": 1796996869.3488667,
+  "Hobbycraft": 1796996869.3486705,
+  "John Lewis": 1796996869.3486629,
+  "Toytown": 1796996869.3472893,
+  "Urban Outfitters": 1796996869.348364
  },
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
@@ -408,6 +408,7 @@
   "JKDIRECT|needoh-gum-drop": 1796870438.7967963,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": 1796982643.177986,
+  "JKDIRECT|needoh-super-fuzzball": 1796996869.3486032,
   "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
@@ -455,6 +456,11 @@
   },
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": {
    "55392445497671": 1796982643.177986
+  },
+  "JKDIRECT|needoh-super-fuzzball": {
+   "55500721291591": 1796996869.3486032,
+   "55500721324359": 1796996869.3486032,
+   "55500721357127": 1796996869.3486032
   },
   "JKDIRECT|needoh-teenie-cool-cube": {
    "55651766075719": 1796891333.027804,
@@ -4416,13 +4422,8 @@
    "url": "https://jkdirectstore.com/products/needoh-sugar-skull-cats"
   },
   "JKDIRECT|needoh-super-fuzzball": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55500721291591:1",
-   "options": {
-    "55500721291591": "Pink",
-    "55500721324359": "Purple",
-    "55500721357127": "Green"
-   },
+   "available": false,
+   "options": {},
    "price": "£53.00",
    "title": "NeeDoh Super Fuzzball",
    "url": "https://jkdirectstore.com/products/needoh-super-fuzzball"
