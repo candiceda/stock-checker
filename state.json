@@ -13,6 +13,7 @@
   "stock|JKDIRECT|needoh teenie ripples": 1796890116.5862699,
   "stock|JKDIRECT|needoh teenie swirl": 1796890467.5272722,
   "stock|JKDIRECT|needoh teenie twirl the groovy glob": 1796889619.924575,
+  "stock|Jadlam Toys|needoh polar glow penguin - assorted": 1796994479.545156,
   "stock|Jukupop|jukupop stocking filler bundle - includes needoh – 4 sensory squishy toys": 1796984673.5739408,
   "stock|Jukupop|needoh nice cube candy swirl fidget toy": 1796983961.9862263,
   "stock|Jukupop|speks gump christmas tree": 1796982089.9253445,
@@ -393,11 +394,11 @@
  },
  "full_scan_slot": 998330,
  "last_checked": {
-  "Austins": 1796993971.4902205,
-  "Hobbycraft": 1796993971.4897923,
-  "John Lewis": 1796993971.4897752,
-  "Toytown": 1796993971.48767,
-  "Urban Outfitters": 1796993971.4891667
+  "Austins": 1796994479.6865423,
+  "Hobbycraft": 1796994479.686275,
+  "John Lewis": 1796994479.6862473,
+  "Toytown": 1796994479.6845884,
+  "Urban Outfitters": 1796994479.685722
  },
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
@@ -410,7 +411,6 @@
   "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
-  "Jadlam Toys|needoh-polar-glow-penguins-squishy-sensory-toy": 1796945893.0008123,
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": 1796984708.6565976,
   "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": 1796984088.382327,
   "Jukupop|speks-gump-christmas-tree": 1796982196.3547282,
@@ -470,9 +470,6 @@
   },
   "JKDIRECT|world-s-smallest-needoh": {
    "55817118187847": 1796870438.796866
-  },
-  "Jadlam Toys|needoh-polar-glow-penguins-squishy-sensory-toy": {
-   "54861305807185": 1796945893.0008123
   },
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": {
    "57655225418052": 1796984708.6565976
@@ -4169,7 +4166,7 @@
   "JKDIRECT|needoh-gummy-bear": {
    "available": false,
    "options": {},
-   "price": "£37.00",
+   "price": "£38.00",
    "title": "NeeDoh Gummy Bear",
    "url": "https://jkdirectstore.com/products/needoh-gummy-bear"
   },
@@ -4327,7 +4324,7 @@
   "JKDIRECT|needoh-nice-sicle": {
    "available": false,
    "options": {},
-   "price": "£37.00",
+   "price": "£38.00",
    "title": "NeeDoh Nice-Sicle - Random Colour",
    "url": "https://jkdirectstore.com/products/needoh-nice-sicle"
   },
@@ -4817,8 +4814,11 @@
    "url": "https://www.jadlamracingmodels.com/products/needoh-niceberg-swirl-large-ice-cube-sensory-fidget-toy"
   },
   "Jadlam Toys|needoh-polar-glow-penguins-squishy-sensory-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.jadlamracingmodels.com/cart/54861305807185:1",
+   "options": {
+    "54861305807185": "Default Title"
+   },
    "price": "£9.99",
    "title": "NeeDoh Polar Glow Penguin - Assorted",
    "url": "https://www.jadlamracingmodels.com/products/needoh-polar-glow-penguins-squishy-sensory-toy"
@@ -6242,7 +6242,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£13.20",
+   "price": "£13.21",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -6256,14 +6256,14 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£13.20",
+   "price": "£13.21",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
   "Scribbler|needoh-mello-mallo-rt9818": {
    "available": false,
    "options": {},
-   "price": "£13.20",
+   "price": "£13.21",
    "title": "NeeDoh Mello Mallo",
    "url": "https://www.scribbler.com/products/needoh-mello-mallo-rt9818"
   },
@@ -6273,42 +6273,42 @@
    "options": {
     "55163390787961": "Default Title"
    },
-   "price": "£13.20",
+   "price": "£13.21",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£13.20",
+   "price": "£13.21",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
   "Scribbler|sploot-splat-needoh": {
    "available": false,
    "options": {},
-   "price": "£13.20",
+   "price": "£13.21",
    "title": "Sploot Splat Needoh",
    "url": "https://www.scribbler.com/products/sploot-splat-needoh"
   },
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.81",
+   "price": "£19.82",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£13.20",
+   "price": "£13.21",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£13.20",
+   "price": "£13.21",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
