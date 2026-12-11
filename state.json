@@ -4,6 +4,7 @@
   "stock|Bigjigs Toys|needoh nice cube super solid squish stress relieving fidget toy": 1797002377.0570354,
   "stock|Chocoloons|needoh nice cube swirl - assorted": 1796934130.0053537,
   "stock|Funhouse Toys|needoh swirl cube - set of 4": 1796925233.426816,
+  "stock|Funky Fidgets|needoh teenie fuzz ball": 1797009513.244017,
   "stock|Funkytoystore|needoh dream drop sparkle fidget toy": 1796974700.7127156,
   "stock|JKDIRECT|needoh colour change cube! - random colour": 1796890467.431027,
   "stock|JKDIRECT|needoh mini groovy jewel - random colour": 1796889619.9563994,
@@ -2498,8 +2499,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-teenie-swirls"
   },
   "Funky Fidgets|needoh-tiny-fuzz": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/56240483238267:1",
+   "options": {
+    "56240483238267": "4 pack"
+   },
    "price": "£11.00",
    "title": "NeeDoh Teenie Fuzz Ball",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-tiny-fuzz"
