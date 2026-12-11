@@ -16,6 +16,7 @@
   "stock|Jukupop|jukupop stocking filler bundle - includes needoh – 4 sensory squishy toys": 1796984673.5739408,
   "stock|Jukupop|needoh nice cube candy swirl fidget toy": 1796983961.9862263,
   "stock|Jukupop|speks gump christmas tree": 1796982089.9253445,
+  "stock|Jukupop|teenie needoh cool cats kittens fidget toy set - sensory toy": 1796991297.5647054,
   "stock|Scribbler|needoh nice cube stress ball": 1796983721.6586971,
   "stock|Scribbler|needoh nice cube swirl": 1796983721.5872886,
   "stock|Scribbler|needoh snow crunch stress ball": 1796983721.6939874,
@@ -5259,8 +5260,11 @@
    "url": "https://jukupop.com/products/super-needoh-fuzz-ball-giant-fuzzy-stress-ball-sensory-toy"
   },
   "Jukupop|teenie-needoh-cool-cats-fidget-toy-set-pack-of-3-sensory-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jukupop.com/cart/57797842501956:1",
+   "options": {
+    "57797842501956": "3PK"
+   },
    "price": "£7.99",
    "title": "Teenie NeeDoh Cool Cats Kittens Fidget Toy Set - Sensory Toy",
    "url": "https://jukupop.com/products/teenie-needoh-cool-cats-fidget-toy-set-pack-of-3-sensory-toy"
