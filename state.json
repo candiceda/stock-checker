@@ -404,13 +404,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998345,
+ "full_scan_slot": 998346,
  "last_checked": {
-  "Austins": 1797022519.610772,
-  "Hobbycraft": 1797022519.61042,
-  "John Lewis": 1797022519.6103933,
-  "Toytown": 1797022519.6085598,
-  "Urban Outfitters": 1797022519.6098404
+  "Austins": 1797023013.275852,
+  "Hobbycraft": 1797023013.2754714,
+  "John Lewis": 1797023013.2754512,
+  "Toytown": 1797023013.2735565,
+  "Urban Outfitters": 1797023013.2748926
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -419,8 +419,10 @@
   "Funky Fidgets|needoh-tiny-fuzz": 1797019360.1530817,
   "JKDIRECT|needoh-candy-swirl-bundle": 1796870438.7968795,
   "JKDIRECT|needoh-gum-drop": 1796870438.7967963,
+  "JKDIRECT|needoh-nice-berg": 1797023013.2753558,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": 1796982643.177986,
+  "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
   "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
@@ -469,6 +471,9 @@
    "55506058379591": 1796870438.7967963,
    "55546852802887": 1796870438.7967963
   },
+  "JKDIRECT|needoh-nice-berg": {
+   "55436028576071": 1797023013.2753558
+  },
   "JKDIRECT|needoh-nice-cube-blue": {
    "55700378386759": 1796870438.796852,
    "55700378419527": 1796870438.796852,
@@ -479,6 +484,9 @@
   },
   "JKDIRECT|needoh-super-fuzzball": {
    "55500721291591": 1797003650.4995222
+  },
+  "JKDIRECT|needoh-swirl-pink-white-black-purple": {
+   "55395491512647": 1797023013.2753413
   },
   "JKDIRECT|needoh-teenie-cool-cube": {
    "55651766075719": 1796891333.027804,
@@ -4294,11 +4302,8 @@
    "url": "https://jkdirectstore.com/products/needoh-mellow-mallow"
   },
   "JKDIRECT|needoh-nice-berg": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55436028576071:1",
-   "options": {
-    "55436028576071": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£27.00",
    "title": "NeeDoh Nice Berg Blue",
    "url": "https://jkdirectstore.com/products/needoh-nice-berg"
@@ -4507,11 +4512,8 @@
    "url": "https://jkdirectstore.com/products/needoh-swirl-4-pack"
   },
   "JKDIRECT|needoh-swirl-pink-white-black-purple": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55395491512647:1",
-   "options": {
-    "55395491512647": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£22.00",
    "title": "NeeDoh Swirl Cube - Random Colours",
    "url": "https://jkdirectstore.com/products/needoh-swirl-pink-white-black-purple"
