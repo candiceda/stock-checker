@@ -279,9 +279,7 @@
    "needoh-advent-calendar-2025",
    "teeny-jack-glow-lanterns-pack-of-three-needoh"
   ],
-  "Plush Paradise": [
-   "needoh-dream-drop-sensory-fidget-toy"
-  ],
+  "Plush Paradise": [],
   "Polhill Garden Centre": [],
   "Rainbow Nation": [],
   "Roskai": [
@@ -380,13 +378,13 @@
    "since": 1793206714.6797936,
    "warned": true
   },
+  "Isaac's Treasures": {
+   "since": 1797012389.364642,
+   "warned": false
+  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
-  },
-  "Tink n Stink": {
-   "since": 1797012145.693385,
-   "warned": false
   },
   "Toy-Box Hampshire": {
    "since": 1796484082.755796,
@@ -398,13 +396,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998339,
+ "full_scan_slot": 998340,
  "last_checked": {
-  "Austins": 1797011907.813577,
-  "Hobbycraft": 1797011907.8133287,
-  "John Lewis": 1797011907.81332,
-  "Toytown": 1797011907.8115873,
-  "Urban Outfitters": 1797011907.8128185
+  "Austins": 1797012389.3670268,
+  "Hobbycraft": 1797012389.3666432,
+  "John Lewis": 1797012389.3666282,
+  "Toytown": 1797012389.3646724,
+  "Urban Outfitters": 1797012389.3660276
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
