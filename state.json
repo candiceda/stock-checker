@@ -16,6 +16,7 @@
   "stock|JKDIRECT|needoh teenie ripples": 1796890116.5862699,
   "stock|JKDIRECT|needoh teenie swirl": 1796890467.5272722,
   "stock|JKDIRECT|needoh teenie twirl the groovy glob": 1796889619.924575,
+  "stock|JKDIRECT|speks gump tree": 1797012996.9868546,
   "stock|Jadlam Toys|needoh polar glow penguin - assorted": 1796994479.545156,
   "stock|Jukupop|jukupop stocking filler bundle - includes needoh – 4 sensory squishy toys": 1796984673.5739408,
   "stock|Jukupop|needoh nice cube candy swirl fidget toy": 1796983961.9862263,
@@ -251,7 +252,8 @@
    "needoh-wow-flake-us-exclusive",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh"
+   "world-s-smallest-needoh",
+   "speks-gump-tree"
   ],
   "Jadlam Toys": [],
   "Jukupop": [
@@ -4629,6 +4631,16 @@
    "price": "£42.00",
    "title": "NeeDoh Booper - RARE Discontinued.",
    "url": "https://jkdirectstore.com/products/product"
+  },
+  "JKDIRECT|speks-gump-tree": {
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56352266387783:1",
+   "options": {
+    "56352266387783": "Default Title"
+   },
+   "price": "£18.00",
+   "title": "SPEKS GUMP Tree",
+   "url": "https://jkdirectstore.com/products/speks-gump-tree"
   },
   "JKDIRECT|untitled-30-oct-at-15-03": {
    "available": false,
