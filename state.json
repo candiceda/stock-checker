@@ -386,10 +386,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1797020739.198884,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -456,7 +452,8 @@
    "56240483238267": 1797019360.1530817
   },
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": {
-   "58084253368651": 1796975045.3497436
+   "58084253368651": 1796975045.3497436,
+   "68308214022475": 1797023164.6455977
   },
   "JKDIRECT|needoh-candy-swirl-bundle": {
    "55435957403975": 1796870438.7968795
@@ -2575,9 +2572,8 @@
   },
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": {
    "available": true,
-   "checkout": "https://www.funkytoystore.com/cart/68308214022475:1",
+   "checkout": "https://www.funkytoystore.com/cart/68308214055243:1",
    "options": {
-    "68308214022475": "Blue / Pink",
     "68308214055243": "Purple / Purple"
    },
    "price": "£20.00",
