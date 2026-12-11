@@ -5,7 +5,7 @@
   "stock|Chocoloons|needoh nice cube swirl - assorted": 1796934130.0053537,
   "stock|Funhouse Toys|needoh swirl cube - set of 4": 1796925233.426816,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1797009513.244017,
-  "stock|Funkytoystore|needoh dream drop sparkle fidget toy": 1796974700.7127156,
+  "stock|Funkytoystore|needoh dream drop sparkle fidget toy": 1797014611.030367,
   "stock|JKDIRECT|needoh colour change cube! - random colour": 1796890467.431027,
   "stock|JKDIRECT|needoh mini groovy jewel - random colour": 1796889619.9563994,
   "stock|JKDIRECT|needoh nice berg blue": 1796890602.3441896,
@@ -407,7 +407,6 @@
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
   "Funhouse Toys|needoh-swirl-cube-set-of-4": 1796925367.4475884,
   "Funky Fidgets|needoh-tiny-fuzz": 1797009625.5270603,
-  "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": 1796975045.3497436,
   "JKDIRECT|needoh-candy-swirl-bundle": 1796870438.7968795,
   "JKDIRECT|needoh-gum-drop": 1796870438.7967963,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
@@ -2536,8 +2535,12 @@
    "url": "https://www.funkytoystore.com/products/needoh-candy-swirl-nice-cube"
   },
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.funkytoystore.com/cart/68308214022475:1",
+   "options": {
+    "68308214022475": "Blue / Pink",
+    "68308214055243": "Purple / Purple"
+   },
    "price": "£20.00",
    "title": "NeeDoh Dream Drop Sparkle Fidget Toy",
    "url": "https://www.funkytoystore.com/products/needoh-dream-drop-sparkle-fidget-toy"
