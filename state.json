@@ -380,11 +380,11 @@
  },
  "full_scan_slot": 998320,
  "last_checked": {
-  "Austins": 1796976351.5508213,
-  "Hobbycraft": 1796976351.5505126,
-  "John Lewis": 1796976351.5505016,
-  "Toytown": 1796976351.548682,
-  "Urban Outfitters": 1796976351.550082
+  "Austins": 1796976819.5821812,
+  "Hobbycraft": 1796976819.5818512,
+  "John Lewis": 1796976819.5818367,
+  "Toytown": 1796976819.5801938,
+  "Urban Outfitters": 1796976819.5813327
  },
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
@@ -399,6 +399,7 @@
   "Jadlam Toys|needoh-polar-glow-penguins-squishy-sensory-toy": 1796945893.0008123,
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": 1796870438.7970104,
   "Science Museum Shop|needoh-niceberg": 1796905876.6355236,
+  "The Dyslexia Shop|needoh-gumdrop": 1796976819.579967,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1796923768.2458646
  },
  "opt_gone": {
@@ -452,6 +453,9 @@
   },
   "Science Museum Shop|needoh-niceberg": {
    "55310193951104": 1796905876.6355236
+  },
+  "The Dyslexia Shop|needoh-gumdrop": {
+   "45314258665721": 1796976819.579967
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
    "55797200355713": 1796923768.2458646
@@ -6801,11 +6805,8 @@
    "url": "https://www.thedyslexiashop.co.uk/products/needoh-good-vibes-only"
   },
   "The Dyslexia Shop|needoh-gumdrop": {
-   "available": true,
-   "checkout": "https://www.thedyslexiashop.co.uk/cart/45314258665721:1",
-   "options": {
-    "45314258665721": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£9.98",
    "title": "NeeDoh Gumdrop",
    "url": "https://www.thedyslexiashop.co.uk/products/needoh-gumdrop"
