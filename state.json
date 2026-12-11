@@ -1,5 +1,6 @@
 {
  "announced": {
+  "listing|Funhouse Toys|needoh cool cats teenie velvet squeeze mini cat fidget toy 4 pack": 1797020868.4410658,
   "listing|Funhouse Toys|needoh niceberg swirl super solid squish large cube sensory fidget toy": 1797020265.2194836,
   "listing|JKDIRECT|needoh nice lump of coal - us exclusive": 1796890841.0805757,
   "stock|Bigjigs Toys|needoh nice cube super solid squish stress relieving fidget toy": 1797002377.0570354,
@@ -171,7 +172,8 @@
    "needoh-swirl-cube-set-of-4",
    "scrunchems-marshmallow-foam-squishy",
    "super-needoh-fuzzball",
-   "needoh-niceberg-swirl-super-solid-squish-large-cube-sensory-fidget-toy"
+   "needoh-niceberg-swirl-super-solid-squish-large-cube-sensory-fidget-toy",
+   "needoh-cool-cats-teenie-velvet-squeeze-mini-cat-fidget-toy-4-pack"
   ],
   "Funky Fidgets": [
    "coming-soon",
@@ -2309,6 +2311,13 @@
    "price": "£23.99",
    "title": "NeeDoh Colour Change Cube - 3 Pack: 1x Pink, 1x Yellow, 1x Blue",
    "url": "https://funhousetoys.co.uk/products/needoh-colour-change-cube-3-pack-1x-pink-1x-yellow-1x-blue"
+  },
+  "Funhouse Toys|needoh-cool-cats-teenie-velvet-squeeze-mini-cat-fidget-toy-4-pack": {
+   "available": false,
+   "options": {},
+   "price": "£9.99",
+   "title": "NeeDoh Cool Cats Teenie Velvet Squeeze Mini Cat Fidget Toy 4 Pack",
+   "url": "https://funhousetoys.co.uk/products/needoh-cool-cats-teenie-velvet-squeeze-mini-cat-fidget-toy-4-pack"
   },
   "Funhouse Toys|needoh-donut-colour-picked-at-random": {
    "available": false,
