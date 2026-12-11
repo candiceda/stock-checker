@@ -1,5 +1,6 @@
 {
  "announced": {
+  "listing|Funhouse Toys|needoh niceberg swirl super solid squish large cube sensory fidget toy": 1797020265.2194836,
   "listing|JKDIRECT|needoh nice lump of coal - us exclusive": 1796890841.0805757,
   "stock|Bigjigs Toys|needoh nice cube super solid squish stress relieving fidget toy": 1797002377.0570354,
   "stock|Chocoloons|needoh nice cube swirl - assorted": 1796934130.0053537,
@@ -169,7 +170,8 @@
    "needoh-piece-o-cake-new-for-2026-launching-august",
    "needoh-swirl-cube-set-of-4",
    "scrunchems-marshmallow-foam-squishy",
-   "super-needoh-fuzzball"
+   "super-needoh-fuzzball",
+   "needoh-niceberg-swirl-super-solid-squish-large-cube-sensory-fidget-toy"
   ],
   "Funky Fidgets": [
    "coming-soon",
@@ -379,10 +381,6 @@
   "Hobbycraft": {
    "since": 1793206714.6797936,
    "warned": true
-  },
-  "Isaac's Treasures": {
-   "since": 1797017863.4644887,
-   "warned": false
   },
   "John Lewis": {
    "since": 1793206714.6797817,
@@ -2356,6 +2354,13 @@
    "price": "£15.99",
    "title": "Needoh Niceberg - Jumbo Squishy",
    "url": "https://funhousetoys.co.uk/products/needoh-niceberg-jumbo-squishy"
+  },
+  "Funhouse Toys|needoh-niceberg-swirl-super-solid-squish-large-cube-sensory-fidget-toy": {
+   "available": false,
+   "options": {},
+   "price": "£17.99",
+   "title": "NeeDoh Niceberg Swirl Super Solid Squish Large Cube Sensory Fidget Toy",
+   "url": "https://funhousetoys.co.uk/products/needoh-niceberg-swirl-super-solid-squish-large-cube-sensory-fidget-toy"
   },
   "Funhouse Toys|needoh-piece-o-cake-new-for-2026-launching-august": {
    "available": false,
