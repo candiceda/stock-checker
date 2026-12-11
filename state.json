@@ -398,13 +398,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998341,
+ "full_scan_slot": 998342,
  "last_checked": {
-  "Austins": 1797015303.929919,
-  "Hobbycraft": 1797015303.9295766,
-  "John Lewis": 1797015303.9295664,
-  "Toytown": 1797015303.9280198,
-  "Urban Outfitters": 1797015303.9291632
+  "Austins": 1797015801.4460504,
+  "Hobbycraft": 1797015801.4456847,
+  "John Lewis": 1797015801.4456735,
+  "Toytown": 1797015801.4441397,
+  "Urban Outfitters": 1797015801.4452572
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -8031,5 +8031,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1797014560.5992675
+ "saved_at": 1797015801.4460661
 }
