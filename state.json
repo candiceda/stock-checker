@@ -401,19 +401,15 @@
    "since": 1796484082.755796,
    "warned": true
   },
-  "Urban Outfitters": {
-   "since": 1795135986.262788,
-   "warned": true
-  },
   "Waterstones": 2
  },
  "full_scan_slot": 998350,
  "last_checked": {
-  "Austins": 1797030763.11239,
-  "Hobbycraft": 1797030763.1122406,
-  "John Lewis": 1797030763.1122322,
-  "Toytown": 1797030763.1113305,
-  "Urban Outfitters": 1797030763.1120117
+  "Austins": 1797031233.9868674,
+  "Hobbycraft": 1797031233.986644,
+  "John Lewis": 1797031233.9866347,
+  "Toytown": 1797031233.7282848,
+  "Urban Outfitters": 1797031233.729054
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
