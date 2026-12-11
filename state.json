@@ -13,7 +13,7 @@
   "stock|JKDIRECT|needoh teenie ripples": 1796890116.5862699,
   "stock|JKDIRECT|needoh teenie swirl": 1796890467.5272722,
   "stock|JKDIRECT|needoh teenie twirl the groovy glob": 1796889619.924575,
-  "stock|The Fidget Works|needoh nice berg": 1796925867.62419
+  "stock|The Fidget Works|needoh nice berg": 1796975045.3502922
  },
  "baselined": [
   "Bigjigs Toys",
@@ -359,6 +359,10 @@
    "since": 1793206714.6797936,
    "warned": true
   },
+  "Isaac's Treasures": {
+   "since": 1796975045.3491335,
+   "warned": false
+  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -384,6 +388,7 @@
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
   "Funhouse Toys|needoh-swirl-cube-set-of-4": 1796925367.4475884,
+  "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": 1796975045.3497436,
   "JKDIRECT|needoh-candy-swirl-bundle": 1796870438.7968795,
   "JKDIRECT|needoh-gum-drop": 1796870438.7967963,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
@@ -393,7 +398,6 @@
   "Jadlam Toys|needoh-polar-glow-penguins-squishy-sensory-toy": 1796945893.0008123,
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": 1796870438.7970104,
   "Science Museum Shop|needoh-niceberg": 1796905876.6355236,
-  "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1796941662.513702,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1796923768.2458646
  },
  "opt_gone": {
@@ -402,6 +406,9 @@
   },
   "Funhouse Toys|needoh-swirl-cube-set-of-4": {
    "60571884912985": 1796925367.4475884
+  },
+  "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": {
+   "58084253368651": 1796975045.3497436
   },
   "JKDIRECT|needoh-candy-swirl-bundle": {
    "55435957403975": 1796870438.7968795
@@ -444,9 +451,6 @@
   },
   "Science Museum Shop|needoh-niceberg": {
    "55310193951104": 1796905876.6355236
-  },
-  "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
-   "55588184326529": 1796941662.513702
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
    "55797200355713": 1796923768.2458646
@@ -2455,11 +2459,8 @@
    "url": "https://www.funkytoystore.com/products/needoh-candy-swirl-nice-cube"
   },
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": {
-   "available": true,
-   "checkout": "https://www.funkytoystore.com/cart/58084253368651:1",
-   "options": {
-    "58084253368651": "Blue"
-   },
+   "available": false,
+   "options": {},
    "price": "£20.00",
    "title": "NeeDoh Dream Drop Sparkle Fidget Toy",
    "url": "https://www.funkytoystore.com/products/needoh-dream-drop-sparkle-fidget-toy"
@@ -7064,8 +7065,11 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-advent-calendar-2026"
   },
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thefidgetworks.co.uk/cart/55588184326529:1",
+   "options": {
+    "55588184326529": "Default Title"
+   },
    "price": "£24.99",
    "title": "NeeDoh Nice Berg",
    "url": "https://thefidgetworks.co.uk/products/needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget"
