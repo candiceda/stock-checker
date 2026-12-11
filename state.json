@@ -378,11 +378,11 @@
  },
  "full_scan_slot": 998314,
  "last_checked": {
-  "Austins": 1796965403.625751,
-  "Hobbycraft": 1796965403.625478,
-  "John Lewis": 1796965403.6254709,
-  "Toytown": 1796965403.6243105,
-  "Urban Outfitters": 1796965403.625177
+  "Austins": 1796965861.4796195,
+  "Hobbycraft": 1796965861.4794345,
+  "John Lewis": 1796965861.479427,
+  "Toytown": 1796965861.4784243,
+  "Urban Outfitters": 1796965861.47913
  },
  "oos_since": {
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
@@ -4120,7 +4120,7 @@
    "options": {
     "55505951162695": "Default Title"
    },
-   "price": "£238.00",
+   "price": "£237.00",
    "title": "NeeDoh Hot Shots Football - RARE DISCONTINUED",
    "url": "https://jkdirectstore.com/products/needoh-hot-shots-football-rare-discontinued"
   },
@@ -5259,21 +5259,21 @@
   "Learning Space|marbleez-needoh": {
    "available": false,
    "options": {},
-   "price": "£6.32",
+   "price": "£6.31",
    "title": "Marbleez Needoh (Sold Individually)",
    "url": "https://learningspace.co.uk/products/marbleez-needoh"
   },
   "Learning Space|needoh": {
    "available": false,
    "options": {},
-   "price": "£6.32",
+   "price": "£6.31",
    "title": "NeeDoh Classic Funky Fidget Toy",
    "url": "https://learningspace.co.uk/products/needoh"
   },
   "Learning Space|needoh-booper": {
    "available": false,
    "options": {},
-   "price": "£11.06",
+   "price": "£11.05",
    "title": "Needoh Booper",
    "url": "https://learningspace.co.uk/products/needoh-booper"
   },
@@ -5301,7 +5301,7 @@
   "Learning Space|needoh-golden-egg-hunt-fidget-set": {
    "available": false,
    "options": {},
-   "price": "£23.69",
+   "price": "£23.68",
    "title": "Needoh Golden Egg Hunt Fidget Set",
    "url": "https://learningspace.co.uk/products/needoh-golden-egg-hunt-fidget-set"
   },
@@ -5322,7 +5322,7 @@
   "Learning Space|needoh-nice-cube-swirl-fidget-toy": {
    "available": false,
    "options": {},
-   "price": "£11.06",
+   "price": "£11.05",
    "title": "NeeDoh Nice Cube Swirl Fidget Toy",
    "url": "https://learningspace.co.uk/products/needoh-nice-cube-swirl-fidget-toy"
   },
@@ -7913,5 +7913,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1796964555.4542277
+ "saved_at": 1796965861.479626
 }
