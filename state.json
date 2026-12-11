@@ -22,7 +22,8 @@
   "stock|Scribbler|sploot splat needoh": 1796983721.4853368,
   "stock|Scribbler|teenie needoh fuzz ball": 1796983721.6241627,
   "stock|The Dyslexia Shop|needoh gumdrop": 1796976477.0341854,
-  "stock|The Fidget Works|needoh nice berg": 1796975045.3502922
+  "stock|The Fidget Works|needoh nice berg": 1796975045.3502922,
+  "stock|Toys4you|schylling needoh gumdrop squishy fidget toy": 1796986950.3776286
  },
  "baselined": [
   "Bigjigs Toys",
@@ -389,7 +390,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998325,
+ "full_scan_slot": 998326,
  "last_checked": {
   "Austins": 1796986788.8367429,
   "Hobbycraft": 1796986788.8365316,
@@ -7851,9 +7852,12 @@
    "url": "https://www.toys4you.co.uk/products/needoh-mello-mallo-stress-ball"
   },
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": {
-   "available": false,
-   "options": {},
-   "price": "£22.00",
+   "available": true,
+   "checkout": "https://www.toys4you.co.uk/cart/53233716134218:1",
+   "options": {
+    "53233716134218": "Default Title"
+   },
+   "price": "£30.00",
    "title": "Schylling NeeDoh Gumdrop Squishy Fidget Toy",
    "url": "https://www.toys4you.co.uk/products/schylling-needoh-gumdrop-squishy-fidget-toy"
   },
