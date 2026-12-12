@@ -4,6 +4,7 @@
   "listing|Funhouse Toys|needoh nice cream squishy fidget toy - one colour picked at random": 1797029923.6075742,
   "listing|Funhouse Toys|needoh niceberg swirl super solid squish large cube sensory fidget toy": 1797020265.2194836,
   "listing|Funhouse Toys|needoh peace o'cake fidget toy - colour design picked randomly": 1797021242.7438922,
+  "listing|JKDIRECT|rare mystery needoh! - coal, glitter & glow berg + more": 1797072317.1420212,
   "stock|Bigjigs Toys|needoh nice cube super solid squish stress relieving fidget toy": 1797002377.0570354,
   "stock|Chocoloons|needoh nice cube swirl - assorted": 1796934130.0053537,
   "stock|Funhouse Toys|needoh swirl cube - set of 4": 1796925233.426816,
@@ -257,7 +258,8 @@
    "speks-gump-tree",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh"
+   "world-s-smallest-needoh",
+   "rare-mystery-needoh-coal-glitter-glow-berg-more"
   ],
   "Jadlam Toys": [],
   "Jukupop": [
@@ -4675,6 +4677,13 @@
    "price": "£42.00",
    "title": "NeeDoh Booper - RARE Discontinued.",
    "url": "https://jkdirectstore.com/products/product"
+  },
+  "JKDIRECT|rare-mystery-needoh-coal-glitter-glow-berg-more": {
+   "available": false,
+   "options": {},
+   "price": "£40.00",
+   "title": "RARE MYSTERY NEEDOH! - COAL, GLITTER & GLOW BERG + MORE",
+   "url": "https://jkdirectstore.com/products/rare-mystery-needoh-coal-glitter-glow-berg-more"
   },
   "JKDIRECT|speks-gump-tree": {
    "available": true,
