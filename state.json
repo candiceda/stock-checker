@@ -11,7 +11,7 @@
   "stock|Funkytoystore|needoh dream drop sparkle fidget toy": 1797014611.030367,
   "stock|JKDIRECT|needoh snowball crunch bundle w/ sticker pack": 1796926967.2688024,
   "stock|JKDIRECT|needoh super fuzzball": 1796997970.5011458,
-  "stock|JKDIRECT|speks gump tree": 1797069803.3232617,
+  "stock|JKDIRECT|speks gump tree": 1797070264.455841,
   "stock|Jadlam Toys|needoh polar glow penguin - assorted": 1796994479.545156,
   "stock|Jukupop|jukupop stocking filler bundle - includes needoh – 4 sensory squishy toys": 1796984673.5739408,
   "stock|Jukupop|needoh nice cube candy swirl fidget toy": 1796983961.9862263,
@@ -420,7 +420,6 @@
   "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
   "JKDIRECT|needoh-teenie-groovy-glob": 1797032931.4998796,
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
-  "JKDIRECT|speks-gump-tree": 1797069923.690883,
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": 1796984708.6565976,
   "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": 1796984088.382327,
@@ -495,9 +494,6 @@
   },
   "JKDIRECT|needoh-teenie-twirl-the-groovy-glob": {
    "55651812868423": 1796891494.2299082
-  },
-  "JKDIRECT|speks-gump-tree": {
-   "56352266387783": 1797069923.690883
   },
   "JKDIRECT|world-s-smallest-needoh": {
    "55817118187847": 1796870438.796866
@@ -4665,8 +4661,11 @@
    "url": "https://jkdirectstore.com/products/product"
   },
   "JKDIRECT|speks-gump-tree": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56352266387783:1",
+   "options": {
+    "56352266387783": "Default Title"
+   },
    "price": "£18.00",
    "title": "SPEKS GUMP Tree",
    "url": "https://jkdirectstore.com/products/speks-gump-tree"
