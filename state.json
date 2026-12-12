@@ -9,6 +9,9 @@
   "stock|Funhouse Toys|needoh swirl cube - set of 4": 1796925233.426816,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1797019326.4618773,
   "stock|Funkytoystore|needoh dream drop sparkle fidget toy": 1797014611.030367,
+  "stock|JKDIRECT|needoh cool cats": 1797070603.0495553,
+  "stock|JKDIRECT|needoh gummy bear": 1797070603.2296607,
+  "stock|JKDIRECT|needoh mello mallo": 1797070603.275027,
   "stock|JKDIRECT|needoh snowball crunch bundle w/ sticker pack": 1796926967.2688024,
   "stock|JKDIRECT|needoh super fuzzball": 1796997970.5011458,
   "stock|JKDIRECT|speks gump tree": 1797070264.455841,
@@ -253,7 +256,8 @@
    "speks-gump-tree",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh"
+   "world-s-smallest-needoh",
+   "needoh-cool-cats"
   ],
   "Jadlam Toys": [],
   "Jukupop": [
@@ -400,11 +404,11 @@
  },
  "full_scan_slot": 998372,
  "last_checked": {
-  "Austins": 1797070142.2562182,
-  "Hobbycraft": 1797070142.2558944,
-  "John Lewis": 1797070142.2558832,
-  "Toytown": 1797070142.2545633,
-  "Urban Outfitters": 1797070142.2554812
+  "Austins": 1797070603.3216546,
+  "Hobbycraft": 1797070603.3213463,
+  "John Lewis": 1797070603.3213353,
+  "Toytown": 1797070603.0482013,
+  "Urban Outfitters": 1797070603.0493078
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -416,6 +420,7 @@
   "JKDIRECT|needoh-nice-berg": 1797023013.2753558,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": 1796982643.177986,
+  "JKDIRECT|needoh-sugar-skull-cats": 1797070603.2296484,
   "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
   "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
   "JKDIRECT|needoh-teenie-groovy-glob": 1797032931.4998796,
@@ -476,6 +481,9 @@
   },
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": {
    "55392445497671": 1796982643.177986
+  },
+  "JKDIRECT|needoh-sugar-skull-cats": {
+   "55436965904711": 1797070603.2296484
   },
   "JKDIRECT|needoh-swirl-pink-white-black-purple": {
    "55395491512647": 1797023013.2753413
@@ -4110,9 +4118,13 @@
    "url": "https://jkdirectstore.com/products/needoh-colour-change-random-colour"
   },
   "JKDIRECT|needoh-cool-cats": {
-   "available": false,
-   "options": {},
-   "price": "£33.00",
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55575638507847:1",
+   "options": {
+    "55575638507847": "Orange",
+    "55665564582215": "Teal"
+   },
+   "price": "£32.00",
    "title": "NeeDoh Cool Cats",
    "url": "https://jkdirectstore.com/products/needoh-cool-cats"
   },
@@ -4226,8 +4238,11 @@
    "url": "https://jkdirectstore.com/products/needoh-gum-drop"
   },
   "JKDIRECT|needoh-gummy-bear": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55665639424327:1",
+   "options": {
+    "55665639424327": "Orange"
+   },
    "price": "£37.00",
    "title": "NeeDoh Gummy Bear",
    "url": "https://jkdirectstore.com/products/needoh-gummy-bear"
@@ -4293,8 +4308,12 @@
    "url": "https://jkdirectstore.com/products/needoh-knittens-random-colour"
   },
   "JKDIRECT|needoh-mellow-mallow": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55506064769351:1",
+   "options": {
+    "55506064769351": "Blue",
+    "55526767755591": "Pink"
+   },
    "price": "£27.00",
    "title": "NeeDoh Mello Mallo",
    "url": "https://jkdirectstore.com/products/needoh-mellow-mallow"
@@ -4465,11 +4484,8 @@
    "url": "https://jkdirectstore.com/products/needoh-squisher-the-reindoh-bundle-w-sticker-pack-pink"
   },
   "JKDIRECT|needoh-sugar-skull-cats": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55436965904711:1",
-   "options": {
-    "55436965904711": "Variation #2"
-   },
+   "available": false,
+   "options": {},
    "price": "£40.00",
    "title": "NeeDoh Sugar Skull Cats",
    "url": "https://jkdirectstore.com/products/needoh-sugar-skull-cats"
