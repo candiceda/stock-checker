@@ -5,6 +5,7 @@
   "listing|Funhouse Toys|needoh niceberg swirl super solid squish large cube sensory fidget toy": 1797020265.2194836,
   "listing|Funhouse Toys|needoh peace o'cake fidget toy - colour design picked randomly": 1797021242.7438922,
   "listing|Funkytoystore|needoh gumdrop random colour": 1797074490.2959898,
+  "listing|Isaac's Treasures|needoh peace o’ cake squishy fidget toy": 1797077502.2086473,
   "listing|JKDIRECT|rare mystery needoh! - coal, glitter & glow berg + more": 1797072317.1420212,
   "stock|Bigjigs Toys|needoh nice cube super solid squish stress relieving fidget toy": 1797002377.0570354,
   "stock|Chocoloons|needoh nice cube swirl - assorted": 1796934130.0053537,
@@ -3994,6 +3995,12 @@
    "price": "£6.99",
    "title": "NeeDoh Snow Ball Crunch Stress Ball",
    "url": "https://www.isaacstreasures.com/product/needoh-snow-ball-crunch-stress-ball/"
+  },
+  "Isaac's Treasures|94123": {
+   "available": false,
+   "price": "£9.00",
+   "title": "NeeDoh Peace O’ Cake Squishy Fidget Toy",
+   "url": "https://www.isaacstreasures.com/product/needoh-peace-o-cake-squishy-fidget-toy/"
   },
   "JKDIRECT|needoh": {
    "available": false,
