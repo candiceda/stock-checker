@@ -204,6 +204,7 @@
    "needoh-color-change",
    "needoh-color-change-4-pack",
    "needoh-colour-change-cube-random-colour",
+   "needoh-cool-cats",
    "needoh-dohjees-series-2-random-character-rare",
    "needoh-donut-holes-6-needohs-in-1-us-edition",
    "needoh-donut-random-colours",
@@ -256,8 +257,7 @@
    "speks-gump-tree",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh",
-   "needoh-cool-cats"
+   "world-s-smallest-needoh"
   ],
   "Jadlam Toys": [],
   "Jukupop": [
@@ -384,10 +384,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1797069304.5043113,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -402,7 +398,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998372,
+ "full_scan_slot": 998373,
  "last_checked": {
   "Austins": 1797071534.755589,
   "Hobbycraft": 1797071534.7553627,
