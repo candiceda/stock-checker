@@ -420,6 +420,7 @@
   "Chocoloons|nice-cube-swirl-needoh": 1797076054.504146,
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
   "Funhouse Toys|needoh-swirl-cube-set-of-4": 1796925367.4475884,
+  "Funky Fidgets|needoh-tiny-fuzz": 1797108401.979708,
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": 1797074615.4305253,
   "Isaac's Treasures|89716": 1797091086.9404345,
   "Isaac's Treasures|94123": 1797091086.9404302,
@@ -464,6 +465,9 @@
   },
   "Funhouse Toys|needoh-swirl-cube-set-of-4": {
    "60571884912985": 1796925367.4475884
+  },
+  "Funky Fidgets|needoh-tiny-fuzz": {
+   "56240483238267": 1797108401.979708
   },
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": {
    "58084253368651": 1796975045.3497436,
@@ -2576,11 +2580,8 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-teenie-swirls"
   },
   "Funky Fidgets|needoh-tiny-fuzz": {
-   "available": true,
-   "checkout": "https://funkyfidgetsshop.co.uk/cart/56240483238267:1",
-   "options": {
-    "56240483238267": "4 pack"
-   },
+   "available": false,
+   "options": {},
    "price": "£11.00",
    "title": "NeeDoh Teenie Fuzz Ball",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-tiny-fuzz"
