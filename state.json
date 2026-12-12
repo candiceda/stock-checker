@@ -412,11 +412,11 @@
  },
  "full_scan_slot": 998388,
  "last_checked": {
-  "Austins": 1797098215.4814281,
-  "Hobbycraft": 1797098215.4811494,
-  "John Lewis": 1797098215.4811418,
-  "Toytown": 1797098215.4799306,
-  "Urban Outfitters": 1797098215.4808068
+  "Austins": 1797098713.7366793,
+  "Hobbycraft": 1797098713.736443,
+  "John Lewis": 1797098713.7364352,
+  "Toytown": 1797098713.7352934,
+  "Urban Outfitters": 1797098713.7361133
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -481,6 +481,7 @@
    "55500523667783": 1796923768.2461488
   },
   "JKDIRECT|needoh-fuzzball-flower-power": {
+   "55435987517767": 1797098713.7363687,
    "55435987550535": 1796897022.0642562
   },
   "JKDIRECT|needoh-gum-drop": {
@@ -4202,9 +4203,8 @@
   },
   "JKDIRECT|needoh-fuzzball-flower-power": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55435987517767:1",
+   "checkout": "https://jkdirectstore.com/cart/55435987583303:1",
    "options": {
-    "55435987517767": "Blue",
     "55435987583303": "Orange",
     "55435987648839": "Purple"
    },
