@@ -510,10 +510,6 @@
   "JKDIRECT|needoh-sugar-skull-cats": {
    "55436965904711": 1797070603.2296484
   },
-  "JKDIRECT|needoh-super-fuzzball": {
-   "55500721324359": 1797100440.1947901,
-   "55500721357127": 1797100440.1947901
-  },
   "JKDIRECT|needoh-swirl-pink-white-black-purple": {
    "55395491512647": 1797023013.2753413
   },
@@ -4534,7 +4530,9 @@
    "available": true,
    "checkout": "https://jkdirectstore.com/cart/55500721291591:1",
    "options": {
-    "55500721291591": "Pink"
+    "55500721291591": "Pink",
+    "55500721324359": "Purple",
+    "55500721357127": "Green"
    },
    "price": "£47.00",
    "title": "NeeDoh Super Fuzzball",
