@@ -4,11 +4,13 @@
   "listing|Funhouse Toys|needoh nice cream squishy fidget toy - one colour picked at random": 1797029923.6075742,
   "listing|Funhouse Toys|needoh niceberg swirl super solid squish large cube sensory fidget toy": 1797020265.2194836,
   "listing|Funhouse Toys|needoh peace o'cake fidget toy - colour design picked randomly": 1797021242.7438922,
+  "listing|Funky Fidgets|needoh colour change cube": 1797108383.9084363,
   "listing|Funkytoystore|needoh gumdrop random colour": 1797074490.2959898,
   "listing|Isaac's Treasures|needoh peace o’ cake squishy fidget toy": 1797077502.2086473,
   "listing|JKDIRECT|rare mystery needoh! - coal, glitter & glow berg + more": 1797072317.1420212,
   "stock|Bigjigs Toys|needoh nice cube super solid squish stress relieving fidget toy": 1797002377.0570354,
-  "stock|Funky Fidgets|needoh teenie fuzz ball": 1797019326.4618773,
+  "stock|Funky Fidgets|needoh nice cube": 1797108384.3217523,
+  "stock|Funky Fidgets|needoh teenie fuzz ball": 1797108384.1404014,
   "stock|Funkytoystore|needoh dream drop sparkle fidget toy": 1797014611.030367,
   "stock|Funkytoystore|needoh nice berg - blue": 1797073999.6037095,
   "stock|Isaac's Treasures|needoh cool cats teenie velvet squeeze mini cat fidget toy 4 pack": 1797088717.9239988,
@@ -194,7 +196,8 @@
    "needoh-sploot-splat",
    "needoh-super-fuzz",
    "needoh-teenie-swirls",
-   "needoh-tiny-fuzz"
+   "needoh-tiny-fuzz",
+   "needoh-colour-change-cube"
   ],
   "Funkytoystore": [],
   "Giftology": [],
@@ -417,7 +420,6 @@
   "Chocoloons|nice-cube-swirl-needoh": 1797076054.504146,
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
   "Funhouse Toys|needoh-swirl-cube-set-of-4": 1796925367.4475884,
-  "Funky Fidgets|needoh-tiny-fuzz": 1797019360.1530817,
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": 1797074615.4305253,
   "Isaac's Treasures|89716": 1797091086.9404345,
   "Isaac's Treasures|94123": 1797091086.9404302,
@@ -462,9 +464,6 @@
   },
   "Funhouse Toys|needoh-swirl-cube-set-of-4": {
    "60571884912985": 1796925367.4475884
-  },
-  "Funky Fidgets|needoh-tiny-fuzz": {
-   "56240483238267": 1797019360.1530817
   },
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": {
    "58084253368651": 1796975045.3497436,
@@ -2496,6 +2495,13 @@
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-candy-swirl-nice-cube"
   },
+  "Funky Fidgets|needoh-colour-change-cube": {
+   "available": false,
+   "options": {},
+   "price": "£8.00",
+   "title": "NeeDoh colour change Cube",
+   "url": "https://funkyfidgetsshop.co.uk/products/needoh-colour-change-cube"
+  },
   "Funky Fidgets|needoh-dream-drop": {
    "available": false,
    "options": {},
@@ -2511,8 +2517,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-gum-drop"
   },
   "Funky Fidgets|needoh-nice-cube": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/44893236363497:1",
+   "options": {
+    "44893236363497": "Default Title"
+   },
    "price": "£11.00",
    "title": "NeeDoh Nice Cube",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cube"
@@ -2567,8 +2576,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-teenie-swirls"
   },
   "Funky Fidgets|needoh-tiny-fuzz": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/56240483238267:1",
+   "options": {
+    "56240483238267": "4 pack"
+   },
    "price": "£11.00",
    "title": "NeeDoh Teenie Fuzz Ball",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-tiny-fuzz"
