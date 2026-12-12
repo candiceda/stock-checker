@@ -10,6 +10,7 @@
   "stock|Funhouse Toys|needoh swirl cube - set of 4": 1796925233.426816,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1797019326.4618773,
   "stock|Funkytoystore|needoh dream drop sparkle fidget toy": 1797014611.030367,
+  "stock|Funkytoystore|needoh nice berg - blue": 1797073999.6037095,
   "stock|JKDIRECT|needoh cool cats": 1797070603.0495553,
   "stock|JKDIRECT|needoh gummy bear": 1797070603.2296607,
   "stock|JKDIRECT|needoh mello mallo": 1797070603.275027,
@@ -406,11 +407,11 @@
  },
  "full_scan_slot": 998374,
  "last_checked": {
-  "Austins": 1797073523.301021,
-  "Hobbycraft": 1797073523.3007655,
-  "John Lewis": 1797073523.3007584,
-  "Toytown": 1797073523.2996986,
-  "Urban Outfitters": 1797073523.3004746
+  "Austins": 1797073999.8282564,
+  "Hobbycraft": 1797073999.8280392,
+  "John Lewis": 1797073999.8280268,
+  "Toytown": 1797073999.6030583,
+  "Urban Outfitters": 1797073999.827634
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -2612,6 +2613,16 @@
    "price": "£40.00",
    "title": "NeeDoh Nice Berg 3.5\" - Swirl (PRE-ORDER)",
    "url": "https://www.funkytoystore.com/products/needoh-nice-berg-3-5-swirl-pre-order"
+  },
+  "Funkytoystore|needoh-nice-berg-blue": {
+   "available": true,
+   "checkout": "https://www.funkytoystore.com/cart/68339434422603:1",
+   "options": {
+    "68339434422603": "Default Title"
+   },
+   "price": "£36.00",
+   "title": "Needoh Nice Berg - Blue",
+   "url": "https://www.funkytoystore.com/products/needoh-nice-berg-blue"
   },
   "Funkytoystore|needoh-nice-ice-baby": {
    "available": false,
