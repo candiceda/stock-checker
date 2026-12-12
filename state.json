@@ -428,6 +428,7 @@
   "Isaac's Treasures|94123": 1797091086.9404302,
   "JKDIRECT|needoh-candy-swirl-bundle": 1796870438.7968795,
   "JKDIRECT|needoh-colour-change-cube-random-colour": 1797098843.558622,
+  "JKDIRECT|needoh-fuzzball-flower-power": 1797101879.4014728,
   "JKDIRECT|needoh-gum-drop": 1796870438.7967963,
   "JKDIRECT|needoh-mellow-mallow": 1797100440.194818,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
@@ -487,7 +488,8 @@
   "JKDIRECT|needoh-fuzzball-flower-power": {
    "55435987517767": 1797098713.7363687,
    "55435987550535": 1796897022.0642562,
-   "55435987583303": 1797100440.1947865
+   "55435987583303": 1797100440.1947865,
+   "55435987648839": 1797101879.4014728
   },
   "JKDIRECT|needoh-gum-drop": {
    "55506058379591": 1796870438.7967963,
@@ -4212,11 +4214,8 @@
    "url": "https://jkdirectstore.com/products/needoh-funky-pup"
   },
   "JKDIRECT|needoh-fuzzball-flower-power": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55435987648839:1",
-   "options": {
-    "55435987648839": "Purple"
-   },
+   "available": false,
+   "options": {},
    "price": "£29.00",
    "title": "NeeDoh Fuzzball (All Variants) w/ Sticker Sheet",
    "url": "https://jkdirectstore.com/products/needoh-fuzzball-flower-power"
