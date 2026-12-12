@@ -392,10 +392,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1797089984.534527,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -425,6 +421,8 @@
   "Funhouse Toys|needoh-swirl-cube-set-of-4": 1796925367.4475884,
   "Funky Fidgets|needoh-tiny-fuzz": 1797019360.1530817,
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": 1797074615.4305253,
+  "Isaac's Treasures|89716": 1797091086.9404345,
+  "Isaac's Treasures|94123": 1797091086.9404302,
   "JKDIRECT|needoh-candy-swirl-bundle": 1796870438.7968795,
   "JKDIRECT|needoh-gum-drop": 1796870438.7967963,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
@@ -3964,7 +3962,7 @@
    "url": "https://www.isaacstreasures.com/product/needoh-advent-calendar-mini-christmas-squishy-fidget-toy-24-pack/"
   },
   "Isaac's Treasures|89716": {
-   "available": true,
+   "available": false,
    "price": "£11.00",
    "title": "NeeDoh Cool Cats Teenie Velvet Squeeze Mini Cat Fidget Toy 4 Pack",
    "url": "https://www.isaacstreasures.com/product/needoh-cool-cats-teenie-velvet-squeeze-mini-cat-fidget-toy-4-pack-2/"
@@ -4000,7 +3998,7 @@
    "url": "https://www.isaacstreasures.com/product/needoh-snow-ball-crunch-stress-ball/"
   },
   "Isaac's Treasures|94123": {
-   "available": true,
+   "available": false,
    "price": "£9.00",
    "title": "NeeDoh Peace O’ Cake Squishy Fidget Toy",
    "url": "https://www.isaacstreasures.com/product/needoh-peace-o-cake-squishy-fidget-toy/"
