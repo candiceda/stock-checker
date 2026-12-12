@@ -16,6 +16,7 @@
   "stock|JKDIRECT|needoh cool cats": 1797070603.0495553,
   "stock|JKDIRECT|needoh gummy bear": 1797070603.2296607,
   "stock|JKDIRECT|needoh mello mallo": 1797070603.275027,
+  "stock|JKDIRECT|needoh nice berg blue": 1797078318.4586978,
   "stock|JKDIRECT|needoh snowball crunch bundle w/ sticker pack": 1796926967.2688024,
   "stock|JKDIRECT|needoh super fuzzball": 1796997970.5011458,
   "stock|JKDIRECT|speks gump tree": 1797070264.455841,
@@ -409,11 +410,11 @@
  },
  "full_scan_slot": 998376,
  "last_checked": {
-  "Austins": 1797077847.7123356,
-  "Hobbycraft": 1797077847.7119915,
-  "John Lewis": 1797077847.711978,
-  "Toytown": 1797077847.710377,
-  "Urban Outfitters": 1797077847.7115479
+  "Austins": 1797078318.587347,
+  "Hobbycraft": 1797078318.5871344,
+  "John Lewis": 1797078318.587119,
+  "Toytown": 1797078318.4574714,
+  "Urban Outfitters": 1797078318.458404
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -424,7 +425,6 @@
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": 1797074615.4305253,
   "JKDIRECT|needoh-candy-swirl-bundle": 1796870438.7968795,
   "JKDIRECT|needoh-gum-drop": 1796870438.7967963,
-  "JKDIRECT|needoh-nice-berg": 1797023013.2753558,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": 1796982643.177986,
   "JKDIRECT|needoh-sugar-skull-cats": 1797070603.2296484,
@@ -481,9 +481,6 @@
   "JKDIRECT|needoh-gum-drop": {
    "55506058379591": 1796870438.7967963,
    "55546852802887": 1796870438.7967963
-  },
-  "JKDIRECT|needoh-nice-berg": {
-   "55436028576071": 1797023013.2753558
   },
   "JKDIRECT|needoh-nice-cube-blue": {
    "55700378386759": 1796870438.796852,
@@ -4347,8 +4344,11 @@
    "url": "https://jkdirectstore.com/products/needoh-mellow-mallow"
   },
   "JKDIRECT|needoh-nice-berg": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55436028576071:1",
+   "options": {
+    "55436028576071": "Default Title"
+   },
    "price": "£27.00",
    "title": "NeeDoh Nice Berg Blue",
    "url": "https://jkdirectstore.com/products/needoh-nice-berg"
