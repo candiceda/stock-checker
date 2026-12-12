@@ -28,6 +28,7 @@
   "stock|Jukupop|speks gump christmas tree": 1796982089.9253445,
   "stock|Jukupop|teenie needoh cool cats kittens fidget toy set - sensory toy": 1796991297.5647054,
   "stock|Plush Paradise|needoh dream drop sensory fidget toy (x1 supplied) approx 2.25 inch – limited to x1 colour per customer/household": 1797008629.7384775,
+  "stock|Roskai|roskai sensory squishy fidgets bundle including 1 random needoh": 1797119389.2158048,
   "stock|Scribbler|needoh nice cube stress ball": 1796983721.6586971,
   "stock|Scribbler|needoh nice cube swirl": 1796983721.5872886,
   "stock|Scribbler|needoh snow crunch stress ball": 1796983721.6939874,
@@ -413,11 +414,11 @@
  },
  "full_scan_slot": 998399,
  "last_checked": {
-  "Austins": 1797118926.8408344,
-  "Hobbycraft": 1797118926.840417,
-  "John Lewis": 1797118926.8403802,
-  "Toytown": 1797118926.8387375,
-  "Urban Outfitters": 1797118926.8398182
+  "Austins": 1797119389.3467097,
+  "Hobbycraft": 1797119389.3462822,
+  "John Lewis": 1797119389.3462613,
+  "Toytown": 1797119389.2157016,
+  "Urban Outfitters": 1797119389.3455865
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -6312,8 +6313,12 @@
    "url": "https://roskai.com/products/scrunchems-marshmallow-squishy"
   },
   "Roskai|sensory-fidgets-bundle-including-1-random-needoh": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://roskai.com/cart/68106524655931:1",
+   "options": {
+    "68106524655931": "5 piece bundle boys (blue gumdrop)",
+    "68106529800507": "5 piece bundle girls (pink gumdrop)"
+   },
    "price": "£19.99",
    "title": "Roskai Sensory Squishy Fidgets Bundle including 1 Random Needoh",
    "url": "https://roskai.com/products/sensory-fidgets-bundle-including-1-random-needoh"
