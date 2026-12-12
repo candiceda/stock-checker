@@ -396,11 +396,11 @@
  },
  "full_scan_slot": 998370,
  "last_checked": {
-  "Austins": 1797065826.7183979,
-  "Hobbycraft": 1797065826.7180092,
-  "John Lewis": 1797065826.7179925,
-  "Toytown": 1797065826.7158725,
-  "Urban Outfitters": 1797065826.7173314
+  "Austins": 1797066335.4336722,
+  "Hobbycraft": 1797066335.4333782,
+  "John Lewis": 1797066335.4333687,
+  "Toytown": 1797066335.182697,
+  "Urban Outfitters": 1797066335.1834373
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -473,9 +473,6 @@
   },
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": {
    "55392445497671": 1796982643.177986
-  },
-  "JKDIRECT|needoh-super-fuzzball": {
-   "55500721291591": 1797003650.4995222
   },
   "JKDIRECT|needoh-swirl-pink-white-black-purple": {
    "55395491512647": 1797023013.2753413
@@ -4479,8 +4476,9 @@
   },
   "JKDIRECT|needoh-super-fuzzball": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55500721324359:1",
+   "checkout": "https://jkdirectstore.com/cart/55500721291591:1",
    "options": {
+    "55500721291591": "Pink",
     "55500721324359": "Purple",
     "55500721357127": "Green"
    },
