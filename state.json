@@ -20,6 +20,7 @@
   "stock|JKDIRECT|needoh nice berg blue": 1797078318.4586978,
   "stock|JKDIRECT|needoh snowball crunch bundle w/ sticker pack": 1796926967.2688024,
   "stock|JKDIRECT|needoh super fuzzball": 1796997970.5011458,
+  "stock|JKDIRECT|rare mystery needoh! - coal, glitter & glow berg + more": 1797098494.4647195,
   "stock|JKDIRECT|speks gump tree": 1797070264.455841,
   "stock|Jadlam Toys|needoh polar glow penguin - assorted": 1796994479.545156,
   "stock|Jukupop|jukupop stocking filler bundle - includes needoh – 4 sensory squishy toys": 1796984673.5739408,
@@ -409,7 +410,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998387,
+ "full_scan_slot": 998388,
  "last_checked": {
   "Austins": 1797098215.4814281,
   "Hobbycraft": 1797098215.4811494,
@@ -4712,8 +4713,11 @@
    "url": "https://jkdirectstore.com/products/product"
   },
   "JKDIRECT|rare-mystery-needoh-coal-glitter-glow-berg-more": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56365035520327:1",
+   "options": {
+    "56365035520327": "Default Title"
+   },
    "price": "£40.00",
    "title": "RARE MYSTERY NEEDOH! - COAL, GLITTER & GLOW BERG + MORE",
    "url": "https://jkdirectstore.com/products/rare-mystery-needoh-coal-glitter-glow-berg-more"
