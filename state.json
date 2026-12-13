@@ -34,8 +34,7 @@
   "stock|Jukupop|teenie needoh cool cats kittens fidget toy set - sensory toy": 1796991297.5647054,
   "stock|Plush Paradise|needoh dream drop sensory fidget toy (x1 supplied) approx 2.25 inch – limited to x1 colour per customer/household": 1797008629.7384775,
   "stock|Roskai|roskai sensory squishy fidgets bundle including 1 random needoh": 1797119389.2158048,
-  "stock|The Fidget Works|scrunchems marshmallow squishy": 1797030415.2504344,
-  "stock|Toys4you|schylling needoh gumdrop squishy fidget toy": 1796986950.3776286
+  "stock|The Fidget Works|scrunchems marshmallow squishy": 1797030415.2504344
  },
  "baselined": [
   "Bigjigs Toys",
@@ -427,6 +426,7 @@
   "Funky Fidgets|needoh-dream-drop": 1797159731.691073,
   "Funky Fidgets|needoh-mello-mallo-colour-changing": 1797159731.6910553,
   "Funky Fidgets|needoh-nice-cube": 1797112343.8581476,
+  "Funky Fidgets|needoh-tiny-fuzz": 1797159764.6924446,
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": 1797074615.4305253,
   "Isaac's Treasures|89716": 1797091086.9404345,
   "Isaac's Treasures|94123": 1797091086.9404302,
@@ -484,6 +484,7 @@
    "44893236363497": 1797112343.8581476
   },
   "Funky Fidgets|needoh-tiny-fuzz": {
+   "56240483205499": 1797159764.6924446,
    "56240483238267": 1797108401.979708
   },
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": {
@@ -2617,11 +2618,8 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-teenie-swirls"
   },
   "Funky Fidgets|needoh-tiny-fuzz": {
-   "available": true,
-   "checkout": "https://funkyfidgetsshop.co.uk/cart/56240483205499:1",
-   "options": {
-    "56240483205499": "3 pack"
-   },
+   "available": false,
+   "options": {},
    "price": "£11.00",
    "title": "NeeDoh Teenie Fuzz Ball",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-tiny-fuzz"
