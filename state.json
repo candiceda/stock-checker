@@ -423,6 +423,7 @@
   "JKDIRECT|needoh-candy-swirl-bundle": 1797135654.047195,
   "JKDIRECT|needoh-colour-change-cube-random-colour": 1797098843.558622,
   "JKDIRECT|needoh-fuzzball-flower-power": 1797101879.4014728,
+  "JKDIRECT|needoh-gum-drop": 1797158127.8090956,
   "JKDIRECT|needoh-mellow-mallow": 1797100440.194818,
   "JKDIRECT|needoh-nice-berg": 1797135654.0471115,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
@@ -491,6 +492,7 @@
    "55435987648839": 1797101879.4014728
   },
   "JKDIRECT|needoh-gum-drop": {
+   "55506058346823": 1797158127.8090956,
    "55506058379591": 1796870438.7967963,
    "55546852802887": 1796870438.7967963
   },
@@ -4282,11 +4284,8 @@
    "url": "https://jkdirectstore.com/products/needoh-groovy-the-glowman-rare-discontinued"
   },
   "JKDIRECT|needoh-gum-drop": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55506058346823:1",
-   "options": {
-    "55506058346823": "Pink"
-   },
+   "available": false,
+   "options": {},
    "price": "£22.00",
    "title": "NeeDoh Gumdrop",
    "url": "https://jkdirectstore.com/products/needoh-gum-drop"
