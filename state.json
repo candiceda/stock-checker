@@ -409,11 +409,11 @@
  },
  "full_scan_slot": 998444,
  "last_checked": {
-  "Austins": 1797199828.9131806,
-  "Hobbycraft": 1797199828.912971,
-  "John Lewis": 1797199828.9129643,
-  "Toytown": 1797199828.9118254,
-  "Urban Outfitters": 1797199828.9127045
+  "Austins": 1797200301.1129694,
+  "Hobbycraft": 1797200301.1127257,
+  "John Lewis": 1797200301.1127172,
+  "Toytown": 1797200300.5234034,
+  "Urban Outfitters": 1797200301.11243
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -6348,7 +6348,9 @@
     "68106524721467": "5 piece bundle boys (yellow colour changing ball)",
     "68106529767739": "5 piece bundle boys (blue colour changing ball)",
     "68106529800507": "5 piece bundle girls (pink gumdrop)",
-    "68197371740475": "5 piece bundle pink (pink colour changing ball)"
+    "68197371740475": "5 piece bundle pink (pink colour changing ball)",
+    "68203745444155": "5 piece bundle girls (snowball)",
+    "68203745476923": "5 piece bundle boys (snowball)"
    },
    "price": "£19.99",
    "title": "Roskai Sensory Squishy Fidgets Bundle including 1 Random Needoh",
