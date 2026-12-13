@@ -15,10 +15,13 @@
   "stock|Funkytoystore|needoh nice berg - blue": 1797073999.6037095,
   "stock|Isaac's Treasures|needoh cool cats teenie velvet squeeze mini cat fidget toy 4 pack": 1797088717.9239988,
   "stock|Isaac's Treasures|needoh peace o’ cake squishy fidget toy": 1797088717.6707213,
+  "stock|JKDIRECT|needoh candy swirl bundle": 1797122691.4862216,
   "stock|JKDIRECT|needoh cool cats": 1797070603.0495553,
+  "stock|JKDIRECT|needoh gumdrop": 1797122691.0341556,
   "stock|JKDIRECT|needoh gummy bear": 1797070603.2296607,
   "stock|JKDIRECT|needoh mello mallo": 1797070603.275027,
   "stock|JKDIRECT|needoh nice berg blue": 1797078318.4586978,
+  "stock|JKDIRECT|needoh nice cube glow - random colours": 1797122690.7744985,
   "stock|JKDIRECT|needoh super fuzzball": 1796997970.5011458,
   "stock|JKDIRECT|rare mystery needoh! - coal, glitter & glow berg + more": 1797098494.4647195,
   "stock|JKDIRECT|speks gump tree": 1797070264.455841,
@@ -410,11 +413,11 @@
  },
  "full_scan_slot": 998401,
  "last_checked": {
-  "Austins": 1797122210.9323077,
-  "Hobbycraft": 1797122210.9321227,
-  "John Lewis": 1797122210.9321144,
-  "Toytown": 1797122210.9310873,
-  "Urban Outfitters": 1797122210.9318676
+  "Austins": 1797122691.709572,
+  "Hobbycraft": 1797122691.7092721,
+  "John Lewis": 1797122691.7092574,
+  "Toytown": 1797122690.7730918,
+  "Urban Outfitters": 1797122690.7742066
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -426,10 +429,8 @@
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": 1797074615.4305253,
   "Isaac's Treasures|89716": 1797091086.9404345,
   "Isaac's Treasures|94123": 1797091086.9404302,
-  "JKDIRECT|needoh-candy-swirl-bundle": 1796870438.7968795,
   "JKDIRECT|needoh-colour-change-cube-random-colour": 1797098843.558622,
   "JKDIRECT|needoh-fuzzball-flower-power": 1797101879.4014728,
-  "JKDIRECT|needoh-gum-drop": 1796870438.7967963,
   "JKDIRECT|needoh-mellow-mallow": 1797100440.194818,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": 1796982643.177986,
@@ -480,15 +481,11 @@
    "68308214022475": 1797023164.6455977,
    "68308214055243": 1797074615.4305253
   },
-  "JKDIRECT|needoh-candy-swirl-bundle": {
-   "55435957403975": 1796870438.7968795
-  },
   "JKDIRECT|needoh-colour-change-cube-random-colour": {
    "56070223495495": 1797098843.558622
   },
   "JKDIRECT|needoh-dream-drop": {
-   "55500523635015": 1797106566.6667807,
-   "55500523667783": 1796923768.2461488
+   "55500523635015": 1797106566.6667807
   },
   "JKDIRECT|needoh-fuzzball-flower-power": {
    "55435987517767": 1797098713.7363687,
@@ -4105,8 +4102,11 @@
    "url": "https://jkdirectstore.com/products/needoh-candy-cane"
   },
   "JKDIRECT|needoh-candy-swirl-bundle": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55435957403975:1",
+   "options": {
+    "55435957403975": "Default Title"
+   },
    "price": "£20.00",
    "title": "NeeDoh Candy Swirl Bundle",
    "url": "https://jkdirectstore.com/products/needoh-candy-swirl-bundle"
@@ -4213,7 +4213,8 @@
    "available": true,
    "checkout": "https://jkdirectstore.com/cart/55500523602247:1",
    "options": {
-    "55500523602247": "Pink"
+    "55500523602247": "Pink",
+    "55500523667783": "Purple"
    },
    "price": "£27.00",
    "title": "NeeDoh Dream Drop",
@@ -4285,8 +4286,11 @@
    "url": "https://jkdirectstore.com/products/needoh-groovy-the-glowman-rare-discontinued"
   },
   "JKDIRECT|needoh-gum-drop": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55506058346823:1",
+   "options": {
+    "55506058346823": "Pink"
+   },
    "price": "£22.00",
    "title": "NeeDoh Gumdrop",
    "url": "https://jkdirectstore.com/products/needoh-gum-drop"
@@ -4413,8 +4417,11 @@
    "url": "https://jkdirectstore.com/products/needoh-nice-cube-glitter-glow"
   },
   "JKDIRECT|needoh-nice-cube-glow-random-colours": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56099246670151:1",
+   "options": {
+    "56099246670151": "Default Title"
+   },
    "price": "£20.00",
    "title": "NeeDoh Nice Cube Glow - Random Colours",
    "url": "https://jkdirectstore.com/products/needoh-nice-cube-glow-random-colours"
