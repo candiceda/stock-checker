@@ -187,17 +187,17 @@
    "coming-soon-needoh-nice-sicle",
    "coming-soon-needoh-squeezza-pizza",
    "needoh-colour-change-cube",
+   "needoh-dream-drop",
    "needoh-gum-drop",
+   "needoh-mello-mallo-colour-changing",
    "needoh-nice-cube",
+   "needoh-nice-cube-glitter-glow",
+   "needoh-nice-cube-swirl",
    "needoh-snowball-crunch",
    "needoh-sploot-splat",
    "needoh-super-fuzz",
    "needoh-teenie-swirls",
-   "needoh-mello-mallo-colour-changing",
-   "needoh-tiny-fuzz",
-   "needoh-nice-cube-glitter-glow",
-   "needoh-nice-cube-swirl",
-   "needoh-dream-drop"
+   "needoh-tiny-fuzz"
   ],
   "Funkytoystore": [],
   "Giftology": [],
@@ -411,7 +411,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998421,
+ "full_scan_slot": 998422,
  "last_checked": {
   "Austins": 1797159433.6560795,
   "Hobbycraft": 1797159433.6559038,
