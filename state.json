@@ -426,6 +426,8 @@
   "Funky Fidgets|needoh-dream-drop": 1797159731.691073,
   "Funky Fidgets|needoh-mello-mallo-colour-changing": 1797159731.6910553,
   "Funky Fidgets|needoh-nice-cube": 1797112343.8581476,
+  "Funky Fidgets|needoh-nice-cube-glitter-glow": 1797159951.623594,
+  "Funky Fidgets|needoh-nice-cube-swirl": 1797159951.623598,
   "Funky Fidgets|needoh-tiny-fuzz": 1797159764.6924446,
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": 1797074615.4305253,
   "Isaac's Treasures|89716": 1797091086.9404345,
@@ -482,6 +484,12 @@
   },
   "Funky Fidgets|needoh-nice-cube": {
    "44893236363497": 1797112343.8581476
+  },
+  "Funky Fidgets|needoh-nice-cube-glitter-glow": {
+   "55671534092667": 1797159951.623594
+  },
+  "Funky Fidgets|needoh-nice-cube-swirl": {
+   "55512488870267": 1797159951.623598
   },
   "Funky Fidgets|needoh-tiny-fuzz": {
    "56240483205499": 1797159764.6924446,
@@ -2563,21 +2571,15 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cube"
   },
   "Funky Fidgets|needoh-nice-cube-glitter-glow": {
-   "available": true,
-   "checkout": "https://funkyfidgetsshop.co.uk/cart/55671534092667:1",
-   "options": {
-    "55671534092667": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£11.00",
    "title": "NeeDoh Nice Cube Glitter & Glow",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cube-glitter-glow"
   },
   "Funky Fidgets|needoh-nice-cube-swirl": {
-   "available": true,
-   "checkout": "https://funkyfidgetsshop.co.uk/cart/55512488870267:1",
-   "options": {
-    "55512488870267": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£11.00",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cube-swirl"
