@@ -8,6 +8,7 @@
   "listing|Funkytoystore|needoh gumdrop random colour": 1797074490.2959898,
   "listing|Isaac's Treasures|needoh peace o’ cake squishy fidget toy": 1797077502.2086473,
   "listing|JKDIRECT|rare mystery needoh! - coal, glitter & glow berg + more": 1797072317.1420212,
+  "listing|The Fidget Works|needoh nice ice baby": 1797166793.7061145,
   "stock|Bigjigs Toys|needoh nice cube super solid squish stress relieving fidget toy": 1797002377.0570354,
   "stock|Funky Fidgets|needoh dream drop": 1797159643.5764778,
   "stock|Funky Fidgets|needoh mello mallo - colour changing": 1797159642.597132,
@@ -332,7 +333,8 @@
   ],
   "The Fidget Works": [
    "needoh-sploot-splat",
-   "scrunchems-marshmallow-squishy"
+   "scrunchems-marshmallow-squishy",
+   "needoh-nice-ice-baby"
   ],
   "The Kid Collective": [],
   "Tinker & Tot": [],
@@ -7327,6 +7329,13 @@
    "price": "£24.99",
    "title": "NeeDoh Nice Berg",
    "url": "https://thefidgetworks.co.uk/products/needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget"
+  },
+  "The Fidget Works|needoh-nice-ice-baby": {
+   "available": false,
+   "options": {},
+   "price": "£12.99",
+   "title": "NeeDoh Nice Ice baby",
+   "url": "https://thefidgetworks.co.uk/products/needoh-nice-ice-baby"
   },
   "The Fidget Works|needoh-sploot-splat": {
    "available": false,
