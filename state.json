@@ -183,16 +183,12 @@
    "coming-soon-needoh-nice-sicle",
    "coming-soon-needoh-squeezza-pizza",
    "needoh-colour-change-cube",
-   "needoh-dream-drop",
    "needoh-gum-drop",
    "needoh-nice-cube",
-   "needoh-nice-cube-glitter-glow",
-   "needoh-nice-cube-swirl",
    "needoh-snowball-crunch",
    "needoh-sploot-splat",
    "needoh-super-fuzz",
-   "needoh-teenie-swirls",
-   "needoh-tiny-fuzz"
+   "needoh-teenie-swirls"
   ],
   "Funkytoystore": [],
   "Giftology": [],
@@ -406,13 +402,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998420,
+ "full_scan_slot": 998421,
  "last_checked": {
-  "Austins": 1797157512.480711,
-  "Hobbycraft": 1797157512.4804,
-  "John Lewis": 1797157512.4803877,
-  "Toytown": 1797157512.4783916,
-  "Urban Outfitters": 1797157512.4798121
+  "Austins": 1797158003.8275173,
+  "Hobbycraft": 1797158003.8271163,
+  "John Lewis": 1797158003.8270962,
+  "Toytown": 1797158003.8254468,
+  "Urban Outfitters": 1797158003.8265674
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
