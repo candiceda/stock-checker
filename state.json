@@ -25,7 +25,7 @@
   "stock|Scribbler|needoh nice cube swirl": 1797263423.656467,
   "stock|Scribbler|needoh snow crunch stress ball": 1797263424.09803,
   "stock|Scribbler|teenie needoh fuzz ball": 1797263423.8356478,
-  "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797234279.9902737,
+  "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797288599.4718792,
   "stock|The Fidget Works|needoh dream drop": 1797255575.097918,
   "stock|The Fidget Works|needoh nice berg": 1797255229.028403,
   "stock|The Fidget Works|needoh nice cube": 1797284080.8026323
@@ -412,11 +412,11 @@
  },
  "full_scan_slot": 998493,
  "last_checked": {
-  "Austins": 1797288117.087949,
-  "Hobbycraft": 1797288117.0876224,
-  "John Lewis": 1797288117.0876136,
-  "Toytown": 1797288117.0859,
-  "Urban Outfitters": 1797288117.0872993
+  "Austins": 1797288599.71875,
+  "Hobbycraft": 1797288599.7184658,
+  "John Lewis": 1797288599.7184396,
+  "Toytown": 1797288599.4713316,
+  "Urban Outfitters": 1797288599.7179234
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -465,7 +465,6 @@
   "Scribbler|needoh-nice-cube-swirl-rt9817": 1797266178.4531054,
   "Scribbler|sploot-splat-needoh": 1796983943.6203384,
   "Scribbler|teenie-needoh-fuzz-ball": 1797263556.7184987,
-  "Teddy's Trove|schylling-gum-ball-squeeze-ball": 1797246477.354492,
   "The Dyslexia Shop|needoh-gumdrop": 1796976819.579967,
   "The Fidget Works|needoh-dream-drop": 1797255703.882084,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
@@ -639,9 +638,6 @@
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "64768970129785": 1797263556.7184987
-  },
-  "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
-   "51111778386184": 1797246477.354492
   },
   "The Dyslexia Shop|needoh-gumdrop": {
    "45314258665721": 1796976819.579967
@@ -6913,8 +6909,11 @@
    "url": "https://teddystrove.co.uk/products/schylling-glow-in-the-dark-nee-doh"
   },
   "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://teddystrove.co.uk/cart/51111778386184:1",
+   "options": {
+    "51111778386184": "Default Title"
+   },
    "price": "£9.99",
    "title": "Schylling Gum Ball Nee Doh Squeeze Ball",
    "url": "https://teddystrove.co.uk/products/schylling-gum-ball-squeeze-ball"
