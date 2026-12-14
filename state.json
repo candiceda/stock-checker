@@ -4329,7 +4329,7 @@
   "JKDIRECT|needoh-gum-drop": {
    "available": false,
    "options": {},
-   "price": "£21.00",
+   "price": "£22.00",
    "title": "NeeDoh Gumdrop",
    "url": "https://jkdirectstore.com/products/needoh-gum-drop"
   },
@@ -4624,7 +4624,7 @@
   "JKDIRECT|needoh-swirl-pink-white-black-purple": {
    "available": false,
    "options": {},
-   "price": "£21.00",
+   "price": "£22.00",
    "title": "NeeDoh Swirl Cube - Random Colours",
    "url": "https://jkdirectstore.com/products/needoh-swirl-pink-white-black-purple"
   },
@@ -4752,7 +4752,7 @@
    "options": {
     "56129663631687": "Default Title"
    },
-   "price": "£21.00",
+   "price": "£22.00",
    "title": "NeeDoh The Groovy Glob - Random Colours",
    "url": "https://jkdirectstore.com/products/needoh-the-groovy-glob-random-colours"
   },
@@ -6453,7 +6453,7 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£9.18",
+   "price": "£9.19",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
@@ -6467,7 +6467,7 @@
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£10.49",
+   "price": "£10.50",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
@@ -6481,28 +6481,28 @@
   "Scribbler|sploot-splat-needoh": {
    "available": false,
    "options": {},
-   "price": "£10.49",
+   "price": "£10.50",
    "title": "Sploot Splat Needoh",
    "url": "https://www.scribbler.com/products/sploot-splat-needoh"
   },
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.69",
+   "price": "£19.70",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£9.18",
+   "price": "£9.19",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£10.49",
+   "price": "£10.50",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
@@ -8211,5 +8211,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1797256069.67478
+ "saved_at": 1797257297.541726
 }
