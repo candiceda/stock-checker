@@ -388,10 +388,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1797265532.1190858,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -440,9 +436,11 @@
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
   "JKDIRECT|needoh-swirl-4-pack": 1797242640.4658148,
   "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
+  "JKDIRECT|needoh-teenie-cool-cats-3-pack": 1797267983.6038742,
   "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
   "JKDIRECT|needoh-teenie-groovy-glob": 1797239089.5504928,
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
+  "JKDIRECT|needoh-teenie-twirl-the-groovy-glob": 1797267983.6038113,
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": 1796984708.6565976,
   "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": 1796984088.382327,
@@ -502,6 +500,9 @@
   "JKDIRECT|needoh-candy-swirl-bundle": {
    "55435957403975": 1797135654.047195
   },
+  "JKDIRECT|needoh-clip-it-blue": {
+   "55804189901127": 1797267983.6038938
+  },
   "JKDIRECT|needoh-colour-change-cube-random-colour": {
    "56070223495495": 1797098843.558622
   },
@@ -542,11 +543,17 @@
   "JKDIRECT|needoh-nice-cube-glow-random-colours": {
    "56099246670151": 1797174611.705489
   },
+  "JKDIRECT|needoh-super-fuzzball": {
+   "55500721291591": 1797267983.603854
+  },
   "JKDIRECT|needoh-swirl-4-pack": {
    "55286519267655": 1797242640.4658148
   },
   "JKDIRECT|needoh-swirl-pink-white-black-purple": {
    "55395491512647": 1797023013.2753413
+  },
+  "JKDIRECT|needoh-teenie-cool-cats-3-pack": {
+   "55652064461127": 1797267983.6038742
   },
   "JKDIRECT|needoh-teenie-cool-cube": {
    "55651766075719": 1796891333.027804,
@@ -560,9 +567,13 @@
   "JKDIRECT|needoh-teenie-ripples": {
    "55804852207943": 1796890340.1958492
   },
+  "JKDIRECT|needoh-teenie-swirl": {
+   "55704994840903": 1797267983.6038668
+  },
   "JKDIRECT|needoh-teenie-twirl-the-groovy-glob": {
    "55651812868423": 1796891494.2299082,
-   "55651812901191": 1797245000.4175222
+   "55651812901191": 1797245000.4175222,
+   "55651812933959": 1797267983.6038113
   },
   "JKDIRECT|world-s-smallest-needoh": {
    "55817118187847": 1796870438.796866
@@ -4166,9 +4177,8 @@
   },
   "JKDIRECT|needoh-clip-it-blue": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55804189901127:1",
+   "checkout": "https://jkdirectstore.com/cart/55804189933895:1",
    "options": {
-    "55804189901127": "Blue",
     "55804189933895": "Green"
    },
    "price": "£46.00",
@@ -4587,9 +4597,8 @@
   },
   "JKDIRECT|needoh-super-fuzzball": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55500721291591:1",
+   "checkout": "https://jkdirectstore.com/cart/55500721324359:1",
    "options": {
-    "55500721291591": "Pink",
     "55500721324359": "Purple",
     "55500721357127": "Green"
    },
@@ -4636,11 +4645,8 @@
    "url": "https://jkdirectstore.com/products/needoh-teenie-3-pack-green-purple-orange"
   },
   "JKDIRECT|needoh-teenie-cool-cats-3-pack": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55652064461127:1",
-   "options": {
-    "55652064461127": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£27.00",
    "title": "NeeDoh Teenie Cool Cats 3 Pack",
    "url": "https://jkdirectstore.com/products/needoh-teenie-cool-cats-3-pack"
@@ -4727,9 +4733,8 @@
   },
   "JKDIRECT|needoh-teenie-swirl": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55704994840903:1",
+   "checkout": "https://jkdirectstore.com/cart/55704994873671:1",
    "options": {
-    "55704994840903": "Orange",
     "55704994873671": "Pink"
    },
    "price": "£16.00",
@@ -4737,11 +4742,8 @@
    "url": "https://jkdirectstore.com/products/needoh-teenie-swirl"
   },
   "JKDIRECT|needoh-teenie-twirl-the-groovy-glob": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55651812933959:1",
-   "options": {
-    "55651812933959": "Yellow"
-   },
+   "available": false,
+   "options": {},
    "price": "£16.00",
    "title": "NeeDoh Teenie Twirl The Groovy Glob",
    "url": "https://jkdirectstore.com/products/needoh-teenie-twirl-the-groovy-glob"
