@@ -412,11 +412,11 @@
  },
  "full_scan_slot": 998490,
  "last_checked": {
-  "Austins": 1797282372.9231713,
-  "Hobbycraft": 1797282372.9229264,
-  "John Lewis": 1797282372.9229171,
-  "Toytown": 1797282372.9210331,
-  "Urban Outfitters": 1797282372.9224741
+  "Austins": 1797282848.5094044,
+  "Hobbycraft": 1797282848.509158,
+  "John Lewis": 1797282848.5091484,
+  "Toytown": 1797282848.50717,
+  "Urban Outfitters": 1797282848.5087614
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -653,7 +653,8 @@
    "55588184326529": 1797263556.7184467
   },
   "The Fidget Works|needoh-nice-cube": {
-   "55560069841281": 1797281976.1239321
+   "55560069841281": 1797281976.1239321,
+   "55560069906817": 1797282848.5088842
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
    "55797200355713": 1797117298.1172736
@@ -7381,8 +7382,7 @@
    "available": true,
    "checkout": "https://thefidgetworks.co.uk/cart/55560069874049:1",
    "options": {
-    "55560069874049": "Blue",
-    "55560069906817": "Pink"
+    "55560069874049": "Blue"
    },
    "price": "£10.99",
    "title": "NeeDoh Nice Cube",
