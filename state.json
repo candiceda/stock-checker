@@ -4,6 +4,7 @@
   "listing|The Fidget Works|needoh nice ice baby": 1797166793.7061145,
   "listing|The Fidget Works|needoh snow ball crunch": 1797166946.4281037,
   "listing|The Fidget Works|needoh teenie swirl fidget toy 4 pack": 1797166946.6683269,
+  "stock|Funky Fidgets|needoh colour change": 1797271281.75807,
   "stock|Funky Fidgets|needoh dream drop": 1797257794.350446,
   "stock|Funky Fidgets|needoh mello mallo - colour changing": 1797159642.597132,
   "stock|Funky Fidgets|needoh nice cube": 1797248981.75436,
@@ -189,7 +190,8 @@
    "needoh-sploot-splat",
    "needoh-super-fuzz",
    "needoh-teenie-swirls",
-   "needoh-tiny-fuzz"
+   "needoh-tiny-fuzz",
+   "colour-change-needoh-1"
   ],
   "Funkytoystore": [],
   "Giftology": [],
@@ -2510,6 +2512,16 @@
    "price": "£19.99",
    "title": "Super Needoh Fuzzball",
    "url": "https://funhousetoys.co.uk/products/super-needoh-fuzzball"
+  },
+  "Funky Fidgets|colour-change-needoh-1": {
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/46160482599145:1",
+   "options": {
+    "46160482599145": "Blue"
+   },
+   "price": "£11.00",
+   "title": "NeeDoh Colour change",
+   "url": "https://funkyfidgetsshop.co.uk/products/colour-change-needoh-1"
   },
   "Funky Fidgets|coming-soon": {
    "available": false,
