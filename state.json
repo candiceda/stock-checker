@@ -27,7 +27,8 @@
   "stock|Scribbler|teenie needoh fuzz ball": 1797263423.8356478,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797234279.9902737,
   "stock|The Fidget Works|needoh dream drop": 1797255575.097918,
-  "stock|The Fidget Works|needoh nice berg": 1797255229.028403
+  "stock|The Fidget Works|needoh nice berg": 1797255229.028403,
+  "stock|The Fidget Works|needoh nice cube": 1797281424.2204218
  },
  "baselined": [
   "Bigjigs Toys",
@@ -331,7 +332,8 @@
    "needoh-snow-ball-crunch",
    "needoh-sploot-splat",
    "needoh-teenie-swirl-fidget-toy-4-pack",
-   "scrunchems-marshmallow-squishy"
+   "scrunchems-marshmallow-squishy",
+   "needoh-nice-cube"
   ],
   "The Kid Collective": [],
   "Tinker & Tot": [],
@@ -7371,6 +7373,16 @@
    "price": "£24.99",
    "title": "NeeDoh Nice Berg",
    "url": "https://thefidgetworks.co.uk/products/needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget"
+  },
+  "The Fidget Works|needoh-nice-cube": {
+   "available": true,
+   "checkout": "https://thefidgetworks.co.uk/cart/55560069874049:1",
+   "options": {
+    "55560069874049": "Blue"
+   },
+   "price": "£10.99",
+   "title": "NeeDoh Nice Cube",
+   "url": "https://thefidgetworks.co.uk/products/needoh-nice-cube"
   },
   "The Fidget Works|needoh-nice-ice-baby": {
    "available": false,
