@@ -428,6 +428,7 @@
   "Funky Fidgets|needoh-nice-cube": 1797249064.088702,
   "Funky Fidgets|needoh-nice-cube-glitter-glow": 1797159951.623594,
   "Funky Fidgets|needoh-nice-cube-swirl": 1797159951.623598,
+  "Funky Fidgets|needoh-tiny-fuzz": 1797275219.9223514,
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": 1797074615.4305253,
   "Isaac's Treasures|89716": 1797091086.9404345,
   "Isaac's Treasures|94123": 1797091086.9404302,
@@ -500,6 +501,7 @@
    "55512488870267": 1797159951.623598
   },
   "Funky Fidgets|needoh-tiny-fuzz": {
+   "56240483205499": 1797275219.9223514,
    "56240483238267": 1797108401.979708
   },
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": {
@@ -2667,11 +2669,8 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-teenie-swirls"
   },
   "Funky Fidgets|needoh-tiny-fuzz": {
-   "available": true,
-   "checkout": "https://funkyfidgetsshop.co.uk/cart/56240483205499:1",
-   "options": {
-    "56240483205499": "3 pack"
-   },
+   "available": false,
+   "options": {},
    "price": "£11.00",
    "title": "NeeDoh Teenie Fuzz Ball",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-tiny-fuzz"
