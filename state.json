@@ -182,6 +182,7 @@
    "coming-soon-needoh-squeezza-pizza",
    "needoh-colour-change-cube",
    "needoh-dream-drop",
+   "needoh-fuzz-ball-wonder-waves",
    "needoh-gum-drop",
    "needoh-mello-mallo-colour-changing",
    "needoh-nice-cube",
@@ -191,8 +192,7 @@
    "needoh-sploot-splat",
    "needoh-super-fuzz",
    "needoh-teenie-swirls",
-   "needoh-tiny-fuzz",
-   "needoh-fuzz-ball-wonder-waves"
+   "needoh-tiny-fuzz"
   ],
   "Funkytoystore": [],
   "Giftology": [],
@@ -409,13 +409,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998484,
+ "full_scan_slot": 998485,
  "last_checked": {
-  "Austins": 1797272749.2787957,
-  "Hobbycraft": 1797272749.2785454,
-  "John Lewis": 1797272749.2785401,
-  "Toytown": 1797272749.277635,
-  "Urban Outfitters": 1797272749.2782698
+  "Austins": 1797273258.8196967,
+  "Hobbycraft": 1797273258.8194807,
+  "John Lewis": 1797273258.8194737,
+  "Toytown": 1797273258.8180978,
+  "Urban Outfitters": 1797273258.8191388
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -8235,5 +8235,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1797272049.369263
+ "saved_at": 1797273258.8197048
 }
