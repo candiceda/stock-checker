@@ -469,6 +469,7 @@
   "The Dyslexia Shop|needoh-gumdrop": 1796976819.579967,
   "The Fidget Works|needoh-dream-drop": 1797255703.882084,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
+  "The Fidget Works|needoh-nice-cube": 1797283446.21001,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1797117298.1172736,
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": 1796989816.053669
  },
@@ -654,6 +655,7 @@
   },
   "The Fidget Works|needoh-nice-cube": {
    "55560069841281": 1797281976.1239321,
+   "55560069874049": 1797283446.21001,
    "55560069906817": 1797282848.5088842
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
@@ -7379,11 +7381,8 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget"
   },
   "The Fidget Works|needoh-nice-cube": {
-   "available": true,
-   "checkout": "https://thefidgetworks.co.uk/cart/55560069874049:1",
-   "options": {
-    "55560069874049": "Blue"
-   },
+   "available": false,
+   "options": {},
    "price": "£10.99",
    "title": "NeeDoh Nice Cube",
    "url": "https://thefidgetworks.co.uk/products/needoh-nice-cube"
