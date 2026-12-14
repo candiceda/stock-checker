@@ -23,6 +23,7 @@
   "stock|JKDIRECT|speks gump tree": 1797238255.8412998,
   "stock|Roskai|roskai sensory squishy fidgets bundle including 1 random needoh": 1797119389.2158048,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797234279.9902737,
+  "stock|The Fidget Works|needoh dream drop": 1797255575.097918,
   "stock|The Fidget Works|needoh nice berg": 1797255229.028403
  },
  "baselined": [
@@ -326,7 +327,8 @@
    "needoh-snow-ball-crunch",
    "needoh-sploot-splat",
    "needoh-teenie-swirl-fidget-toy-4-pack",
-   "scrunchems-marshmallow-squishy"
+   "scrunchems-marshmallow-squishy",
+   "needoh-dream-drop"
   ],
   "The Kid Collective": [],
   "Tinker & Tot": [],
@@ -405,11 +407,11 @@
  },
  "full_scan_slot": 998475,
  "last_checked": {
-  "Austins": 1797255071.3493533,
-  "Hobbycraft": 1797255071.349007,
-  "John Lewis": 1797255071.348996,
-  "Toytown": 1797255071.3474758,
-  "Urban Outfitters": 1797255071.3486106
+  "Austins": 1797255575.3321497,
+  "Hobbycraft": 1797255575.3318193,
+  "John Lewis": 1797255575.3318005,
+  "Toytown": 1797255575.096743,
+  "Urban Outfitters": 1797255575.0978355
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -7322,6 +7324,17 @@
    "price": "£46.99",
    "title": "NeeDoh Advent Calendar 2026",
    "url": "https://thefidgetworks.co.uk/products/needoh-advent-calendar-2026"
+  },
+  "The Fidget Works|needoh-dream-drop": {
+   "available": true,
+   "checkout": "https://thefidgetworks.co.uk/cart/55636031701377:1",
+   "options": {
+    "55636031701377": "Blue",
+    "55636031766913": "Purple"
+   },
+   "price": "£12.99",
+   "title": "NeeDoh Dream Drop",
+   "url": "https://thefidgetworks.co.uk/products/needoh-dream-drop"
   },
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
    "available": true,
