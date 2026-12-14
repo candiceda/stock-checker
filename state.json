@@ -26,7 +26,8 @@
   "stock|JKDIRECT|needoh snowball crunch bundle w/ sticker pack": 1797173383.1850843,
   "stock|JKDIRECT|rare mystery needoh! - coal, glitter & glow berg + more": 1797098494.4647195,
   "stock|JKDIRECT|speks gump tree": 1797070264.455841,
-  "stock|Roskai|roskai sensory squishy fidgets bundle including 1 random needoh": 1797119389.2158048
+  "stock|Roskai|roskai sensory squishy fidgets bundle including 1 random needoh": 1797119389.2158048,
+  "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797234279.9902737
  },
  "baselined": [
   "Bigjigs Toys",
@@ -403,11 +404,11 @@
  },
  "full_scan_slot": 998463,
  "last_checked": {
-  "Austins": 1797233803.6101525,
-  "Hobbycraft": 1797233803.6098242,
-  "John Lewis": 1797233803.6098037,
-  "Toytown": 1797233803.6078546,
-  "Urban Outfitters": 1797233803.6092389
+  "Austins": 1797234280.279462,
+  "Hobbycraft": 1797234280.2792103,
+  "John Lewis": 1797234280.279201,
+  "Toytown": 1797234279.9898636,
+  "Urban Outfitters": 1797234280.2788308
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -6861,8 +6862,11 @@
    "url": "https://teddystrove.co.uk/products/schylling-glow-in-the-dark-nee-doh"
   },
   "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://teddystrove.co.uk/cart/51111778386184:1",
+   "options": {
+    "51111778386184": "Default Title"
+   },
    "price": "£9.99",
    "title": "Schylling Gum Ball Nee Doh Squeeze Ball",
    "url": "https://teddystrove.co.uk/products/schylling-gum-ball-squeeze-ball"
