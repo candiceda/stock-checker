@@ -328,12 +328,12 @@
   "The Fidget Works": [
    "needoh-dream-drop",
    "needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget",
+   "needoh-nice-cube",
    "needoh-nice-ice-baby",
    "needoh-snow-ball-crunch",
    "needoh-sploot-splat",
    "needoh-teenie-swirl-fidget-toy-4-pack",
-   "scrunchems-marshmallow-squishy",
-   "needoh-nice-cube"
+   "scrunchems-marshmallow-squishy"
   ],
   "The Kid Collective": [],
   "Tinker & Tot": [],
@@ -392,10 +392,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1797280142.2136219,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -410,7 +406,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998489,
+ "full_scan_slot": 998490,
  "last_checked": {
   "Austins": 1797281806.339254,
   "Hobbycraft": 1797281806.3389413,
