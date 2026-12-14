@@ -390,10 +390,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1797241645.7735612,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -408,7 +404,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998467,
+ "full_scan_slot": 998468,
  "last_checked": {
   "Austins": 1797242466.5702953,
   "Hobbycraft": 1797242466.5701077,
@@ -440,6 +436,7 @@
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
   "JKDIRECT|needoh-sugar-skull-cats": 1797070603.2296484,
+  "JKDIRECT|needoh-swirl-4-pack": 1797242640.4658148,
   "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
   "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
   "JKDIRECT|needoh-teenie-groovy-glob": 1797239089.5504928,
@@ -538,6 +535,9 @@
   },
   "JKDIRECT|needoh-sugar-skull-cats": {
    "55436965904711": 1797070603.2296484
+  },
+  "JKDIRECT|needoh-swirl-4-pack": {
+   "55286519267655": 1797242640.4658148
   },
   "JKDIRECT|needoh-swirl-pink-white-black-purple": {
    "55395491512647": 1797023013.2753413
@@ -4605,11 +4605,8 @@
    "url": "https://jkdirectstore.com/products/needoh-super-ripples-green"
   },
   "JKDIRECT|needoh-swirl-4-pack": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55286519267655:1",
-   "options": {
-    "55286519267655": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£24.00",
    "title": "NeeDoh Swirl 4 Pack (Damaged Packaging)",
    "url": "https://jkdirectstore.com/products/needoh-swirl-4-pack"
