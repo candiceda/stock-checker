@@ -389,6 +389,10 @@
    "since": 1793206714.6797936,
    "warned": true
   },
+  "Isaac's Treasures": {
+   "since": 1797240691.6515608,
+   "warned": false
+  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -403,7 +407,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998466,
+ "full_scan_slot": 998467,
  "last_checked": {
   "Austins": 1797240539.5382223,
   "Hobbycraft": 1797240539.537958,
@@ -6107,7 +6111,7 @@
   "Rainbow Nation|needoh-peace-o-cake": {
    "available": false,
    "options": {},
-   "price": "£7.00",
+   "price": "£7.50",
    "title": "NeeDoh Peace O' Cake *New - Due Aug*",
    "url": "https://rainbownationclothing.com/products/needoh-peace-o-cake"
   },
