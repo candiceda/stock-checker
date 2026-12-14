@@ -387,10 +387,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1797245962.6634777,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -456,6 +452,7 @@
   "Scribbler|needoh-nice-cube-swirl-rt9817": 1796989816.0540893,
   "Scribbler|sploot-splat-needoh": 1796983943.6203384,
   "Scribbler|teenie-needoh-fuzz-ball": 1796983943.6203504,
+  "Teddy's Trove|schylling-gum-ball-squeeze-ball": 1797246477.354492,
   "The Dyslexia Shop|needoh-gumdrop": 1796976819.579967,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797094336.5541325,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1797117298.1172736,
@@ -612,6 +609,9 @@
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "64768970129785": 1796983943.6203504
+  },
+  "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
+   "51111778386184": 1797246477.354492
   },
   "The Dyslexia Shop|needoh-gumdrop": {
    "45314258665721": 1796976819.579967
@@ -4169,7 +4169,7 @@
     "55804189901127": "Blue",
     "55804189933895": "Green"
    },
-   "price": "£46.00",
+   "price": "£47.00",
    "title": "NeeDoh Clip It - US Exclusive",
    "url": "https://jkdirectstore.com/products/needoh-clip-it-blue"
   },
@@ -4591,7 +4591,7 @@
     "55500721324359": "Purple",
     "55500721357127": "Green"
    },
-   "price": "£46.00",
+   "price": "£47.00",
    "title": "NeeDoh Super Fuzzball",
    "url": "https://jkdirectstore.com/products/needoh-super-fuzzball"
   },
@@ -4601,14 +4601,14 @@
    "options": {
     "56050194579783": "Default Title"
    },
-   "price": "£46.00",
+   "price": "£47.00",
    "title": "NeeDoh Super Groovy Glob - Random Colour",
    "url": "https://jkdirectstore.com/products/needoh-super-groovy-glob-random-colour"
   },
   "JKDIRECT|needoh-super-ripples-green": {
    "available": false,
    "options": {},
-   "price": "£46.00",
+   "price": "£47.00",
    "title": "NeeDoh Super Ripples",
    "url": "https://jkdirectstore.com/products/needoh-super-ripples-green"
   },
@@ -4754,7 +4754,7 @@
   "JKDIRECT|needoh-wow-flake-us-exclusive": {
    "available": false,
    "options": {},
-   "price": "£46.00",
+   "price": "£47.00",
    "title": "NeeDoh WOW FLAKE - US Exclusive",
    "url": "https://jkdirectstore.com/products/needoh-wow-flake-us-exclusive"
   },
@@ -6434,7 +6434,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£13.13",
+   "price": "£13.14",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -6448,35 +6448,35 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£13.13",
+   "price": "£13.14",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
   "Scribbler|needoh-mello-mallo-rt9818": {
    "available": false,
    "options": {},
-   "price": "£13.13",
+   "price": "£13.14",
    "title": "NeeDoh Mello Mallo",
    "url": "https://www.scribbler.com/products/needoh-mello-mallo-rt9818"
   },
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£13.13",
+   "price": "£13.14",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£13.13",
+   "price": "£13.14",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
   "Scribbler|sploot-splat-needoh": {
    "available": false,
    "options": {},
-   "price": "£13.13",
+   "price": "£13.14",
    "title": "Sploot Splat Needoh",
    "url": "https://www.scribbler.com/products/sploot-splat-needoh"
   },
@@ -6490,14 +6490,14 @@
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£13.13",
+   "price": "£13.14",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£13.13",
+   "price": "£13.14",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
@@ -6872,11 +6872,8 @@
    "url": "https://teddystrove.co.uk/products/schylling-glow-in-the-dark-nee-doh"
   },
   "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
-   "available": true,
-   "checkout": "https://teddystrove.co.uk/cart/51111778386184:1",
-   "options": {
-    "51111778386184": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£9.99",
    "title": "Schylling Gum Ball Nee Doh Squeeze Ball",
    "url": "https://teddystrove.co.uk/products/schylling-gum-ball-squeeze-ball"
