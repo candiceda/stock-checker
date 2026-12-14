@@ -408,11 +408,11 @@
  },
  "full_scan_slot": 998478,
  "last_checked": {
-  "Austins": 1797260436.7898514,
-  "Hobbycraft": 1797260436.7896044,
-  "John Lewis": 1797260436.7895958,
-  "Toytown": 1797260436.7883787,
-  "Urban Outfitters": 1797260436.7892826
+  "Austins": 1797260998.8685017,
+  "Hobbycraft": 1797260998.8683567,
+  "John Lewis": 1797260998.868351,
+  "Toytown": 1797260998.8675895,
+  "Urban Outfitters": 1797260998.8681333
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -4329,7 +4329,7 @@
   "JKDIRECT|needoh-gum-drop": {
    "available": false,
    "options": {},
-   "price": "£22.00",
+   "price": "£21.00",
    "title": "NeeDoh Gumdrop",
    "url": "https://jkdirectstore.com/products/needoh-gum-drop"
   },
@@ -4346,7 +4346,7 @@
    "options": {
     "55505951162695": "Default Title"
    },
-   "price": "£165.00",
+   "price": "£164.00",
    "title": "NeeDoh Hot Shots Football - RARE DISCONTINUED",
    "url": "https://jkdirectstore.com/products/needoh-hot-shots-football-rare-discontinued"
   },
@@ -4624,7 +4624,7 @@
   "JKDIRECT|needoh-swirl-pink-white-black-purple": {
    "available": false,
    "options": {},
-   "price": "£22.00",
+   "price": "£21.00",
    "title": "NeeDoh Swirl Cube - Random Colours",
    "url": "https://jkdirectstore.com/products/needoh-swirl-pink-white-black-purple"
   },
@@ -4752,7 +4752,7 @@
    "options": {
     "56129663631687": "Default Title"
    },
-   "price": "£22.00",
+   "price": "£21.00",
    "title": "NeeDoh The Groovy Glob - Random Colours",
    "url": "https://jkdirectstore.com/products/needoh-the-groovy-glob-random-colours"
   },
@@ -6439,7 +6439,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£7.87",
+   "price": "£7.86",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -6453,56 +6453,56 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£9.19",
+   "price": "£9.17",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
   "Scribbler|needoh-mello-mallo-rt9818": {
    "available": false,
    "options": {},
-   "price": "£7.87",
+   "price": "£7.86",
    "title": "NeeDoh Mello Mallo",
    "url": "https://www.scribbler.com/products/needoh-mello-mallo-rt9818"
   },
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£10.50",
+   "price": "£10.48",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£11.81",
+   "price": "£11.80",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
   "Scribbler|sploot-splat-needoh": {
    "available": false,
    "options": {},
-   "price": "£10.50",
+   "price": "£10.48",
    "title": "Sploot Splat Needoh",
    "url": "https://www.scribbler.com/products/sploot-splat-needoh"
   },
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.70",
+   "price": "£19.67",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£9.19",
+   "price": "£9.17",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£10.50",
+   "price": "£10.48",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
@@ -8211,5 +8211,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1797259743.0566576
+ "saved_at": 1797260998.8685093
 }
