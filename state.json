@@ -173,6 +173,7 @@
    "super-needoh-fuzzball"
   ],
   "Funky Fidgets": [
+   "colour-change-needoh-1",
    "coming-soon",
    "coming-soon-needoh-fuzzball-wild-cats",
    "coming-soon-needoh-nice-cream-cone",
@@ -189,8 +190,7 @@
    "needoh-sploot-splat",
    "needoh-super-fuzz",
    "needoh-teenie-swirls",
-   "needoh-tiny-fuzz",
-   "colour-change-needoh-1"
+   "needoh-tiny-fuzz"
   ],
   "Funkytoystore": [],
   "Giftology": [],
@@ -389,6 +389,10 @@
    "since": 1793206714.6797936,
    "warned": true
   },
+  "Isaac's Treasures": {
+   "since": 1797271438.8560476,
+   "warned": false
+  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -403,7 +407,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998483,
+ "full_scan_slot": 998484,
  "last_checked": {
   "Austins": 1797271263.886851,
   "Hobbycraft": 1797271263.8866668,
