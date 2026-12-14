@@ -18,6 +18,7 @@
   "stock|JKDIRECT|needoh snowball crunch bundle w/ sticker pack": 1797173383.1850843,
   "stock|JKDIRECT|needoh sugar skull cats": 1797245000.4175446,
   "stock|JKDIRECT|needoh swirl 4 pack (damaged packaging)": 1797241645.774418,
+  "stock|JKDIRECT|needoh teenie cool cats 3 pack": 1797255703.8823366,
   "stock|JKDIRECT|needoh teenie groovy glob": 1797238871.8998525,
   "stock|JKDIRECT|rare mystery needoh! - coal, glitter & glow berg + more": 1797098494.4647195,
   "stock|JKDIRECT|speks gump tree": 1797238255.8412998,
@@ -439,7 +440,6 @@
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
   "JKDIRECT|needoh-swirl-4-pack": 1797242640.4658148,
   "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
-  "JKDIRECT|needoh-teenie-cool-cats-3-pack": 1797245123.3811831,
   "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
   "JKDIRECT|needoh-teenie-groovy-glob": 1797239089.5504928,
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
@@ -458,6 +458,7 @@
   "Scribbler|teenie-needoh-fuzz-ball": 1796983943.6203504,
   "Teddy's Trove|schylling-gum-ball-squeeze-ball": 1797246477.354492,
   "The Dyslexia Shop|needoh-gumdrop": 1796976819.579967,
+  "The Fidget Works|needoh-dream-drop": 1797255703.882084,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1797117298.1172736,
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": 1796989816.053669
  },
@@ -547,9 +548,6 @@
   "JKDIRECT|needoh-swirl-pink-white-black-purple": {
    "55395491512647": 1797023013.2753413
   },
-  "JKDIRECT|needoh-teenie-cool-cats-3-pack": {
-   "55652064461127": 1797245123.3811831
-  },
   "JKDIRECT|needoh-teenie-cool-cube": {
    "55651766075719": 1796891333.027804,
    "55651766141255": 1796891333.027804,
@@ -618,6 +616,10 @@
   },
   "The Dyslexia Shop|needoh-gumdrop": {
    "45314258665721": 1796976819.579967
+  },
+  "The Fidget Works|needoh-dream-drop": {
+   "55636031701377": 1797255703.882084,
+   "55636031766913": 1797255703.882084
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
    "55797200355713": 1797117298.1172736
@@ -4634,10 +4636,13 @@
    "url": "https://jkdirectstore.com/products/needoh-teenie-3-pack-green-purple-orange"
   },
   "JKDIRECT|needoh-teenie-cool-cats-3-pack": {
-   "available": false,
-   "options": {},
-   "price": "£24.00",
-   "title": "NeeDoh Teenie Cool Cats 3 Pack - Damaged Packaging",
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55652064461127:1",
+   "options": {
+    "55652064461127": "Default Title"
+   },
+   "price": "£27.00",
+   "title": "NeeDoh Teenie Cool Cats 3 Pack",
    "url": "https://jkdirectstore.com/products/needoh-teenie-cool-cats-3-pack"
   },
   "JKDIRECT|needoh-teenie-cool-cube": {
@@ -7326,12 +7331,8 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-advent-calendar-2026"
   },
   "The Fidget Works|needoh-dream-drop": {
-   "available": true,
-   "checkout": "https://thefidgetworks.co.uk/cart/55636031701377:1",
-   "options": {
-    "55636031701377": "Blue",
-    "55636031766913": "Purple"
-   },
+   "available": false,
+   "options": {},
    "price": "£12.99",
    "title": "NeeDoh Dream Drop",
    "url": "https://thefidgetworks.co.uk/products/needoh-dream-drop"
