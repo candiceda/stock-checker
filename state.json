@@ -442,12 +442,14 @@
   "JKDIRECT|needoh-nice-berg": 1797135654.0471115,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
+  "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": 1797275922.5305865,
   "JKDIRECT|needoh-swirl-4-pack": 1797242640.4658148,
   "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
   "JKDIRECT|needoh-teenie-cool-cats-3-pack": 1797267983.6038742,
   "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
   "JKDIRECT|needoh-teenie-groovy-glob": 1797239089.5504928,
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
+  "JKDIRECT|needoh-teenie-swirl": 1797275922.5306146,
   "JKDIRECT|needoh-teenie-twirl-the-groovy-glob": 1797267983.6038113,
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": 1796984708.6565976,
@@ -552,6 +554,12 @@
   "JKDIRECT|needoh-nice-cube-glow-random-colours": {
    "56099246670151": 1797174611.705489
   },
+  "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": {
+   "55392445497671": 1797275922.5305865
+  },
+  "JKDIRECT|needoh-super-fuzzball": {
+   "55500721324359": 1797275922.5306087
+  },
   "JKDIRECT|needoh-swirl-4-pack": {
    "55286519267655": 1797242640.4658148
   },
@@ -574,7 +582,8 @@
    "55804852207943": 1796890340.1958492
   },
   "JKDIRECT|needoh-teenie-swirl": {
-   "55704994840903": 1797267983.6038668
+   "55704994840903": 1797267983.6038668,
+   "55704994873671": 1797275922.5306146
   },
   "JKDIRECT|needoh-teenie-twirl-the-groovy-glob": {
    "55651812868423": 1796891494.2299082,
@@ -4579,11 +4588,8 @@
    "url": "https://jkdirectstore.com/products/needoh-purple-nice-cube-bundle-7-items-included"
   },
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55392445497671:1",
-   "options": {
-    "55392445497671": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£33.00",
    "title": "Needoh Snowball Crunch Bundle w/ Sticker Pack",
    "url": "https://jkdirectstore.com/products/needoh-snowball-crunch-bundle-w-sticker-pack"
@@ -4624,7 +4630,6 @@
    "checkout": "https://jkdirectstore.com/cart/55500721291591:1",
    "options": {
     "55500721291591": "Pink",
-    "55500721324359": "Purple",
     "55500721357127": "Green"
    },
    "price": "£46.00",
@@ -4757,11 +4762,8 @@
    "url": "https://jkdirectstore.com/products/needoh-teenie-ripples"
   },
   "JKDIRECT|needoh-teenie-swirl": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55704994873671:1",
-   "options": {
-    "55704994873671": "Pink"
-   },
+   "available": false,
+   "options": {},
    "price": "£16.00",
    "title": "NeeDoh Teenie Swirl",
    "url": "https://jkdirectstore.com/products/needoh-teenie-swirl"
