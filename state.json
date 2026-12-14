@@ -11,7 +11,7 @@
   "stock|Funky Fidgets|needoh nice cube": 1797248981.75436,
   "stock|Funky Fidgets|needoh nice cube glitter & glow": 1797159643.0790086,
   "stock|Funky Fidgets|needoh nice cube swirl": 1797159643.3151433,
-  "stock|Funky Fidgets|needoh teenie fuzz ball": 1797159642.8396032,
+  "stock|Funky Fidgets|needoh teenie fuzz ball": 1797275045.9120502,
   "stock|JKDIRECT|needoh candy swirl bundle": 1797122691.4862216,
   "stock|JKDIRECT|needoh gumdrop": 1797122691.0341556,
   "stock|JKDIRECT|needoh nice cube glow - random colours": 1797122690.7744985,
@@ -428,7 +428,6 @@
   "Funky Fidgets|needoh-nice-cube": 1797249064.088702,
   "Funky Fidgets|needoh-nice-cube-glitter-glow": 1797159951.623594,
   "Funky Fidgets|needoh-nice-cube-swirl": 1797159951.623598,
-  "Funky Fidgets|needoh-tiny-fuzz": 1797159764.6924446,
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": 1797074615.4305253,
   "Isaac's Treasures|89716": 1797091086.9404345,
   "Isaac's Treasures|94123": 1797091086.9404302,
@@ -501,7 +500,6 @@
    "55512488870267": 1797159951.623598
   },
   "Funky Fidgets|needoh-tiny-fuzz": {
-   "56240483205499": 1797159764.6924446,
    "56240483238267": 1797108401.979708
   },
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": {
@@ -2669,8 +2667,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-teenie-swirls"
   },
   "Funky Fidgets|needoh-tiny-fuzz": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/56240483205499:1",
+   "options": {
+    "56240483205499": "3 pack"
+   },
    "price": "£11.00",
    "title": "NeeDoh Teenie Fuzz Ball",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-tiny-fuzz"
