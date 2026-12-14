@@ -25,7 +25,7 @@
   "stock|JKDIRECT|needoh nice cube glow - random colours": 1797122690.7744985,
   "stock|JKDIRECT|needoh snowball crunch bundle w/ sticker pack": 1797173383.1850843,
   "stock|JKDIRECT|rare mystery needoh! - coal, glitter & glow berg + more": 1797098494.4647195,
-  "stock|JKDIRECT|speks gump tree": 1797070264.455841,
+  "stock|JKDIRECT|speks gump tree": 1797238255.8412998,
   "stock|Roskai|roskai sensory squishy fidgets bundle including 1 random needoh": 1797119389.2158048,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797234279.9902737
  },
@@ -438,7 +438,6 @@
   "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
   "JKDIRECT|needoh-teenie-groovy-glob": 1797032931.4998796,
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
-  "JKDIRECT|speks-gump-tree": 1797235848.1429589,
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": 1796984708.6565976,
   "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": 1796984088.382327,
@@ -551,9 +550,6 @@
   },
   "JKDIRECT|needoh-teenie-twirl-the-groovy-glob": {
    "55651812868423": 1796891494.2299082
-  },
-  "JKDIRECT|speks-gump-tree": {
-   "56352266387783": 1797235848.1429589
   },
   "JKDIRECT|world-s-smallest-needoh": {
    "55817118187847": 1796870438.796866
@@ -4770,8 +4766,11 @@
    "url": "https://jkdirectstore.com/products/rare-mystery-needoh-coal-glitter-glow-berg-more"
   },
   "JKDIRECT|speks-gump-tree": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56352266387783:1",
+   "options": {
+    "56352266387783": "Default Title"
+   },
    "price": "£18.00",
    "title": "SPEKS GUMP Tree",
    "url": "https://jkdirectstore.com/products/speks-gump-tree"
