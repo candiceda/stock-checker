@@ -7376,9 +7376,11 @@
   },
   "The Fidget Works|needoh-nice-cube": {
    "available": true,
-   "checkout": "https://thefidgetworks.co.uk/cart/55560069874049:1",
+   "checkout": "https://thefidgetworks.co.uk/cart/55560069841281:1",
    "options": {
-    "55560069874049": "Blue"
+    "55560069841281": "Purple",
+    "55560069874049": "Blue",
+    "55560069906817": "Pink"
    },
    "price": "£10.99",
    "title": "NeeDoh Nice Cube",
