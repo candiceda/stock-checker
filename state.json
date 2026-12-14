@@ -651,6 +651,9 @@
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
    "55588184326529": 1797263556.7184467
   },
+  "The Fidget Works|needoh-nice-cube": {
+   "55560069841281": 1797281976.1239321
+  },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
    "55797200355713": 1797117298.1172736
   },
@@ -7376,9 +7379,8 @@
   },
   "The Fidget Works|needoh-nice-cube": {
    "available": true,
-   "checkout": "https://thefidgetworks.co.uk/cart/55560069841281:1",
+   "checkout": "https://thefidgetworks.co.uk/cart/55560069874049:1",
    "options": {
-    "55560069841281": "Purple",
     "55560069874049": "Blue",
     "55560069906817": "Pink"
    },
