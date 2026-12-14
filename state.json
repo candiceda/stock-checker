@@ -21,6 +21,7 @@
   "stock|JKDIRECT|needoh nice berg blue": 1797078318.4586978,
   "stock|JKDIRECT|needoh nice cube glow - random colours": 1797122690.7744985,
   "stock|JKDIRECT|needoh snowball crunch bundle w/ sticker pack": 1797173383.1850843,
+  "stock|JKDIRECT|needoh sugar skull cats": 1797245000.4175446,
   "stock|JKDIRECT|needoh swirl 4 pack (damaged packaging)": 1797241645.774418,
   "stock|JKDIRECT|needoh teenie groovy glob": 1797238871.8998525,
   "stock|JKDIRECT|rare mystery needoh! - coal, glitter & glow berg + more": 1797098494.4647195,
@@ -432,11 +433,11 @@
   "JKDIRECT|needoh-dream-drop": 1797199952.8715246,
   "JKDIRECT|needoh-fuzzball-flower-power": 1797101879.4014728,
   "JKDIRECT|needoh-gum-drop": 1797158127.8090956,
+  "JKDIRECT|needoh-gummy-bear": 1797245000.5738056,
   "JKDIRECT|needoh-mellow-mallow": 1797100440.194818,
   "JKDIRECT|needoh-nice-berg": 1797135654.0471115,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
-  "JKDIRECT|needoh-sugar-skull-cats": 1797070603.2296484,
   "JKDIRECT|needoh-swirl-4-pack": 1797242640.4658148,
   "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
   "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
@@ -503,6 +504,9 @@
   "JKDIRECT|needoh-colour-change-cube-random-colour": {
    "56070223495495": 1797098843.558622
   },
+  "JKDIRECT|needoh-cool-cats": {
+   "55665564582215": 1797245000.417488
+  },
   "JKDIRECT|needoh-dream-drop": {
    "55500523602247": 1797199952.8715246,
    "55500523635015": 1797106566.6667807,
@@ -519,6 +523,9 @@
    "55506058379591": 1796870438.7967963,
    "55546852802887": 1796870438.7967963
   },
+  "JKDIRECT|needoh-gummy-bear": {
+   "55665639424327": 1797245000.5738056
+  },
   "JKDIRECT|needoh-mellow-mallow": {
    "55506064769351": 1797100440.194818,
    "55526767755591": 1797100440.194818
@@ -533,9 +540,6 @@
   },
   "JKDIRECT|needoh-nice-cube-glow-random-colours": {
    "56099246670151": 1797174611.705489
-  },
-  "JKDIRECT|needoh-sugar-skull-cats": {
-   "55436965904711": 1797070603.2296484
   },
   "JKDIRECT|needoh-swirl-4-pack": {
    "55286519267655": 1797242640.4658148
@@ -556,7 +560,8 @@
    "55804852207943": 1796890340.1958492
   },
   "JKDIRECT|needoh-teenie-twirl-the-groovy-glob": {
-   "55651812868423": 1796891494.2299082
+   "55651812868423": 1796891494.2299082,
+   "55651812901191": 1797245000.4175222
   },
   "JKDIRECT|world-s-smallest-needoh": {
    "55817118187847": 1796870438.796866
@@ -4217,8 +4222,7 @@
    "available": true,
    "checkout": "https://jkdirectstore.com/cart/55575638507847:1",
    "options": {
-    "55575638507847": "Orange",
-    "55665564582215": "Teal"
+    "55575638507847": "Orange"
    },
    "price": "£32.00",
    "title": "NeeDoh Cool Cats",
@@ -4325,11 +4329,8 @@
    "url": "https://jkdirectstore.com/products/needoh-gum-drop"
   },
   "JKDIRECT|needoh-gummy-bear": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55665639424327:1",
-   "options": {
-    "55665639424327": "Orange"
-   },
+   "available": false,
+   "options": {},
    "price": "£37.00",
    "title": "NeeDoh Gummy Bear",
    "url": "https://jkdirectstore.com/products/needoh-gummy-bear"
@@ -4570,8 +4571,11 @@
    "url": "https://jkdirectstore.com/products/needoh-squisher-the-reindoh-bundle-w-sticker-pack-pink"
   },
   "JKDIRECT|needoh-sugar-skull-cats": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55436965904711:1",
+   "options": {
+    "55436965904711": "Variation #2"
+   },
    "price": "£40.00",
    "title": "NeeDoh Sugar Skull Cats",
    "url": "https://jkdirectstore.com/products/needoh-sugar-skull-cats"
@@ -4729,9 +4733,8 @@
   },
   "JKDIRECT|needoh-teenie-twirl-the-groovy-glob": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55651812901191:1",
+   "checkout": "https://jkdirectstore.com/cart/55651812933959:1",
    "options": {
-    "55651812901191": "Green",
     "55651812933959": "Yellow"
    },
    "price": "£16.00",
