@@ -22,7 +22,8 @@
   "stock|JKDIRECT|rare mystery needoh! - coal, glitter & glow berg + more": 1797098494.4647195,
   "stock|JKDIRECT|speks gump tree": 1797238255.8412998,
   "stock|Roskai|roskai sensory squishy fidgets bundle including 1 random needoh": 1797119389.2158048,
-  "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797234279.9902737
+  "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797234279.9902737,
+  "stock|The Fidget Works|needoh nice berg": 1797255229.028403
  },
  "baselined": [
   "Bigjigs Toys",
@@ -320,6 +321,7 @@
    "speks-tree-gump-christmas-memory-gel-stress-ball"
   ],
   "The Fidget Works": [
+   "needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget",
    "needoh-nice-ice-baby",
    "needoh-snow-ball-crunch",
    "needoh-sploot-splat",
@@ -401,7 +403,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998474,
+ "full_scan_slot": 998475,
  "last_checked": {
   "Austins": 1797255071.3493533,
   "Hobbycraft": 1797255071.349007,
@@ -454,7 +456,6 @@
   "Scribbler|teenie-needoh-fuzz-ball": 1796983943.6203504,
   "Teddy's Trove|schylling-gum-ball-squeeze-ball": 1797246477.354492,
   "The Dyslexia Shop|needoh-gumdrop": 1796976819.579967,
-  "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797094336.5541325,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1797117298.1172736,
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": 1796989816.053669
  },
@@ -615,9 +616,6 @@
   },
   "The Dyslexia Shop|needoh-gumdrop": {
    "45314258665721": 1796976819.579967
-  },
-  "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
-   "55588184326529": 1797094336.5541325
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
    "55797200355713": 1797117298.1172736
@@ -7326,8 +7324,11 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-advent-calendar-2026"
   },
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thefidgetworks.co.uk/cart/55588184326529:1",
+   "options": {
+    "55588184326529": "Default Title"
+   },
    "price": "£24.99",
    "title": "NeeDoh Nice Berg",
    "url": "https://thefidgetworks.co.uk/products/needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget"
