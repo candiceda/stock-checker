@@ -407,11 +407,11 @@
  },
  "full_scan_slot": 998448,
  "last_checked": {
-  "Austins": 1797206588.0043705,
-  "Hobbycraft": 1797206588.0038986,
-  "John Lewis": 1797206588.003886,
-  "Toytown": 1797206588.0022264,
-  "Urban Outfitters": 1797206588.0034134
+  "Austins": 1797207058.7394278,
+  "Hobbycraft": 1797207058.739072,
+  "John Lewis": 1797207058.7390466,
+  "Toytown": 1797207058.7375457,
+  "Urban Outfitters": 1797207058.7385128
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -2636,7 +2636,7 @@
   "Funkytoystore|needoh-2026-advent-calendar": {
    "available": false,
    "options": {},
-   "price": "£80.00",
+   "price": "£78.00",
    "title": "NeeDoh 2026 Advent Calendar",
    "url": "https://www.funkytoystore.com/products/needoh-2026-advent-calendar"
   },
@@ -2671,7 +2671,7 @@
   "Funkytoystore|needoh-gumdrop": {
    "available": false,
    "options": {},
-   "price": "£16.00",
+   "price": "£15.50",
    "title": "NeeDoh Gumdrop Random Colour",
    "url": "https://www.funkytoystore.com/products/needoh-gumdrop"
   },
@@ -2685,7 +2685,7 @@
   "Funkytoystore|needoh-nice-berg-3-5-swirl-pre-order": {
    "available": false,
    "options": {},
-   "price": "£40.00",
+   "price": "£39.00",
    "title": "NeeDoh Nice Berg 3.5\" - Swirl (PRE-ORDER)",
    "url": "https://www.funkytoystore.com/products/needoh-nice-berg-3-5-swirl-pre-order"
   },
@@ -2695,14 +2695,14 @@
    "options": {
     "68339434422603": "Default Title"
    },
-   "price": "£36.00",
+   "price": "£35.00",
    "title": "Needoh Nice Berg - Blue",
    "url": "https://www.funkytoystore.com/products/needoh-nice-berg-blue"
   },
   "Funkytoystore|needoh-nice-ice-baby": {
    "available": false,
    "options": {},
-   "price": "£8.00",
+   "price": "£7.75",
    "title": "Needoh Nice Ice Baby",
    "url": "https://www.funkytoystore.com/products/needoh-nice-ice-baby"
   },
@@ -2716,14 +2716,14 @@
   "Funkytoystore|needoh-nice-ice-cube-super-solid-squish": {
    "available": false,
    "options": {},
-   "price": "£16.00",
+   "price": "£15.50",
    "title": "NeeDoh Nice Ice Cube Super Solid Squish",
    "url": "https://www.funkytoystore.com/products/needoh-nice-ice-cube-super-solid-squish"
   },
   "Funkytoystore|needoh-sploot-splat-super-solid-squish-stretchy-sensory-fidget-toy": {
    "available": false,
    "options": {},
-   "price": "£16.00",
+   "price": "£15.50",
    "title": "NeeDoh Sploot Splat Super Solid Squish Stretchy Sensory Fidget Toy",
    "url": "https://www.funkytoystore.com/products/needoh-sploot-splat-super-solid-squish-stretchy-sensory-fidget-toy"
   },
@@ -2744,7 +2744,7 @@
   "Funkytoystore|needoh-teenie-swirl-fidget-toy-4-pack": {
    "available": false,
    "options": {},
-   "price": "£24.00",
+   "price": "£23.00",
    "title": "NeeDoh Teenie Swirl Fidget Toy 4 Pack",
    "url": "https://www.funkytoystore.com/products/needoh-teenie-swirl-fidget-toy-4-pack"
   },
@@ -2772,7 +2772,7 @@
   "Funkytoystore|worlds-smallest-needoh": {
    "available": false,
    "options": {},
-   "price": "£24.00",
+   "price": "£23.00",
    "title": "World's Smallest NeeDoh",
    "url": "https://www.funkytoystore.com/products/worlds-smallest-needoh"
   },
@@ -6427,7 +6427,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£13.17",
+   "price": "£13.16",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -6441,56 +6441,56 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£13.17",
+   "price": "£13.16",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
   "Scribbler|needoh-mello-mallo-rt9818": {
    "available": false,
    "options": {},
-   "price": "£13.17",
+   "price": "£13.16",
    "title": "NeeDoh Mello Mallo",
    "url": "https://www.scribbler.com/products/needoh-mello-mallo-rt9818"
   },
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£13.17",
+   "price": "£13.16",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£13.17",
+   "price": "£13.16",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
   "Scribbler|sploot-splat-needoh": {
    "available": false,
    "options": {},
-   "price": "£13.17",
+   "price": "£13.16",
    "title": "Sploot Splat Needoh",
    "url": "https://www.scribbler.com/products/sploot-splat-needoh"
   },
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.76",
+   "price": "£19.75",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£13.17",
+   "price": "£13.16",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£13.17",
+   "price": "£13.16",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
