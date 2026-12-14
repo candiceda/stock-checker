@@ -3,7 +3,6 @@
   "listing|Funky Fidgets|needoh colour change cube": 1797108383.9084363,
   "listing|Funkytoystore|needoh gumdrop random colour": 1797074490.2959898,
   "listing|Isaac's Treasures|needoh peace o’ cake squishy fidget toy": 1797077502.2086473,
-  "listing|JKDIRECT|rare mystery needoh! - coal, glitter & glow berg + more": 1797072317.1420212,
   "listing|The Fidget Works|needoh nice ice baby": 1797166793.7061145,
   "listing|The Fidget Works|needoh snow ball crunch": 1797166946.4281037,
   "listing|The Fidget Works|needoh teenie swirl fidget toy 4 pack": 1797166946.6683269,
@@ -440,6 +439,7 @@
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
   "JKDIRECT|needoh-swirl-4-pack": 1797242640.4658148,
   "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
+  "JKDIRECT|needoh-teenie-cool-cats-3-pack": 1797245123.3811831,
   "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
   "JKDIRECT|needoh-teenie-groovy-glob": 1797239089.5504928,
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
@@ -546,6 +546,9 @@
   },
   "JKDIRECT|needoh-swirl-pink-white-black-purple": {
    "55395491512647": 1797023013.2753413
+  },
+  "JKDIRECT|needoh-teenie-cool-cats-3-pack": {
+   "55652064461127": 1797245123.3811831
   },
   "JKDIRECT|needoh-teenie-cool-cube": {
    "55651766075719": 1796891333.027804,
@@ -4631,12 +4634,9 @@
    "url": "https://jkdirectstore.com/products/needoh-teenie-3-pack-green-purple-orange"
   },
   "JKDIRECT|needoh-teenie-cool-cats-3-pack": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55652064461127:1",
-   "options": {
-    "55652064461127": "Default Title"
-   },
-   "price": "£31.00",
+   "available": false,
+   "options": {},
+   "price": "£24.00",
    "title": "NeeDoh Teenie Cool Cats 3 Pack - Damaged Packaging",
    "url": "https://jkdirectstore.com/products/needoh-teenie-cool-cats-3-pack"
   },
