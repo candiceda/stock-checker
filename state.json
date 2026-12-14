@@ -405,11 +405,11 @@
  },
  "full_scan_slot": 998466,
  "last_checked": {
-  "Austins": 1797238600.3035462,
-  "Hobbycraft": 1797238600.3033752,
-  "John Lewis": 1797238600.3033693,
-  "Toytown": 1797238600.3025103,
-  "Urban Outfitters": 1797238600.303119
+  "Austins": 1797239089.5507078,
+  "Hobbycraft": 1797239089.5505366,
+  "John Lewis": 1797239089.5505311,
+  "Toytown": 1797239089.549634,
+  "Urban Outfitters": 1797239089.5502937
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -437,6 +437,7 @@
   "JKDIRECT|needoh-sugar-skull-cats": 1797070603.2296484,
   "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
   "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
+  "JKDIRECT|needoh-teenie-groovy-glob": 1797239089.5504928,
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": 1796984708.6565976,
@@ -541,6 +542,9 @@
    "55651766141255": 1796891333.027804,
    "56323118137671": 1796891494.2299116,
    "56323118170439": 1796890467.5272396
+  },
+  "JKDIRECT|needoh-teenie-groovy-glob": {
+   "55705072795975": 1797239089.5504928
   },
   "JKDIRECT|needoh-teenie-ripples": {
    "55804852207943": 1796890340.1958492
@@ -4683,11 +4687,8 @@
    "url": "https://jkdirectstore.com/products/needoh-teenie-glow-in-the-dark"
   },
   "JKDIRECT|needoh-teenie-groovy-glob": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55705072795975:1",
-   "options": {
-    "55705072795975": "Green"
-   },
+   "available": false,
+   "options": {},
    "price": "£14.00",
    "title": "NeeDoh Teenie Groovy Glob",
    "url": "https://jkdirectstore.com/products/needoh-teenie-groovy-glob"
@@ -8189,5 +8190,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1797237858.519828
+ "saved_at": 1797239089.5507152
 }
