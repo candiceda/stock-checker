@@ -21,6 +21,10 @@
   "stock|JKDIRECT|rare mystery needoh! - coal, glitter & glow berg + more": 1797098494.4647195,
   "stock|JKDIRECT|speks gump tree": 1797238255.8412998,
   "stock|Roskai|roskai sensory squishy fidgets bundle including 1 random needoh": 1797119389.2158048,
+  "stock|Scribbler|needoh nice cube stress ball": 1797263423.965777,
+  "stock|Scribbler|needoh nice cube swirl": 1797263423.656467,
+  "stock|Scribbler|needoh snow crunch stress ball": 1797263424.09803,
+  "stock|Scribbler|teenie needoh fuzz ball": 1797263423.8356478,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797234279.9902737,
   "stock|The Fidget Works|needoh dream drop": 1797255575.097918,
   "stock|The Fidget Works|needoh nice berg": 1797255229.028403
@@ -406,11 +410,11 @@
  },
  "full_scan_slot": 998479,
  "last_checked": {
-  "Austins": 1797262947.6852465,
-  "Hobbycraft": 1797262947.6850133,
-  "John Lewis": 1797262947.6850045,
-  "Toytown": 1797262947.6838555,
-  "Urban Outfitters": 1797262947.6846924
+  "Austins": 1797263424.2279596,
+  "Hobbycraft": 1797263424.227678,
+  "John Lewis": 1797263424.227655,
+  "Toytown": 1797263423.6549945,
+  "Urban Outfitters": 1797263423.656357
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -449,11 +453,7 @@
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": 1796870438.7970104,
   "Plush Paradise|needoh-dream-drop-sensory-fidget-toy": 1797010589.8961005,
   "Science Museum Shop|needoh-niceberg": 1796905876.6355236,
-  "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": 1796983943.6203628,
-  "Scribbler|needoh-nice-cube-stress-ball": 1796999888.0567226,
-  "Scribbler|needoh-nice-cube-swirl-rt9817": 1796989816.0540893,
   "Scribbler|sploot-splat-needoh": 1796983943.6203384,
-  "Scribbler|teenie-needoh-fuzz-ball": 1796983943.6203504,
   "Teddy's Trove|schylling-gum-ball-squeeze-ball": 1797246477.354492,
   "The Dyslexia Shop|needoh-gumdrop": 1796976819.579967,
   "The Fidget Works|needoh-dream-drop": 1797255703.882084,
@@ -594,20 +594,8 @@
   "Science Museum Shop|needoh-niceberg": {
    "55310193951104": 1796905876.6355236
   },
-  "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
-   "43198001021135": 1796983943.6203628
-  },
-  "Scribbler|needoh-nice-cube-stress-ball": {
-   "55163390787961": 1796999888.0567226
-  },
-  "Scribbler|needoh-nice-cube-swirl-rt9817": {
-   "55870272700793": 1796989816.0540893
-  },
   "Scribbler|sploot-splat-needoh": {
    "65379146269049": 1796983943.6203384
-  },
-  "Scribbler|teenie-needoh-fuzz-ball": {
-   "64768970129785": 1796983943.6203504
   },
   "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
    "51111778386184": 1797246477.354492
@@ -6435,8 +6423,11 @@
    "url": "https://shop.sciencemuseum.org.uk/products/needoh-niceberg"
   },
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.scribbler.com/cart/43198001021135:1",
+   "options": {
+    "43198001021135": "Default Title"
+   },
    "price": "£7.86",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
@@ -6463,15 +6454,21 @@
    "url": "https://www.scribbler.com/products/needoh-mello-mallo-rt9818"
   },
   "Scribbler|needoh-nice-cube-stress-ball": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.scribbler.com/cart/55163390787961:1",
+   "options": {
+    "55163390787961": "Default Title"
+   },
    "price": "£10.48",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.scribbler.com/cart/55870272700793:1",
+   "options": {
+    "55870272700793": "Default Title"
+   },
    "price": "£11.80",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
@@ -6498,8 +6495,11 @@
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.scribbler.com/cart/64768970129785:1",
+   "options": {
+    "64768970129785": "Default Title"
+   },
    "price": "£10.48",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
