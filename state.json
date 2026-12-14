@@ -412,11 +412,11 @@
  },
  "full_scan_slot": 998491,
  "last_checked": {
-  "Austins": 1797283790.9364018,
-  "Hobbycraft": 1797283790.936133,
-  "John Lewis": 1797283790.9361181,
-  "Toytown": 1797283790.934,
-  "Urban Outfitters": 1797283790.93556
+  "Austins": 1797284299.064006,
+  "Hobbycraft": 1797284299.0636983,
+  "John Lewis": 1797284299.063675,
+  "Toytown": 1797284299.0251591,
+  "Urban Outfitters": 1797284299.0265918
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -653,8 +653,7 @@
    "55588184326529": 1797263556.7184467
   },
   "The Fidget Works|needoh-nice-cube": {
-   "55560069841281": 1797281976.1239321,
-   "55560069906817": 1797282848.5088842
+   "55560069841281": 1797281976.1239321
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
    "55797200355713": 1797117298.1172736
@@ -7382,7 +7381,8 @@
    "available": true,
    "checkout": "https://thefidgetworks.co.uk/cart/55560069874049:1",
    "options": {
-    "55560069874049": "Blue"
+    "55560069874049": "Blue",
+    "55560069906817": "Pink"
    },
    "price": "£10.99",
    "title": "NeeDoh Nice Cube",
@@ -8252,5 +8252,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1797283098.854792
+ "saved_at": 1797284299.0537214
 }
