@@ -7,7 +7,7 @@
   "listing|The Fidget Works|needoh teenie swirl fidget toy 4 pack": 1797166946.6683269,
   "stock|Funky Fidgets|needoh dream drop": 1797159643.5764778,
   "stock|Funky Fidgets|needoh mello mallo - colour changing": 1797159642.597132,
-  "stock|Funky Fidgets|needoh nice cube": 1797108384.3217523,
+  "stock|Funky Fidgets|needoh nice cube": 1797248981.75436,
   "stock|Funky Fidgets|needoh nice cube glitter & glow": 1797159643.0790086,
   "stock|Funky Fidgets|needoh nice cube swirl": 1797159643.3151433,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1797159642.8396032,
@@ -418,7 +418,6 @@
   "Funhouse Toys|needoh-swirl-cube-set-of-4": 1796925367.4475884,
   "Funky Fidgets|needoh-dream-drop": 1797159731.691073,
   "Funky Fidgets|needoh-mello-mallo-colour-changing": 1797159731.6910553,
-  "Funky Fidgets|needoh-nice-cube": 1797112343.8581476,
   "Funky Fidgets|needoh-nice-cube-glitter-glow": 1797159951.623594,
   "Funky Fidgets|needoh-nice-cube-swirl": 1797159951.623598,
   "Funky Fidgets|needoh-tiny-fuzz": 1797159764.6924446,
@@ -478,9 +477,6 @@
   },
   "Funky Fidgets|needoh-mello-mallo-colour-changing": {
    "55592061665659": 1797159731.6910553
-  },
-  "Funky Fidgets|needoh-nice-cube": {
-   "44893236363497": 1797112343.8581476
   },
   "Funky Fidgets|needoh-nice-cube-glitter-glow": {
    "55671534092667": 1797159951.623594
@@ -2579,8 +2575,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-mello-mallo-colour-changing"
   },
   "Funky Fidgets|needoh-nice-cube": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/44893236363497:1",
+   "options": {
+    "44893236363497": "Default Title"
+   },
    "price": "£11.00",
    "title": "NeeDoh Nice Cube",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cube"
