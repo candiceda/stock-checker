@@ -390,10 +390,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1797356379.2171187,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -3803,19 +3799,19 @@
   },
   "Isaac's Treasures|1424": {
    "available": false,
-   "price": "£3.99",
+   "price": "£6.99",
    "title": "NeeDoh Glow In The Dark",
    "url": "https://www.isaacstreasures.com/product/bigjigs-needoh-glow-in-the-dark/"
   },
   "Isaac's Treasures|1428": {
    "available": false,
-   "price": "£3.99",
+   "price": "£6.99",
    "title": "NeeDoh Glow In The Dark (Assorted Colours)",
    "url": "https://www.isaacstreasures.com/product/bigjigs-needoh-glow-in-the-dark-assorted-colours/"
   },
   "Isaac's Treasures|1442": {
    "available": false,
-   "price": "£6.99",
+   "price": "£9.00",
    "title": "Needoh Gumdrop",
    "url": "https://www.isaacstreasures.com/product/bigjigs-needoh-gumdrop/"
   },
