@@ -3,7 +3,6 @@
   "listing|Fidget Fables|needoh teenie cool cats 3 pack": 1797333091.9136193,
   "listing|Funhouse Toys|needoh mello mallo colour changingl marshmallow fidget squishy": 1797324462.1375864,
   "listing|Funky Fidgets|needoh fuzz ball - wonder waves": 1797271456.6807573,
-  "listing|The Fidget Works|needoh nice ice baby": 1797166793.7061145,
   "listing|The Fidget Works|needoh snow ball crunch": 1797166946.4281037,
   "listing|The Fidget Works|needoh teenie swirl fidget toy 4 pack": 1797166946.6683269,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797338792.1658196,
@@ -412,11 +411,11 @@
  },
  "full_scan_slot": 998521,
  "last_checked": {
-  "Austins": 1797339198.3679886,
-  "Hobbycraft": 1797339198.3677814,
-  "John Lewis": 1797339198.3677723,
-  "Toytown": 1797339198.366341,
-  "Urban Outfitters": 1797339198.3673494
+  "Austins": 1797339668.5502973,
+  "Hobbycraft": 1797339668.550118,
+  "John Lewis": 1797339668.5501106,
+  "Toytown": 1797339668.5490503,
+  "Urban Outfitters": 1797339668.5498457
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
