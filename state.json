@@ -12,7 +12,7 @@
   "stock|Funky Fidgets|needoh nice cube": 1797248981.75436,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1797275045.9120502,
   "stock|JKDIRECT|needoh dream drop": 1797359577.6952446,
-  "stock|JKDIRECT|needoh sugar skull cats": 1797245000.4175446,
+  "stock|JKDIRECT|needoh sugar skull cats": 1797360064.0699344,
   "stock|JKDIRECT|needoh swirl 4 pack (damaged packaging)": 1797241645.774418,
   "stock|JKDIRECT|needoh teenie cool cats 3 pack": 1797255703.8823366,
   "stock|JKDIRECT|needoh teenie groovy glob": 1797238871.8998525,
@@ -446,7 +446,6 @@
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": 1797275922.5305865,
-  "JKDIRECT|needoh-sugar-skull-cats": 1797340432.9610364,
   "JKDIRECT|needoh-swirl-4-pack": 1797242640.4658148,
   "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
   "JKDIRECT|needoh-teenie-cool-cats-3-pack": 1797267983.6038742,
@@ -570,9 +569,6 @@
   },
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": {
    "55392445497671": 1797275922.5305865
-  },
-  "JKDIRECT|needoh-sugar-skull-cats": {
-   "55436965904711": 1797340432.9610364
   },
   "JKDIRECT|needoh-super-fuzzball": {
    "55500721324359": 1797275922.5306087,
@@ -4666,8 +4662,11 @@
    "url": "https://jkdirectstore.com/products/needoh-squisher-the-reindoh-bundle-w-sticker-pack-pink"
   },
   "JKDIRECT|needoh-sugar-skull-cats": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55436965904711:1",
+   "options": {
+    "55436965904711": "Variation #2"
+   },
    "price": "£40.00",
    "title": "NeeDoh Sugar Skull Cats",
    "url": "https://jkdirectstore.com/products/needoh-sugar-skull-cats"
