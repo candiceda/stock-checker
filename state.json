@@ -11,6 +11,7 @@
   "stock|Funky Fidgets|needoh dream drop": 1797257794.350446,
   "stock|Funky Fidgets|needoh nice cube": 1797248981.75436,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1797275045.9120502,
+  "stock|JKDIRECT|needoh dream drop": 1797359577.6952446,
   "stock|JKDIRECT|needoh sugar skull cats": 1797245000.4175446,
   "stock|JKDIRECT|needoh swirl 4 pack (damaged packaging)": 1797241645.774418,
   "stock|JKDIRECT|needoh teenie cool cats 3 pack": 1797255703.8823366,
@@ -408,7 +409,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998532,
+ "full_scan_slot": 998533,
  "last_checked": {
   "Austins": 1797359285.7238166,
   "Hobbycraft": 1797359285.7234554,
@@ -437,7 +438,6 @@
   "Isaac's Treasures|94123": 1797091086.9404302,
   "JKDIRECT|needoh-candy-swirl-bundle": 1797135654.047195,
   "JKDIRECT|needoh-colour-change-cube-random-colour": 1797098843.558622,
-  "JKDIRECT|needoh-dream-drop": 1797199952.8715246,
   "JKDIRECT|needoh-fuzzball-flower-power": 1797101879.4014728,
   "JKDIRECT|needoh-gum-drop": 1797158127.8090956,
   "JKDIRECT|needoh-gummy-bear": 1797245000.5738056,
@@ -538,11 +538,6 @@
   },
   "JKDIRECT|needoh-cool-cats": {
    "55665564582215": 1797245000.417488
-  },
-  "JKDIRECT|needoh-dream-drop": {
-   "55500523602247": 1797199952.8715246,
-   "55500523635015": 1797106566.6667807,
-   "55500523667783": 1797135654.047115
   },
   "JKDIRECT|needoh-fuzzball-flower-power": {
    "55435987517767": 1797098713.7363687,
@@ -4348,8 +4343,13 @@
    "url": "https://jkdirectstore.com/products/needoh-donut-random-colours"
   },
   "JKDIRECT|needoh-dream-drop": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55500523602247:1",
+   "options": {
+    "55500523602247": "Pink",
+    "55500523635015": "Blue",
+    "55500523667783": "Purple"
+   },
    "price": "£27.00",
    "title": "NeeDoh Dream Drop",
    "url": "https://jkdirectstore.com/products/needoh-dream-drop"
