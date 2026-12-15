@@ -1,5 +1,6 @@
 {
  "announced": {
+  "listing|Fidget Fables|needoh teenie cool cats 3 pack": 1797333091.9136193,
   "listing|Funhouse Toys|needoh mello mallo colour changingl marshmallow fidget squishy": 1797324462.1375864,
   "listing|Funky Fidgets|needoh fuzz ball - wonder waves": 1797271456.6807573,
   "listing|The Fidget Works|needoh nice ice baby": 1797166793.7061145,
@@ -2363,6 +2364,13 @@
    "price": "£20.00",
    "title": "NeeDoh Super Fuzz Ball",
    "url": "https://fidgetfables.com/products/needoh-super-fuzz-ball"
+  },
+  "Fidget Fables|needoh-teenie-cool-cats-3-pack": {
+   "available": false,
+   "options": {},
+   "price": "£12.00",
+   "title": "Needoh Teenie Cool Cats 3 Pack",
+   "url": "https://fidgetfables.com/products/needoh-teenie-cool-cats-3-pack"
   },
   "Fidget Fables|needoh-teenie-cool-cats-4-pack": {
    "available": false,
