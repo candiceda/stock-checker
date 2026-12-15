@@ -417,6 +417,7 @@
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
   "Chocoloons|nice-cube-swirl-needoh": 1797076054.504146,
   "Fidget Fables|needoh-colour-changing-squish-ball": 1797333073.3998148,
+  "Fidget Fables|needoh-teenie-cool-cats-3-pack": 1797333442.9293578,
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
   "Funhouse Toys|needoh-swirl-cube-set-of-4": 1796925367.4475884,
   "Funky Fidgets|colour-change-needoh-1": 1797271299.8400183,
@@ -482,6 +483,9 @@
    "55516960194900": 1797332985.4340317,
    "55516960227668": 1797333003.577821,
    "55517053845844": 1797333073.3998148
+  },
+  "Fidget Fables|needoh-teenie-cool-cats-3-pack": {
+   "58967162487124": 1797333442.9293578
   },
   "Fidget Fables|scrunchems-marshmallow-squishy": {
    "54131076170068": 1796870438.6671174
@@ -2367,11 +2371,8 @@
    "url": "https://fidgetfables.com/products/needoh-super-fuzz-ball"
   },
   "Fidget Fables|needoh-teenie-cool-cats-3-pack": {
-   "available": true,
-   "checkout": "https://fidgetfables.com/cart/58967162487124:1",
-   "options": {
-    "58967162487124": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£8.00",
    "title": "Needoh Teenie Cool Cats 3 Pack",
    "url": "https://fidgetfables.com/products/needoh-teenie-cool-cats-3-pack"
