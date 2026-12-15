@@ -12,10 +12,14 @@
   "stock|Funky Fidgets|needoh nice cube": 1797248981.75436,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1797275045.9120502,
   "stock|JKDIRECT|needoh dream drop": 1797359577.6952446,
+  "stock|JKDIRECT|needoh fuzzball (all variants) w/ sticker sheet": 1797360414.7577827,
   "stock|JKDIRECT|needoh mello mallo": 1797360284.4215267,
+  "stock|JKDIRECT|needoh nice berg blue": 1797360414.570765,
   "stock|JKDIRECT|needoh sugar skull cats": 1797360064.0699344,
   "stock|JKDIRECT|needoh swirl 4 pack (damaged packaging)": 1797241645.774418,
   "stock|JKDIRECT|needoh teenie cool cats 3 pack": 1797255703.8823366,
+  "stock|JKDIRECT|needoh teenie cool kittens 4 pack": 1797360414.3875759,
+  "stock|JKDIRECT|needoh teenie fuzzball 3 pack": 1797360414.2028482,
   "stock|JKDIRECT|needoh teenie groovy glob": 1797238871.8998525,
   "stock|JKDIRECT|speks gump tree": 1797238255.8412998,
   "stock|Jadlam Toys|needoh polar glow penguin - assorted": 1797352181.8610804,
@@ -262,7 +266,9 @@
    "speks-gump-tree",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh"
+   "world-s-smallest-needoh",
+   "needoh-teenie-fuzzball-3-pack",
+   "needoh-teenie-cool-kittens-4-pack"
   ],
   "Jadlam Toys": [],
   "Jukupop": [
@@ -439,10 +445,8 @@
   "Isaac's Treasures|94123": 1797091086.9404302,
   "JKDIRECT|needoh-candy-swirl-bundle": 1797135654.047195,
   "JKDIRECT|needoh-colour-change-cube-random-colour": 1797098843.558622,
-  "JKDIRECT|needoh-fuzzball-flower-power": 1797101879.4014728,
   "JKDIRECT|needoh-gum-drop": 1797158127.8090956,
   "JKDIRECT|needoh-gummy-bear": 1797245000.5738056,
-  "JKDIRECT|needoh-nice-berg": 1797135654.0471115,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": 1797275922.5305865,
@@ -540,9 +544,7 @@
   },
   "JKDIRECT|needoh-fuzzball-flower-power": {
    "55435987517767": 1797098713.7363687,
-   "55435987550535": 1796897022.0642562,
-   "55435987583303": 1797100440.1947865,
-   "55435987648839": 1797101879.4014728
+   "55435987583303": 1797100440.1947865
   },
   "JKDIRECT|needoh-gum-drop": {
    "55506058346823": 1797158127.8090956,
@@ -551,9 +553,6 @@
   },
   "JKDIRECT|needoh-gummy-bear": {
    "55665639424327": 1797245000.5738056
-  },
-  "JKDIRECT|needoh-nice-berg": {
-   "55436028576071": 1797135654.0471115
   },
   "JKDIRECT|needoh-nice-cube-blue": {
    "55700378386759": 1796870438.796852,
@@ -4354,8 +4353,12 @@
    "url": "https://jkdirectstore.com/products/needoh-funky-pup"
   },
   "JKDIRECT|needoh-fuzzball-flower-power": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55435987550535:1",
+   "options": {
+    "55435987550535": "Pink",
+    "55435987648839": "Purple"
+   },
    "price": "£29.00",
    "title": "NeeDoh Fuzzball (All Variants) w/ Sticker Sheet",
    "url": "https://jkdirectstore.com/products/needoh-fuzzball-flower-power"
@@ -4497,8 +4500,11 @@
    "url": "https://jkdirectstore.com/products/needoh-mellow-mallow"
   },
   "JKDIRECT|needoh-nice-berg": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55436028576071:1",
+   "options": {
+    "55436028576071": "Default Title"
+   },
    "price": "£27.00",
    "title": "NeeDoh Nice Berg Blue",
    "url": "https://jkdirectstore.com/products/needoh-nice-berg"
@@ -4734,9 +4740,12 @@
    "url": "https://jkdirectstore.com/products/needoh-teenie-cool-cube"
   },
   "JKDIRECT|needoh-teenie-cool-kittens-4-pack": {
-   "available": false,
-   "options": {},
-   "price": "£39.00",
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55286529098055:1",
+   "options": {
+    "55286529098055": "Default Title"
+   },
+   "price": "£31.00",
    "title": "NeeDoh Teenie Cool Kittens 4 Pack",
    "url": "https://jkdirectstore.com/products/needoh-teenie-cool-kittens-4-pack"
   },
@@ -4755,9 +4764,12 @@
    "url": "https://jkdirectstore.com/products/needoh-teenie-fuzz-ball"
   },
   "JKDIRECT|needoh-teenie-fuzzball-3-pack": {
-   "available": false,
-   "options": {},
-   "price": "£22.00",
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55804747710791:1",
+   "options": {
+    "55804747710791": "Default Title"
+   },
+   "price": "£21.00",
    "title": "NeeDoh Teenie Fuzzball 3 Pack",
    "url": "https://jkdirectstore.com/products/needoh-teenie-fuzzball-3-pack"
   },
