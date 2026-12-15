@@ -409,11 +409,11 @@
  },
  "full_scan_slot": 998522,
  "last_checked": {
-  "Austins": 1797339668.5502973,
-  "Hobbycraft": 1797339668.550118,
-  "John Lewis": 1797339668.5501106,
-  "Toytown": 1797339668.5490503,
-  "Urban Outfitters": 1797339668.5498457
+  "Austins": 1797340181.7537036,
+  "Hobbycraft": 1797340181.7534833,
+  "John Lewis": 1797340181.753477,
+  "Toytown": 1797340181.7521691,
+  "Urban Outfitters": 1797340181.7532294
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -6505,7 +6505,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£7.83",
+   "price": "£7.84",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -6540,7 +6540,7 @@
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£11.75",
+   "price": "£11.76",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
@@ -6554,7 +6554,7 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.60",
+   "price": "£19.61",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
