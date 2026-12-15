@@ -403,11 +403,11 @@
  },
  "full_scan_slot": 998512,
  "last_checked": {
-  "Austins": 1797321785.7702675,
-  "Hobbycraft": 1797321785.7699034,
-  "John Lewis": 1797321785.7698772,
-  "Toytown": 1797321785.76841,
-  "Urban Outfitters": 1797321785.7693894
+  "Austins": 1797322273.8357768,
+  "Hobbycraft": 1797322273.835576,
+  "John Lewis": 1797322273.8355691,
+  "Toytown": 1797322273.8345077,
+  "Urban Outfitters": 1797322273.8353052
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -6665,7 +6665,7 @@
   "So Realistic|needoh-nice-berg-glitter-glow": {
    "available": false,
    "options": {},
-   "price": "£18.00",
+   "price": "£17.00",
    "title": "NeeDoh Nice Berg Glitter & Glow",
    "url": "https://sorealistic.co.uk/products/needoh-nice-berg-glitter-glow"
   },
