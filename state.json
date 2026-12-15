@@ -424,11 +424,11 @@
  },
  "full_scan_slot": 998537,
  "last_checked": {
-  "Austins": 1797366975.443586,
-  "Hobbycraft": 1797366975.4434195,
-  "John Lewis": 1797366975.4434137,
-  "Toytown": 1797366975.442603,
-  "Urban Outfitters": 1797366975.4431527
+  "Austins": 1797367461.4330993,
+  "Hobbycraft": 1797367461.43285,
+  "John Lewis": 1797367461.4328413,
+  "Toytown": 1797367461.4308372,
+  "Urban Outfitters": 1797367461.432417
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -486,6 +486,7 @@
   "The Fidget Works|needoh-dream-drop": 1797255703.882084,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
   "The Fidget Works|needoh-nice-cube": 1797285491.4617698,
+  "The Fidget Works|scrunchems-marshmallow-squishy": 1797367461.4325705,
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": 1796989816.053669
  },
  "opt_gone": {
@@ -685,6 +686,9 @@
    "55560069841281": 1797281976.1239321,
    "55560069874049": 1797285491.4617698,
    "55560069906817": 1797285491.4617698
+  },
+  "The Fidget Works|scrunchems-marshmallow-squishy": {
+   "55797200355713": 1797367461.4325705
   },
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": {
    "53233716134218": 1796989816.053669
@@ -7514,11 +7518,8 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-teenie-swirl-fidget-toy-4-pack"
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
-   "available": true,
-   "checkout": "https://thefidgetworks.co.uk/cart/55797200355713:1",
-   "options": {
-    "55797200355713": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£4.99",
    "title": "Scrunchems Marshmallow Squishy",
    "url": "https://thefidgetworks.co.uk/products/scrunchems-marshmallow-squishy"
