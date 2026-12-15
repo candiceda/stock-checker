@@ -1,5 +1,6 @@
 {
  "announced": {
+  "listing|Funhouse Toys|needoh mello mallo colour changingl marshmallow fidget squishy": 1797324462.1375864,
   "listing|Funky Fidgets|needoh fuzz ball - wonder waves": 1797271456.6807573,
   "listing|The Fidget Works|needoh nice ice baby": 1797166793.7061145,
   "listing|The Fidget Works|needoh snow ball crunch": 1797166946.4281037,
@@ -167,7 +168,8 @@
    "needoh-piece-o-cake-new-for-2026-launching-august",
    "needoh-swirl-cube-set-of-4",
    "scrunchems-marshmallow-foam-squishy",
-   "super-needoh-fuzzball"
+   "super-needoh-fuzzball",
+   "needoh-mello-mallo-classic-groovy-soft-pastel-marshmellow-squishy"
   ],
   "Funky Fidgets": [
    "colour-change-needoh-1",
@@ -2445,6 +2447,13 @@
    "price": "£8.99",
    "title": "Needoh Jelly Squish - Pink, Blue or Purple",
    "url": "https://funhousetoys.co.uk/products/needoh-jelly-squish-pink-blue-or-purple"
+  },
+  "Funhouse Toys|needoh-mello-mallo-classic-groovy-soft-pastel-marshmellow-squishy": {
+   "available": false,
+   "options": {},
+   "price": "£19.99",
+   "title": "NeeDoh Mello Mallo Colour Changingl Marshmallow Fidget Squishy",
+   "url": "https://funhousetoys.co.uk/products/needoh-mello-mallo-classic-groovy-soft-pastel-marshmellow-squishy"
   },
   "Funhouse Toys|needoh-nice-cream-cone": {
    "available": false,
