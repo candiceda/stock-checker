@@ -11,7 +11,7 @@
   "stock|Funky Fidgets|needoh colour change": 1797271281.75807,
   "stock|Funky Fidgets|needoh cool cats 4pack": 1797361272.9347954,
   "stock|Funky Fidgets|needoh dream drop": 1797257794.350446,
-  "stock|Funky Fidgets|needoh nice cream cone": 1797361273.1235805,
+  "stock|Funky Fidgets|needoh nice cream cone": 1797367965.136843,
   "stock|Funky Fidgets|needoh nice cube": 1797248981.75436,
   "stock|Funky Fidgets|needoh peace o’cake": 1797367772.6908095,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1797275045.9120502,
@@ -448,7 +448,6 @@
   "Funky Fidgets|needoh-cool-cats-4pack": 1797361473.2572634,
   "Funky Fidgets|needoh-dream-drop": 1797257828.7384126,
   "Funky Fidgets|needoh-mello-mallo-colour-changing": 1797159731.6910553,
-  "Funky Fidgets|needoh-nice-cream-cone": 1797361455.546963,
   "Funky Fidgets|needoh-nice-cube": 1797249064.088702,
   "Funky Fidgets|needoh-nice-cube-glitter-glow": 1797159951.623594,
   "Funky Fidgets|needoh-nice-cube-swirl": 1797159951.623598,
@@ -535,9 +534,6 @@
   },
   "Funky Fidgets|needoh-mello-mallo-colour-changing": {
    "55592061665659": 1797159731.6910553
-  },
-  "Funky Fidgets|needoh-nice-cream-cone": {
-   "56633829392763": 1797361455.546963
   },
   "Funky Fidgets|needoh-nice-cube": {
    "44893236363497": 1797249064.088702
@@ -2709,8 +2705,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-mello-mallo-colour-changing"
   },
   "Funky Fidgets|needoh-nice-cream-cone": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/56633829392763:1",
+   "options": {
+    "56633829392763": "Default Title"
+   },
    "price": "£16.00",
    "title": "Needoh Nice Cream cone",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cream-cone"
