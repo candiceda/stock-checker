@@ -3,6 +3,7 @@
   "listing|Fidget Fables|needoh teenie cool cats 3 pack": 1797333091.9136193,
   "listing|Funhouse Toys|needoh mello mallo colour changingl marshmallow fidget squishy": 1797324462.1375864,
   "listing|Funky Fidgets|needoh fuzz ball - wonder waves": 1797271456.6807573,
+  "stock|Ali's Sensory Boxes|needoh peace o’ cake": 1797356855.8081985,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797352444.312252,
   "stock|Fidget Fables|needoh colour changing squish ball": 1797335354.2704592,
   "stock|Fidget Fables|needoh teenie cool cats 3 pack": 1797333285.3466146,
@@ -102,7 +103,8 @@
   "Ali's Sensory Boxes": [
    "scrunchems-squishy-marshmellow",
    "teenie-needoh-blue-nice-ice-baby-bundle",
-   "teenie-needoh-nice-ice-baby-bundle"
+   "teenie-needoh-nice-ice-baby-bundle",
+   "peace-o-cake"
   ],
   "Be More Geek": [
    "glitter-glow-nice-cube-needoh-stress-toy-g99305",
@@ -410,11 +412,11 @@
  },
  "full_scan_slot": 998531,
  "last_checked": {
-  "Austins": 1797356379.218766,
-  "Hobbycraft": 1797356379.2184207,
-  "John Lewis": 1797356379.2184098,
-  "Toytown": 1797356379.2171428,
-  "Urban Outfitters": 1797356379.2180169
+  "Austins": 1797356856.0315955,
+  "Hobbycraft": 1797356856.0312972,
+  "John Lewis": 1797356856.031285,
+  "Toytown": 1797356855.8078048,
+  "Urban Outfitters": 1797356856.030894
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -838,6 +840,16 @@
    "price": "£7.50",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.alissensoryboxes.com/products/nicecube-swirl-needoh"
+  },
+  "Ali's Sensory Boxes|peace-o-cake": {
+   "available": true,
+   "checkout": "https://www.alissensoryboxes.com/cart/55962190512466:1",
+   "options": {
+    "55962190512466": "Default Title"
+   },
+   "price": "£6.99",
+   "title": "NeeDoh Peace O’ Cake",
+   "url": "https://www.alissensoryboxes.com/products/peace-o-cake"
   },
   "Ali's Sensory Boxes|scrunchems-squishy-marshmellow": {
    "available": true,
