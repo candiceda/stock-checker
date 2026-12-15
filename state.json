@@ -8,8 +8,11 @@
   "stock|Fidget Fables|needoh colour changing squish ball": 1797335354.2704592,
   "stock|Fidget Fables|needoh teenie cool cats 3 pack": 1797333285.3466146,
   "stock|Funky Fidgets|needoh colour change": 1797271281.75807,
+  "stock|Funky Fidgets|needoh cool cats 4pack": 1797361272.9347954,
   "stock|Funky Fidgets|needoh dream drop": 1797257794.350446,
+  "stock|Funky Fidgets|needoh nice cream cone": 1797361273.1235805,
   "stock|Funky Fidgets|needoh nice cube": 1797248981.75436,
+  "stock|Funky Fidgets|needoh peace o’cake": 1797361273.3052719,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1797275045.9120502,
   "stock|JKDIRECT|needoh dream drop": 1797359577.6952446,
   "stock|JKDIRECT|needoh fuzzball (all variants) w/ sticker sheet": 1797360414.7577827,
@@ -199,7 +202,10 @@
    "needoh-squisher-the-reindoh",
    "needoh-super-fuzz",
    "needoh-teenie-swirls",
-   "needoh-tiny-fuzz"
+   "needoh-tiny-fuzz",
+   "needoh-cool-cats-4pack",
+   "needoh-nice-cream-cone",
+   "needoh-cake"
   ],
   "Funkytoystore": [],
   "Giftology": [],
@@ -2618,6 +2624,16 @@
    "title": "Halloween Bundle includes 1 NeeDoh product in each",
    "url": "https://funkyfidgetsshop.co.uk/products/halloween-bundle"
   },
+  "Funky Fidgets|needoh-cake": {
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/56633767002491:1",
+   "options": {
+    "56633767002491": "Default Title"
+   },
+   "price": "£11.00",
+   "title": "NeeDoh Peace O’cake",
+   "url": "https://funkyfidgetsshop.co.uk/products/needoh-cake"
+  },
   "Funky Fidgets|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
@@ -2631,6 +2647,16 @@
    "price": "£8.00",
    "title": "NeeDoh colour change Cube",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-colour-change-cube"
+  },
+  "Funky Fidgets|needoh-cool-cats-4pack": {
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/56110184300923:1",
+   "options": {
+    "56110184300923": "Default Title"
+   },
+   "price": "£14.00",
+   "title": "NeeDoh Cool Cats 4pack",
+   "url": "https://funkyfidgetsshop.co.uk/products/needoh-cool-cats-4pack"
   },
   "Funky Fidgets|needoh-dream-drop": {
    "available": false,
@@ -2659,6 +2685,16 @@
    "price": "£11.00",
    "title": "NeeDoh Mello Mallo - Colour changing",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-mello-mallo-colour-changing"
+  },
+  "Funky Fidgets|needoh-nice-cream-cone": {
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/56633829392763:1",
+   "options": {
+    "56633829392763": "Default Title"
+   },
+   "price": "£11.00",
+   "title": "Needoh Nice Cream cone",
+   "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cream-cone"
   },
   "Funky Fidgets|needoh-nice-cube": {
    "available": false,
