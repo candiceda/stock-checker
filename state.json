@@ -404,7 +404,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998530,
+ "full_scan_slot": 998531,
  "last_checked": {
   "Austins": 1797355875.0928798,
   "Hobbycraft": 1797355875.0924888,
@@ -457,6 +457,7 @@
   "Jukupop|teenie-needoh-cool-cats-fidget-toy-set-pack-of-3-sensory-toy": 1797329176.2333179,
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": 1796870438.7970104,
   "Plush Paradise|needoh-dream-drop-sensory-fidget-toy": 1797010589.8961005,
+  "Roskai|scrunchems-marshmallow-squishy": 1797356028.9228754,
   "Science Museum Shop|needoh-niceberg": 1796905876.6355236,
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": 1797263556.7185056,
   "Scribbler|needoh-nice-cube-stress-ball": 1797270772.3354628,
@@ -624,6 +625,9 @@
   "Plush Paradise|needoh-dream-drop-sensory-fidget-toy": {
    "68302720958845": 1797010589.8961005,
    "68302721057149": 1797008758.1556273
+  },
+  "Roskai|scrunchems-marshmallow-squishy": {
+   "50674411405627": 1797356028.9228754
   },
   "Roskai|sensory-fidgets-bundle-including-1-random-needoh": {
    "68106524623163": 1797282500.7411325,
@@ -6398,11 +6402,8 @@
    "url": "https://roskai.com/products/rainboh-teenie-needoh"
   },
   "Roskai|scrunchems-marshmallow-squishy": {
-   "available": true,
-   "checkout": "https://roskai.com/cart/50674411405627:1",
-   "options": {
-    "50674411405627": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£4.49",
    "title": "Scrunchems Marshmallow Squishy",
    "url": "https://roskai.com/products/scrunchems-marshmallow-squishy"
