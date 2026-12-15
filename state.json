@@ -13,8 +13,10 @@
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1797275045.9120502,
   "stock|JKDIRECT|needoh dream drop": 1797359577.6952446,
   "stock|JKDIRECT|needoh fuzzball (all variants) w/ sticker sheet": 1797360414.7577827,
+  "stock|JKDIRECT|needoh gumdrop": 1797360549.0934534,
   "stock|JKDIRECT|needoh mello mallo": 1797360284.4215267,
   "stock|JKDIRECT|needoh nice berg blue": 1797360414.570765,
+  "stock|JKDIRECT|needoh nice ice baby 4 pack": 1797360549.275787,
   "stock|JKDIRECT|needoh sugar skull cats": 1797360064.0699344,
   "stock|JKDIRECT|needoh swirl 4 pack (damaged packaging)": 1797241645.774418,
   "stock|JKDIRECT|needoh teenie cool cats 3 pack": 1797255703.8823366,
@@ -445,7 +447,6 @@
   "Isaac's Treasures|94123": 1797091086.9404302,
   "JKDIRECT|needoh-candy-swirl-bundle": 1797135654.047195,
   "JKDIRECT|needoh-colour-change-cube-random-colour": 1797098843.558622,
-  "JKDIRECT|needoh-gum-drop": 1797158127.8090956,
   "JKDIRECT|needoh-gummy-bear": 1797245000.5738056,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
@@ -548,8 +549,7 @@
   },
   "JKDIRECT|needoh-gum-drop": {
    "55506058346823": 1797158127.8090956,
-   "55506058379591": 1796870438.7967963,
-   "55546852802887": 1796870438.7967963
+   "55506058379591": 1796870438.7967963
   },
   "JKDIRECT|needoh-gummy-bear": {
    "55665639424327": 1797245000.5738056
@@ -4415,8 +4415,11 @@
    "url": "https://jkdirectstore.com/products/needoh-groovy-the-glowman-rare-discontinued"
   },
   "JKDIRECT|needoh-gum-drop": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55546852802887:1",
+   "options": {
+    "55546852802887": "Orange"
+   },
    "price": "£21.00",
    "title": "NeeDoh Gumdrop",
    "url": "https://jkdirectstore.com/products/needoh-gum-drop"
@@ -4563,8 +4566,11 @@
    "url": "https://jkdirectstore.com/products/needoh-nice-ice-baby"
   },
   "JKDIRECT|needoh-nice-ice-baby-4-pack": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55652007575879:1",
+   "options": {
+    "55652007575879": "Default Title"
+   },
    "price": "£27.00",
    "title": "NeeDoh Nice Ice Baby 4 Pack",
    "url": "https://jkdirectstore.com/products/needoh-nice-ice-baby-4-pack"
