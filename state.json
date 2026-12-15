@@ -2,6 +2,7 @@
  "announced": {
   "listing|Fidget Fables|needoh teenie cool cats 3 pack": 1797333091.9136193,
   "listing|Funhouse Toys|needoh mello mallo colour changingl marshmallow fidget squishy": 1797324462.1375864,
+  "listing|Funhouse Toys|needoh teenie needoh fuzz ball - 3 pack": 1797361455.5477865,
   "listing|Funky Fidgets|needoh fuzz ball - wonder waves": 1797271456.6807573,
   "stock|Ali's Sensory Boxes|needoh peace o’ cake": 1797356855.8081985,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797352444.312252,
@@ -181,6 +182,7 @@
    "needoh-peace-ocake-fidget-toy-colour-design-picked-randomly",
    "needoh-piece-o-cake-new-for-2026-launching-august",
    "needoh-swirl-cube-set-of-4",
+   "needoh-teenie-needoh-fuzz-ball-3-pack",
    "scrunchems-marshmallow-foam-squishy",
    "super-needoh-fuzzball"
   ],
@@ -189,11 +191,14 @@
    "coming-soon-needoh-fuzzball-wild-cats",
    "coming-soon-needoh-nice-sicle",
    "coming-soon-needoh-squeezza-pizza",
+   "needoh-cake",
    "needoh-colour-change-cube",
+   "needoh-cool-cats-4pack",
    "needoh-dream-drop",
    "needoh-fuzz-ball-wonder-waves",
    "needoh-gum-drop",
    "needoh-mello-mallo-colour-changing",
+   "needoh-nice-cream-cone",
    "needoh-nice-cube",
    "needoh-nice-cube-glitter-glow",
    "needoh-nice-cube-swirl",
@@ -202,10 +207,7 @@
    "needoh-squisher-the-reindoh",
    "needoh-super-fuzz",
    "needoh-teenie-swirls",
-   "needoh-tiny-fuzz",
-   "needoh-cool-cats-4pack",
-   "needoh-nice-cream-cone",
-   "needoh-cake"
+   "needoh-tiny-fuzz"
   ],
   "Funkytoystore": [],
   "Giftology": [],
@@ -259,7 +261,9 @@
    "needoh-teenie-3-pack-green-purple-orange",
    "needoh-teenie-cool-cats-3-pack",
    "needoh-teenie-cool-cube",
+   "needoh-teenie-cool-kittens-4-pack",
    "needoh-teenie-funky-pup-3-pack",
+   "needoh-teenie-fuzzball-3-pack",
    "needoh-teenie-fuzzball-4-pack",
    "needoh-teenie-fuzzball-barnyard-damaged-box",
    "needoh-teenie-glow-in-the-dark",
@@ -274,9 +278,7 @@
    "speks-gump-tree",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh",
-   "needoh-teenie-fuzzball-3-pack",
-   "needoh-teenie-cool-kittens-4-pack"
+   "world-s-smallest-needoh"
   ],
   "Jadlam Toys": [],
   "Jukupop": [
@@ -424,7 +426,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998533,
+ "full_scan_slot": 998534,
  "last_checked": {
   "Austins": 1797361255.3065026,
   "Hobbycraft": 1797361255.3062923,
@@ -444,6 +446,7 @@
   "Funky Fidgets|needoh-cake": 1797361323.3523252,
   "Funky Fidgets|needoh-dream-drop": 1797257828.7384126,
   "Funky Fidgets|needoh-mello-mallo-colour-changing": 1797159731.6910553,
+  "Funky Fidgets|needoh-nice-cream-cone": 1797361455.546963,
   "Funky Fidgets|needoh-nice-cube": 1797249064.088702,
   "Funky Fidgets|needoh-nice-cube-glitter-glow": 1797159951.623594,
   "Funky Fidgets|needoh-nice-cube-swirl": 1797159951.623598,
@@ -522,6 +525,9 @@
   },
   "Funky Fidgets|needoh-mello-mallo-colour-changing": {
    "55592061665659": 1797159731.6910553
+  },
+  "Funky Fidgets|needoh-nice-cream-cone": {
+   "56633829392763": 1797361455.546963
   },
   "Funky Fidgets|needoh-nice-cube": {
    "44893236363497": 1797249064.088702
@@ -2566,6 +2572,13 @@
    "title": "Needoh Swirl Cube - SET OF 4",
    "url": "https://funhousetoys.co.uk/products/needoh-swirl-cube-set-of-4"
   },
+  "Funhouse Toys|needoh-teenie-needoh-fuzz-ball-3-pack": {
+   "available": false,
+   "options": {},
+   "price": "£0.00",
+   "title": "NeeDoh Teenie Needoh Fuzz Ball - 3 Pack",
+   "url": "https://funhousetoys.co.uk/products/needoh-teenie-needoh-fuzz-ball-3-pack"
+  },
   "Funhouse Toys|scrunchems-marshmallow-foam-squishy": {
    "available": false,
    "options": {},
@@ -2688,11 +2701,8 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-mello-mallo-colour-changing"
   },
   "Funky Fidgets|needoh-nice-cream-cone": {
-   "available": true,
-   "checkout": "https://funkyfidgetsshop.co.uk/cart/56633829392763:1",
-   "options": {
-    "56633829392763": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£11.00",
    "title": "Needoh Nice Cream cone",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cream-cone"
