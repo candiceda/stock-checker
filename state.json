@@ -13,7 +13,7 @@
   "stock|Funky Fidgets|needoh dream drop": 1797257794.350446,
   "stock|Funky Fidgets|needoh nice cream cone": 1797361273.1235805,
   "stock|Funky Fidgets|needoh nice cube": 1797248981.75436,
-  "stock|Funky Fidgets|needoh peace o’cake": 1797367131.1147,
+  "stock|Funky Fidgets|needoh peace o’cake": 1797367772.6908095,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1797275045.9120502,
   "stock|JKDIRECT|needoh dream drop": 1797359577.6952446,
   "stock|JKDIRECT|needoh fuzzball (all variants) w/ sticker sheet": 1797360414.7577827,
@@ -443,7 +443,6 @@
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
   "Funhouse Toys|needoh-swirl-cube-set-of-4": 1796925367.4475884,
   "Funky Fidgets|colour-change-needoh-1": 1797271299.8400183,
-  "Funky Fidgets|needoh-cake": 1797367150.1411204,
   "Funky Fidgets|needoh-cool-cats-4pack": 1797361473.2572634,
   "Funky Fidgets|needoh-dream-drop": 1797257828.7384126,
   "Funky Fidgets|needoh-mello-mallo-colour-changing": 1797159731.6910553,
@@ -519,9 +518,6 @@
   },
   "Funky Fidgets|colour-change-needoh-1": {
    "46160482599145": 1797271299.8400183
-  },
-  "Funky Fidgets|needoh-cake": {
-   "56633767002491": 1797367150.1411204
   },
   "Funky Fidgets|needoh-cool-cats-4pack": {
    "56110184300923": 1797361473.2572634
@@ -2652,8 +2648,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/halloween-bundle"
   },
   "Funky Fidgets|needoh-cake": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/56633767002491:1",
+   "options": {
+    "56633767002491": "Default Title"
+   },
    "price": "£16.00",
    "title": "NeeDoh Peace O’cake",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-cake"
