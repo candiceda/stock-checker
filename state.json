@@ -390,10 +390,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1797353552.8043504,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -410,11 +406,11 @@
  },
  "full_scan_slot": 998530,
  "last_checked": {
-  "Austins": 1797355383.4167128,
-  "Hobbycraft": 1797355383.4164326,
-  "John Lewis": 1797355383.4164252,
-  "Toytown": 1797355383.415322,
-  "Urban Outfitters": 1797355383.416147
+  "Austins": 1797355875.0928798,
+  "Hobbycraft": 1797355875.0924888,
+  "John Lewis": 1797355875.092477,
+  "Toytown": 1797355875.0910184,
+  "Urban Outfitters": 1797355875.092064
  },
  "oos_since": {
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
