@@ -158,6 +158,7 @@
    "needoh-cool-cats-teenie-velvet-squeeze-mini-cat-fidget-toy-4-pack",
    "needoh-donut-colour-picked-at-random",
    "needoh-jelly-squish-pink-blue-or-purple",
+   "needoh-mello-mallo-classic-groovy-soft-pastel-marshmellow-squishy",
    "needoh-nice-cream-squishy-fidget-toy-one-colour-picked-at-random",
    "needoh-nice-ice-baby-cube",
    "needoh-nice-ice-baby-fidget-toy-4-pack",
@@ -168,8 +169,7 @@
    "needoh-piece-o-cake-new-for-2026-launching-august",
    "needoh-swirl-cube-set-of-4",
    "scrunchems-marshmallow-foam-squishy",
-   "super-needoh-fuzzball",
-   "needoh-mello-mallo-classic-groovy-soft-pastel-marshmellow-squishy"
+   "super-needoh-fuzzball"
   ],
   "Funky Fidgets": [
    "colour-change-needoh-1",
@@ -389,6 +389,10 @@
    "since": 1793206714.6797936,
    "warned": true
   },
+  "Isaac's Treasures": {
+   "since": 1797325345.3419886,
+   "warned": false
+  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -403,7 +407,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998513,
+ "full_scan_slot": 998514,
  "last_checked": {
   "Austins": 1797325182.6838577,
   "Hobbycraft": 1797325182.683638,
