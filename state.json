@@ -25,7 +25,8 @@
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797347506.607546,
   "stock|The Fidget Works|needoh dream drop": 1797255575.097918,
   "stock|The Fidget Works|needoh nice berg": 1797255229.028403,
-  "stock|The Fidget Works|needoh nice cube": 1797284080.8026323
+  "stock|The Fidget Works|needoh nice cube": 1797284080.8026323,
+  "stock|The Fidget Works|scrunchems marshmallow squishy": 1797354037.6404538
  },
  "baselined": [
   "Bigjigs Toys",
@@ -470,7 +471,6 @@
   "The Fidget Works|needoh-dream-drop": 1797255703.882084,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
   "The Fidget Works|needoh-nice-cube": 1797285491.4617698,
-  "The Fidget Works|scrunchems-marshmallow-squishy": 1797117298.1172736,
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": 1796989816.053669
  },
  "opt_gone": {
@@ -669,9 +669,6 @@
    "55560069841281": 1797281976.1239321,
    "55560069874049": 1797285491.4617698,
    "55560069906817": 1797285491.4617698
-  },
-  "The Fidget Works|scrunchems-marshmallow-squishy": {
-   "55797200355713": 1797117298.1172736
   },
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": {
    "53233716134218": 1796989816.053669
@@ -7444,8 +7441,11 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-teenie-swirl-fidget-toy-4-pack"
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thefidgetworks.co.uk/cart/55797200355713:1",
+   "options": {
+    "55797200355713": "Default Title"
+   },
    "price": "£4.99",
    "title": "Scrunchems Marshmallow Squishy",
    "url": "https://thefidgetworks.co.uk/products/scrunchems-marshmallow-squishy"
