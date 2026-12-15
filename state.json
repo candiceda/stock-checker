@@ -480,7 +480,8 @@
    "56270510260608": 1797076054.504146
   },
   "Fidget Fables|needoh-colour-changing-squish-ball": {
-   "55516960194900": 1797332985.4340317
+   "55516960194900": 1797332985.4340317,
+   "55516960227668": 1797333003.577821
   },
   "Fidget Fables|scrunchems-marshmallow-squishy": {
    "54131076170068": 1796870438.6671174
@@ -2143,9 +2144,8 @@
   },
   "Fidget Fables|needoh-colour-changing-squish-ball": {
    "available": true,
-   "checkout": "https://fidgetfables.com/cart/55516960227668:1",
+   "checkout": "https://fidgetfables.com/cart/55517053845844:1",
    "options": {
-    "55516960227668": "Blue",
     "55517053845844": "Yellow"
    },
    "price": "£6.00",
