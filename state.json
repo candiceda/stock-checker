@@ -7,6 +7,7 @@
   "listing|The Fidget Works|needoh snow ball crunch": 1797166946.4281037,
   "listing|The Fidget Works|needoh teenie swirl fidget toy 4 pack": 1797166946.6683269,
   "stock|Fidget Fables|needoh colour changing squish ball": 1797332950.6434278,
+  "stock|Fidget Fables|needoh teenie cool cats 3 pack": 1797333285.3466146,
   "stock|Funky Fidgets|needoh colour change": 1797271281.75807,
   "stock|Funky Fidgets|needoh dream drop": 1797257794.350446,
   "stock|Funky Fidgets|needoh nice cube": 1797248981.75436,
@@ -2366,8 +2367,11 @@
    "url": "https://fidgetfables.com/products/needoh-super-fuzz-ball"
   },
   "Fidget Fables|needoh-teenie-cool-cats-3-pack": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://fidgetfables.com/cart/58967162487124:1",
+   "options": {
+    "58967162487124": "Default Title"
+   },
    "price": "£8.00",
    "title": "Needoh Teenie Cool Cats 3 Pack",
    "url": "https://fidgetfables.com/products/needoh-teenie-cool-cats-3-pack"
