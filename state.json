@@ -12,6 +12,7 @@
   "stock|Funky Fidgets|needoh nice cube": 1797248981.75436,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1797275045.9120502,
   "stock|JKDIRECT|needoh dream drop": 1797359577.6952446,
+  "stock|JKDIRECT|needoh mello mallo": 1797360284.4215267,
   "stock|JKDIRECT|needoh sugar skull cats": 1797360064.0699344,
   "stock|JKDIRECT|needoh swirl 4 pack (damaged packaging)": 1797241645.774418,
   "stock|JKDIRECT|needoh teenie cool cats 3 pack": 1797255703.8823366,
@@ -411,11 +412,11 @@
  },
  "full_scan_slot": 998533,
  "last_checked": {
-  "Austins": 1797359798.5633602,
-  "Hobbycraft": 1797359798.5630414,
-  "John Lewis": 1797359798.5630302,
-  "Toytown": 1797359798.5615747,
-  "Urban Outfitters": 1797359798.5626345
+  "Austins": 1797360284.6472578,
+  "Hobbycraft": 1797360284.6470413,
+  "John Lewis": 1797360284.647026,
+  "Toytown": 1797360284.4201694,
+  "Urban Outfitters": 1797360284.4212012
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -441,7 +442,6 @@
   "JKDIRECT|needoh-fuzzball-flower-power": 1797101879.4014728,
   "JKDIRECT|needoh-gum-drop": 1797158127.8090956,
   "JKDIRECT|needoh-gummy-bear": 1797245000.5738056,
-  "JKDIRECT|needoh-mellow-mallow": 1797100440.194818,
   "JKDIRECT|needoh-nice-berg": 1797135654.0471115,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
@@ -551,10 +551,6 @@
   },
   "JKDIRECT|needoh-gummy-bear": {
    "55665639424327": 1797245000.5738056
-  },
-  "JKDIRECT|needoh-mellow-mallow": {
-   "55506064769351": 1797100440.194818,
-   "55526767755591": 1797100440.194818
   },
   "JKDIRECT|needoh-nice-berg": {
    "55436028576071": 1797135654.0471115
@@ -4490,8 +4486,12 @@
    "url": "https://jkdirectstore.com/products/needoh-knittens-random-colour"
   },
   "JKDIRECT|needoh-mellow-mallow": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55506064769351:1",
+   "options": {
+    "55506064769351": "Blue",
+    "55526767755591": "Pink"
+   },
    "price": "£27.00",
    "title": "NeeDoh Mello Mallo",
    "url": "https://jkdirectstore.com/products/needoh-mellow-mallow"
