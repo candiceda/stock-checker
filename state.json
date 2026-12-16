@@ -4,6 +4,7 @@
   "listing|Funhouse Toys|needoh mello mallo colour changingl marshmallow fidget squishy": 1797324462.1375864,
   "listing|Funhouse Toys|needoh teenie needoh fuzz ball - 3 pack": 1797361455.5477865,
   "listing|My Small World Toy Shop|mello mallo needoh": 1797429973.2925732,
+  "listing|Roskai|christmas mixed squishy bundle including needoh christmas themed (5 items in total)": 1797445299.2110612,
   "stock|Ali's Sensory Boxes|needoh peace o’ cake": 1797356855.8081985,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797410461.8930893,
   "stock|Bigjigs Toys|needoh teenie swirl multipack - mini stress ball toys, kids' sensory toy packs": 1797415371.0790005,
@@ -305,7 +306,8 @@
   "Rainbow Nation": [],
   "Roskai": [
    "scrunchems-marshmallow-squishy",
-   "speks-tree-gump-24-units-with-display-christmas-the-memory-gel-stress-ball-sensory-fidget"
+   "speks-tree-gump-24-units-with-display-christmas-the-memory-gel-stress-ball-sensory-fidget",
+   "christmas-mixed-squishy-bundle-including-needoh-christmas-themed-5-items-in-total"
   ],
   "Science Museum Shop": [],
   "Scribbler": [
@@ -6302,6 +6304,13 @@
    "price": "£3.00",
    "title": "NeeDoh Teenies - Random Singles",
    "url": "https://rainbownationclothing.com/products/needoh-teenies-singles"
+  },
+  "Roskai|christmas-mixed-squishy-bundle-including-needoh-christmas-themed-5-items-in-total": {
+   "available": false,
+   "options": {},
+   "price": "£39.99",
+   "title": "Christmas mixed squishy bundle including Needoh Christmas themed (5 items in total)",
+   "url": "https://roskai.com/products/christmas-mixed-squishy-bundle-including-needoh-christmas-themed-5-items-in-total"
   },
   "Roskai|christmas-mixed-textures-squishy-bundle-including-needoh-candy-swirl": {
    "available": false,
