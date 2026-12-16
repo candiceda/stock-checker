@@ -424,11 +424,11 @@
  },
  "full_scan_slot": 998580,
  "last_checked": {
-  "Austins": 1797445174.3931854,
-  "Hobbycraft": 1797445174.39293,
-  "John Lewis": 1797445174.3929229,
-  "Toytown": 1797445174.3916662,
-  "Urban Outfitters": 1797445174.3925805
+  "Austins": 1797445643.6577008,
+  "Hobbycraft": 1797445643.6574395,
+  "John Lewis": 1797445643.6574326,
+  "Toytown": 1797445643.6562505,
+  "Urban Outfitters": 1797445643.657114
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -6308,7 +6308,7 @@
   "Roskai|christmas-mixed-squishy-bundle-including-needoh-christmas-themed-5-items-in-total": {
    "available": false,
    "options": {},
-   "price": "£39.99",
+   "price": "£32.00",
    "title": "Christmas mixed squishy bundle including Needoh Christmas themed (5 items in total)",
    "url": "https://roskai.com/products/christmas-mixed-squishy-bundle-including-needoh-christmas-themed-5-items-in-total"
   },
