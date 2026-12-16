@@ -586,6 +586,7 @@
   },
   "JKDIRECT|needoh-fuzzball-flower-power": {
    "55435987517767": 1797098713.7363687,
+   "55435987550535": 1797431388.1777127,
    "55435987583303": 1797100440.1947865
   },
   "JKDIRECT|needoh-gum-drop": {
@@ -4435,9 +4436,8 @@
   },
   "JKDIRECT|needoh-fuzzball-flower-power": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55435987550535:1",
+   "checkout": "https://jkdirectstore.com/cart/55435987648839:1",
    "options": {
-    "55435987550535": "Pink",
     "55435987648839": "Purple"
    },
    "price": "£29.00",
