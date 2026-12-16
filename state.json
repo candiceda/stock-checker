@@ -612,6 +612,9 @@
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": {
    "55392445497671": 1797275922.5305865
   },
+  "JKDIRECT|needoh-super-fuzzball": {
+   "55500721291591": 1797428364.028126
+  },
   "JKDIRECT|needoh-swirl-4-pack": {
    "55286519267655": 1797242640.4658148
   },
@@ -4762,9 +4765,8 @@
   },
   "JKDIRECT|needoh-super-fuzzball": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55500721291591:1",
+   "checkout": "https://jkdirectstore.com/cart/55500721324359:1",
    "options": {
-    "55500721291591": "Pink",
     "55500721324359": "Purple",
     "55500721357127": "Green"
    },
