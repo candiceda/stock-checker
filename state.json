@@ -35,6 +35,8 @@
   "stock|Jukupop|needoh teenie fuzz ball multipack sensory fidget toy": 1797329109.3498,
   "stock|Jukupop|teenie needoh cool cats kittens fidget toy set - sensory toy": 1797329109.6247988,
   "stock|Roskai|christmas mixed squishy bundle including needoh christmas themed (5 items in total)": 1797459267.7018948,
+  "stock|Roskai|needoh nice cream cone sensory fidget": 1797459395.5887563,
+  "stock|Roskai|needoh peace o’cake sensory fidget": 1797459395.827951,
   "stock|Roskai|scrunchems marshmallow squishy": 1797375959.3583193,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797433176.5009427,
   "stock|The Fidget Works|scrunchems marshmallow squishy": 1797354037.6404538
@@ -674,6 +676,12 @@
   "Plush Paradise|needoh-dream-drop-sensory-fidget-toy": {
    "68302720958845": 1797010589.8961005,
    "68302721057149": 1797008758.1556273
+  },
+  "Roskai|christmas-mixed-squishy-bundle-including-needoh-christmas-themed-5-items-in-total": {
+   "68240503308603": 1797459396.092822,
+   "68240535585083": 1797459396.092822,
+   "68240535617851": 1797459396.092822,
+   "68240535650619": 1797459396.092822
   },
   "Roskai|sensory-fidgets-bundle-including-1-random-needoh": {
    "68106524623163": 1797282500.7411325,
@@ -6323,12 +6331,8 @@
   },
   "Roskai|christmas-mixed-squishy-bundle-including-needoh-christmas-themed-5-items-in-total": {
    "available": true,
-   "checkout": "https://roskai.com/cart/68240503308603:1",
+   "checkout": "https://roskai.com/cart/68240535683387:1",
    "options": {
-    "68240503308603": "Reindeer",
-    "68240535585083": "Snowball",
-    "68240535617851": "Knittens pink",
-    "68240535650619": "knittens green",
     "68240535683387": "candy swirl"
    },
    "price": "£32.00",
@@ -6441,8 +6445,12 @@
    "url": "https://roskai.com/products/needoh-lava-squish-n-flow-sensory-fidget-one-supplied"
   },
   "Roskai|needoh-nice-cream-cone-sensory-fidget": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://roskai.com/cart/68241251860795:1",
+   "options": {
+    "68241251860795": "Pink",
+    "68241251893563": "Orange"
+   },
    "price": "£7.99",
    "title": "NeeDoh Nice Cream Cone Sensory Fidget",
    "url": "https://roskai.com/products/needoh-nice-cream-cone-sensory-fidget"
@@ -6455,8 +6463,11 @@
    "url": "https://roskai.com/products/needoh-nice-ice-baby-teenie-multipack-fidget-cube-toys-kids-sensory-ice-cubes"
   },
   "Roskai|needoh-peace-o-cake-sensory-fidget": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://roskai.com/cart/68241248092475:1",
+   "options": {
+    "68241248092475": "Default Title"
+   },
    "price": "£7.99",
    "title": "NeeDoh Peace O’cake Sensory Fidget",
    "url": "https://roskai.com/products/needoh-peace-o-cake-sensory-fidget"
