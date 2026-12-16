@@ -186,11 +186,14 @@
    "coming-soon-needoh-fuzzball-wild-cats",
    "coming-soon-needoh-nice-sicle",
    "coming-soon-needoh-squeezza-pizza",
+   "needoh-cake",
    "needoh-colour-change-cube",
+   "needoh-cool-cats-4pack",
    "needoh-dream-drop",
    "needoh-fuzz-ball-wonder-waves",
    "needoh-gum-drop",
    "needoh-mello-mallo-colour-changing",
+   "needoh-nice-cream-cone",
    "needoh-nice-cube",
    "needoh-nice-cube-glitter-glow",
    "needoh-nice-cube-swirl",
@@ -199,10 +202,7 @@
    "needoh-squisher-the-reindoh",
    "needoh-super-fuzz",
    "needoh-teenie-swirls",
-   "needoh-tiny-fuzz",
-   "needoh-cake",
-   "needoh-nice-cream-cone",
-   "needoh-cool-cats-4pack"
+   "needoh-tiny-fuzz"
   ],
   "Funkytoystore": [],
   "Giftology": [],
@@ -406,6 +406,10 @@
    "since": 1793206714.6797936,
    "warned": true
   },
+  "Isaac's Treasures": {
+   "since": 1797447732.6407735,
+   "warned": false
+  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -420,7 +424,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998581,
+ "full_scan_slot": 998582,
  "last_checked": {
   "Austins": 1797447575.6304486,
   "Hobbycraft": 1797447575.630171,
