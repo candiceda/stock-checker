@@ -409,10 +409,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1797413416.8140628,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -4596,7 +4592,7 @@
   "JKDIRECT|needoh-nice-cream-cone": {
    "available": false,
    "options": {},
-   "price": "£43.00",
+   "price": "£44.00",
    "title": "NeeDoh Nice Cream Cone - Random Colour",
    "url": "https://jkdirectstore.com/products/needoh-nice-cream-cone"
   },
