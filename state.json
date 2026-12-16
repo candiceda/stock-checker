@@ -288,7 +288,9 @@
    "speks-gump-christmas-tree"
   ],
   "Junior Edition": [],
-  "Learning Space": [],
+  "Learning Space": [
+   "snow-ball-crunch-stress-toy"
+  ],
   "Maple Gifts": [
    "bigjigs-fuzz-ball-needoh-copy",
    "bigjigs-toys-needoh-candy-swirl-nice-cube",
@@ -427,13 +429,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998572,
+ "full_scan_slot": 998573,
  "last_checked": {
-  "Austins": 1797431134.160699,
-  "Hobbycraft": 1797431134.160434,
-  "John Lewis": 1797431134.1604257,
-  "Toytown": 1797431134.1592455,
-  "Urban Outfitters": 1797431134.1600306
+  "Austins": 1797431632.1419935,
+  "Hobbycraft": 1797431632.1417239,
+  "John Lewis": 1797431632.141716,
+  "Toytown": 1797431632.1405501,
+  "Urban Outfitters": 1797431632.1413908
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
