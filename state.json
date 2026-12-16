@@ -15,7 +15,6 @@
   "stock|Funky Fidgets|needoh cool cats 4pack": 1797361272.9347954,
   "stock|Funky Fidgets|needoh dream drop": 1797257794.350446,
   "stock|Funky Fidgets|needoh nice cream cone": 1797367965.136843,
-  "stock|Funky Fidgets|needoh nice cube": 1797248981.75436,
   "stock|Funky Fidgets|needoh peace o’cake": 1797369665.7231183,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1797275045.9120502,
   "stock|JKDIRECT|needoh dream drop": 1797359577.6952446,
@@ -426,11 +425,11 @@
  },
  "full_scan_slot": 998567,
  "last_checked": {
-  "Austins": 1797421378.4009,
-  "Hobbycraft": 1797421378.4004824,
-  "John Lewis": 1797421378.4004662,
-  "Toytown": 1797421378.3982353,
-  "Urban Outfitters": 1797421378.3998654
+  "Austins": 1797421858.4164715,
+  "Hobbycraft": 1797421858.4162579,
+  "John Lewis": 1797421858.4162502,
+  "Toytown": 1797421858.4150717,
+  "Urban Outfitters": 1797421858.4159641
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
