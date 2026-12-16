@@ -489,6 +489,7 @@
   "Jukupop|teenie-needoh-cool-cats-fidget-toy-set-pack-of-3-sensory-toy": 1797329176.2333179,
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": 1796870438.7970104,
   "Plush Paradise|needoh-dream-drop-sensory-fidget-toy": 1797010589.8961005,
+  "Roskai|christmas-mixed-squishy-bundle-including-needoh-christmas-themed-5-items-in-total": 1797459994.6759527,
   "Roskai|needoh-nice-cream-cone-sensory-fidget": 1797459523.3104208,
   "Roskai|needoh-peace-o-cake-sensory-fidget": 1797459523.3104224,
   "Science Museum Shop|needoh-niceberg": 1796905876.6355236,
@@ -683,7 +684,8 @@
    "68240503308603": 1797459396.092822,
    "68240535585083": 1797459396.092822,
    "68240535617851": 1797459396.092822,
-   "68240535650619": 1797459396.092822
+   "68240535650619": 1797459396.092822,
+   "68240535683387": 1797459994.6759527
   },
   "Roskai|needoh-nice-cream-cone-sensory-fidget": {
    "68241251860795": 1797459523.3104208,
@@ -6339,11 +6341,8 @@
    "url": "https://rainbownationclothing.com/products/needoh-teenies-singles"
   },
   "Roskai|christmas-mixed-squishy-bundle-including-needoh-christmas-themed-5-items-in-total": {
-   "available": true,
-   "checkout": "https://roskai.com/cart/68240535683387:1",
-   "options": {
-    "68240535683387": "candy swirl"
-   },
+   "available": false,
+   "options": {},
    "price": "£32.00",
    "title": "Christmas mixed squishy bundle including Needoh Christmas themed (5 items in total)",
    "url": "https://roskai.com/products/christmas-mixed-squishy-bundle-including-needoh-christmas-themed-5-items-in-total"
@@ -8437,5 +8436,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1797458793.4061182
+ "saved_at": 1797459994.6770463
 }
