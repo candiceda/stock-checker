@@ -5,6 +5,7 @@
   "listing|Funhouse Toys|needoh teenie needoh fuzz ball - 3 pack": 1797361455.5477865,
   "listing|My Small World Toy Shop|mello mallo needoh": 1797429973.2925732,
   "listing|Roskai|christmas mixed squishy bundle including needoh christmas themed (5 items in total)": 1797445299.2110612,
+  "listing|Roskai|needoh peace o’cake sensory fidget": 1797454775.9217997,
   "stock|Ali's Sensory Boxes|needoh peace o’ cake": 1797356855.8081985,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797410461.8930893,
   "stock|Bigjigs Toys|needoh teenie swirl multipack - mini stress ball toys, kids' sensory toy packs": 1797415371.0790005,
@@ -426,11 +427,11 @@
  },
  "full_scan_slot": 998585,
  "last_checked": {
-  "Austins": 1797454301.9697695,
-  "Hobbycraft": 1797454301.9693768,
-  "John Lewis": 1797454301.9693577,
-  "Toytown": 1797454301.9675329,
-  "Urban Outfitters": 1797454301.9688363
+  "Austins": 1797454776.130563,
+  "Hobbycraft": 1797454776.1302745,
+  "John Lewis": 1797454776.1302607,
+  "Toytown": 1797454775.921646,
+  "Urban Outfitters": 1797454776.1298256
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -6429,6 +6430,13 @@
    "price": "£11.99",
    "title": "NeeDoh Nice Ice Baby Teenie Multipack - Fidget Cube Toys, Kids Sensory Ice Cubes",
    "url": "https://roskai.com/products/needoh-nice-ice-baby-teenie-multipack-fidget-cube-toys-kids-sensory-ice-cubes"
+  },
+  "Roskai|needoh-peace-o-cake-sensory-fidget": {
+   "available": false,
+   "options": {},
+   "price": "£7.99",
+   "title": "NeeDoh Peace O’cake Sensory Fidget",
+   "url": "https://roskai.com/products/needoh-peace-o-cake-sensory-fidget"
   },
   "Roskai|needoh-swirl-teenie-classic-groovy-glob-marbled-look-stress-ball-4-pack": {
    "available": false,
