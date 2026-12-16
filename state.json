@@ -429,11 +429,11 @@
  },
  "full_scan_slot": 998563,
  "last_checked": {
-  "Austins": 1797413798.990672,
-  "Hobbycraft": 1797413798.9904122,
-  "John Lewis": 1797413798.9904048,
-  "Toytown": 1797413798.9890637,
-  "Urban Outfitters": 1797413798.990019
+  "Austins": 1797414260.2920551,
+  "Hobbycraft": 1797414260.2917116,
+  "John Lewis": 1797414260.2917016,
+  "Toytown": 1797414260.2901657,
+  "Urban Outfitters": 1797414260.29128
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -489,6 +489,7 @@
   "Scribbler|needoh-nice-cube-swirl-rt9817": 1797266178.4531054,
   "Scribbler|sploot-splat-needoh": 1796983943.6203384,
   "Scribbler|teenie-needoh-fuzz-ball": 1797263556.7184987,
+  "Teddy's Trove|schylling-gum-ball-squeeze-ball": 1797414260.2906547,
   "The Dyslexia Shop|needoh-gumdrop": 1796976819.579967,
   "The Fidget Works|needoh-dream-drop": 1797255703.882084,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
@@ -687,6 +688,9 @@
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "64768970129785": 1797263556.7184987
+  },
+  "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
+   "51111778386184": 1797414260.2906547
   },
   "The Dyslexia Shop|needoh-gumdrop": {
    "45314258665721": 1796976819.579967
@@ -7022,11 +7026,8 @@
    "url": "https://teddystrove.co.uk/products/schylling-glow-in-the-dark-nee-doh"
   },
   "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
-   "available": true,
-   "checkout": "https://teddystrove.co.uk/cart/51111778386184:1",
-   "options": {
-    "51111778386184": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£9.99",
    "title": "Schylling Gum Ball Nee Doh Squeeze Ball",
    "url": "https://teddystrove.co.uk/products/schylling-gum-ball-squeeze-ball"
