@@ -9,6 +9,7 @@
   "stock|Bigjigs Toys|needoh teenie swirl multipack - mini stress ball toys, kids' sensory toy packs": 1797415371.0790005,
   "stock|Cloud Nine Boutique|needoh dream drop raindrop squishy fidget toy (pre-order)": 1797374358.3061619,
   "stock|Fidget Fables|needoh colour changing squish ball": 1797335354.2704592,
+  "stock|Fidget Fables|needoh peace o' cake": 1797418844.9883914,
   "stock|Fidget Fables|needoh teenie cool cats 3 pack": 1797333285.3466146,
   "stock|Funky Fidgets|needoh colour change": 1797271281.75807,
   "stock|Funky Fidgets|needoh cool cats 4pack": 1797361272.9347954,
@@ -2361,8 +2362,11 @@
    "url": "https://fidgetfables.com/products/needoh-nice-sicle"
   },
   "Fidget Fables|needoh-peace-o-cake": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://fidgetfables.com/cart/55549016473940:1",
+   "options": {
+    "55549016473940": "Default Title"
+   },
    "price": "£8.00",
    "title": "NeeDoh Peace O' Cake",
    "url": "https://fidgetfables.com/products/needoh-peace-o-cake"
