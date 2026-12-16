@@ -423,13 +423,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998583,
+ "full_scan_slot": 998584,
  "last_checked": {
-  "Austins": 1797450876.730252,
-  "Hobbycraft": 1797450876.7299182,
-  "John Lewis": 1797450876.7299025,
-  "Toytown": 1797450876.7280765,
-  "Urban Outfitters": 1797450876.7293699
+  "Austins": 1797451377.9737346,
+  "Hobbycraft": 1797451377.973395,
+  "John Lewis": 1797451377.9733672,
+  "Toytown": 1797451377.9716194,
+  "Urban Outfitters": 1797451377.9727933
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -8388,5 +8388,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1797450048.5395854
+ "saved_at": 1797451377.9737563
 }
