@@ -13,7 +13,6 @@
   "stock|Fidget Fables|needoh peace o' cake": 1797418844.9883914,
   "stock|Fidget Fables|needoh teenie cool cats 3 pack": 1797333285.3466146,
   "stock|Funhouse Toys|needoh cool kittens teenie velvet squeeze mini cat fidget toy 4 pack": 1797437544.7970636,
-  "stock|Funky Fidgets|needoh colour change": 1797271281.75807,
   "stock|Funky Fidgets|needoh cool cats 4pack": 1797361272.9347954,
   "stock|Funky Fidgets|needoh nice cream cone": 1797367965.136843,
   "stock|Funky Fidgets|needoh peace o’cake": 1797369665.7231183,
@@ -422,13 +421,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998579,
+ "full_scan_slot": 998580,
  "last_checked": {
-  "Austins": 1797443710.9950314,
-  "Hobbycraft": 1797443710.9947653,
-  "John Lewis": 1797443710.994716,
-  "Toytown": 1797443710.993093,
-  "Urban Outfitters": 1797443710.9943943
+  "Austins": 1797444207.0222182,
+  "Hobbycraft": 1797444207.0219486,
+  "John Lewis": 1797444207.021939,
+  "Toytown": 1797444207.020016,
+  "Urban Outfitters": 1797444207.0213406
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
