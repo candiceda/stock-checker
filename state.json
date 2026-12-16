@@ -427,13 +427,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998561,
+ "full_scan_slot": 998562,
  "last_checked": {
-  "Austins": 1797411380.5396292,
-  "Hobbycraft": 1797411380.5392683,
-  "John Lewis": 1797411380.5392492,
-  "Toytown": 1797411380.5373535,
-  "Urban Outfitters": 1797411380.5386975
+  "Austins": 1797411873.577589,
+  "Hobbycraft": 1797411873.5773704,
+  "John Lewis": 1797411873.5773628,
+  "Toytown": 1797411873.5760798,
+  "Urban Outfitters": 1797411873.576987
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -470,6 +470,7 @@
   "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
   "JKDIRECT|needoh-teenie-cool-cats-3-pack": 1797267983.6038742,
   "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
+  "JKDIRECT|needoh-teenie-fuzzball-3-pack": 1797411873.5772433,
   "JKDIRECT|needoh-teenie-groovy-glob": 1797239089.5504928,
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
   "JKDIRECT|needoh-teenie-swirl": 1797275922.5306146,
@@ -614,6 +615,9 @@
    "55651766141255": 1796891333.027804,
    "56323118137671": 1796891494.2299116,
    "56323118170439": 1796890467.5272396
+  },
+  "JKDIRECT|needoh-teenie-fuzzball-3-pack": {
+   "55804747710791": 1797411873.5772433
   },
   "JKDIRECT|needoh-teenie-groovy-glob": {
    "55705072795975": 1797239089.5504928
@@ -4825,11 +4829,8 @@
    "url": "https://jkdirectstore.com/products/needoh-teenie-fuzz-ball"
   },
   "JKDIRECT|needoh-teenie-fuzzball-3-pack": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55804747710791:1",
-   "options": {
-    "55804747710791": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£21.00",
    "title": "NeeDoh Teenie Fuzzball 3 Pack",
    "url": "https://jkdirectstore.com/products/needoh-teenie-fuzzball-3-pack"
