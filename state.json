@@ -5,6 +5,7 @@
   "listing|Funhouse Toys|needoh teenie needoh fuzz ball - 3 pack": 1797361455.5477865,
   "listing|My Small World Toy Shop|mello mallo needoh": 1797429973.2925732,
   "listing|Roskai|christmas mixed squishy bundle including needoh christmas themed (5 items in total)": 1797445299.2110612,
+  "listing|Roskai|needoh nice cream cone sensory fidget": 1797454938.3153248,
   "listing|Roskai|needoh peace o’cake sensory fidget": 1797454775.9217997,
   "stock|Ali's Sensory Boxes|needoh peace o’ cake": 1797356855.8081985,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797410461.8930893,
@@ -425,7 +426,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998585,
+ "full_scan_slot": 998586,
  "last_checked": {
   "Austins": 1797454776.130563,
   "Hobbycraft": 1797454776.1302745,
@@ -6423,6 +6424,13 @@
    "price": "£6.49",
    "title": "Lava Squish N Flow Lava Lamp Squishy Fidget Toy made by Schylling who makes Needoh",
    "url": "https://roskai.com/products/needoh-lava-squish-n-flow-sensory-fidget-one-supplied"
+  },
+  "Roskai|needoh-nice-cream-cone-sensory-fidget": {
+   "available": false,
+   "options": {},
+   "price": "£7.99",
+   "title": "NeeDoh Nice Cream Cone Sensory Fidget",
+   "url": "https://roskai.com/products/needoh-nice-cream-cone-sensory-fidget"
   },
   "Roskai|needoh-nice-ice-baby-teenie-multipack-fidget-cube-toys-kids-sensory-ice-cubes": {
    "available": false,
