@@ -34,6 +34,7 @@
   "stock|Jukupop|needoh nice berg 3.5\" - swirl - glitter & glow - jumbo nice cube blue - sensory squishy fidget toy for stress relief": 1797451875.0393016,
   "stock|Jukupop|needoh teenie fuzz ball multipack sensory fidget toy": 1797329109.3498,
   "stock|Jukupop|teenie needoh cool cats kittens fidget toy set - sensory toy": 1797329109.6247988,
+  "stock|Roskai|christmas mixed squishy bundle including needoh christmas themed (5 items in total)": 1797459267.7018948,
   "stock|Roskai|scrunchems marshmallow squishy": 1797375959.3583193,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797433176.5009427,
   "stock|The Fidget Works|scrunchems marshmallow squishy": 1797354037.6404538
@@ -428,11 +429,11 @@
  },
  "full_scan_slot": 998588,
  "last_checked": {
-  "Austins": 1797458793.4061084,
-  "Hobbycraft": 1797458793.4059289,
-  "John Lewis": 1797458793.4059217,
-  "Toytown": 1797458793.405085,
-  "Urban Outfitters": 1797458793.405689
+  "Austins": 1797459267.9683049,
+  "Hobbycraft": 1797459267.9680924,
+  "John Lewis": 1797459267.9680839,
+  "Toytown": 1797459267.7018063,
+  "Urban Outfitters": 1797459267.9677668
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -6321,8 +6322,15 @@
    "url": "https://rainbownationclothing.com/products/needoh-teenies-singles"
   },
   "Roskai|christmas-mixed-squishy-bundle-including-needoh-christmas-themed-5-items-in-total": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://roskai.com/cart/68240503308603:1",
+   "options": {
+    "68240503308603": "Reindeer",
+    "68240535585083": "Snowball",
+    "68240535617851": "Knittens pink",
+    "68240535650619": "knittens green",
+    "68240535683387": "candy swirl"
+   },
    "price": "£32.00",
    "title": "Christmas mixed squishy bundle including Needoh Christmas themed (5 items in total)",
    "url": "https://roskai.com/products/christmas-mixed-squishy-bundle-including-needoh-christmas-themed-5-items-in-total"
