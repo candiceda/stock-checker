@@ -13,6 +13,7 @@
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797522213.1068246,
   "stock|Bigjigs Toys|needoh squisher the reindoh - squishy reindeer christmas fidget toy for kids": 1797520540.3625896,
   "stock|Bigjigs Toys|needoh teenie swirl multipack - mini stress ball toys, kids' sensory toy packs": 1797415371.0790005,
+  "stock|Chocoloons|needoh niceberg swirl assortment": 1797547889.8607872,
   "stock|Cloud Nine Boutique|needoh sploot splat super solid squish fidget toy": 1797536583.6438446,
   "stock|Cloud Nine Boutique|needoh teenie fuzzball velvet squeeze groovy squishy fidget toy 3 pack": 1797535887.928356,
   "stock|Cloud Nine Boutique|teenie needoh nice ice baby inc 1 cube (colour choosen at random)": 1797536712.0986447,
@@ -1602,8 +1603,11 @@
    "url": "https://www.bigjigstoys.co.uk/products/teenie-needoh-fuzz-ball-syfzbtnd"
   },
   "Chocoloons|needoh-nice-berg-swirl-giant-marbled-fidget-cube": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://chocoloonstoys.com/cart/57506657501568:1",
+   "options": {
+    "57506657501568": "Default Title"
+   },
    "price": "£16.00",
    "title": "NeeDoh Niceberg Swirl Assortment",
    "url": "https://chocoloonstoys.com/products/needoh-nice-berg-swirl-giant-marbled-fidget-cube"
