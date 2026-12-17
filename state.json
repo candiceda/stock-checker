@@ -36,6 +36,7 @@
   "stock|Roskai|scrunchems marshmallow squishy": 1797375959.3583193,
   "stock|TDMM Family|needoh nice cube": 1797505515.5635471,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797514150.767451,
+  "stock|The Dyslexia Shop|needoh teenie singles nice ice baby": 1797514305.9418056,
   "stock|The Fidget Works|scrunchems marshmallow squishy": 1797354037.6404538,
   "stock|The Kid Collective|needoh cool cats teenie multi-pack": 1797511170.1721165
  },
@@ -428,7 +429,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998618,
+ "full_scan_slot": 998619,
  "last_checked": {
   "Austins": 1797514021.948143,
   "Hobbycraft": 1797514021.9478123,
@@ -7578,8 +7579,11 @@
    "url": "https://www.thedyslexiashop.co.uk/products/teenie-nice-ice-baby-needoh-4-pack"
   },
   "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.thedyslexiashop.co.uk/cart/55709793157502:1",
+   "options": {
+    "55709793157502": "Default Title"
+   },
    "price": "£7.00",
    "title": "Needoh Teenie Singles Nice Ice Baby",
    "url": "https://www.thedyslexiashop.co.uk/products/teenie-singles-nice-ice-baby-needoh"
