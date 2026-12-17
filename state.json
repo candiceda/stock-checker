@@ -9,7 +9,6 @@
   "listing|Roskai|needoh peace o’cake sensory fidget": 1797454775.9217997,
   "listing|The Dyslexia Shop|needoh nice cream cone": 1797519032.3697872,
   "listing|Toys4you|needoh nice berg swirl giant marbled fidget cube (random colour supplied)": 1797526853.5877578,
-  "stock|Ali's Sensory Boxes|needoh peace o’ cake": 1797356855.8081985,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797522213.1068246,
   "stock|Bigjigs Toys|needoh squisher the reindoh - squishy reindeer christmas fidget toy for kids": 1797520540.3625896,
   "stock|Bigjigs Toys|needoh teenie swirl multipack - mini stress ball toys, kids' sensory toy packs": 1797415371.0790005,
@@ -439,11 +438,11 @@
  },
  "full_scan_slot": 998627,
  "last_checked": {
-  "Austins": 1797529301.3597476,
-  "Hobbycraft": 1797529301.3593953,
-  "John Lewis": 1797529301.359384,
-  "Toytown": 1797529301.3576844,
-  "Urban Outfitters": 1797529301.3589237
+  "Austins": 1797529782.8273356,
+  "Hobbycraft": 1797529782.8271577,
+  "John Lewis": 1797529782.8271527,
+  "Toytown": 1797529782.8262181,
+  "Urban Outfitters": 1797529782.8268816
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -507,6 +506,7 @@
   "Roskai|sensory-fidgets-bundle-including-1-random-needoh": 1797477640.406508,
   "Science Museum Shop|needoh-niceberg": 1796905876.6355236,
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": 1797522147.1008239,
+  "Scribbler|needoh-nice-cube-swirl-rt9817": 1797529782.8269658,
   "Scribbler|sploot-splat-needoh": 1796983943.6203384,
   "Scribbler|teenie-needoh-fuzz-ball": 1797522147.1008122,
   "The Dyslexia Shop|needoh-gumdrop": 1797527633.903166,
@@ -750,6 +750,9 @@
   },
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "43198001021135": 1797522147.1008239
+  },
+  "Scribbler|needoh-nice-cube-swirl-rt9817": {
+   "55870272700793": 1797529782.8269658
   },
   "Scribbler|sploot-splat-needoh": {
    "65379146269049": 1796983943.6203384
@@ -6762,11 +6765,8 @@
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
-   "available": true,
-   "checkout": "https://www.scribbler.com/cart/55870272700793:1",
-   "options": {
-    "55870272700793": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£11.72",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
@@ -8542,5 +8542,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1797528456.0701728
+ "saved_at": 1797529782.8273423
 }
