@@ -584,7 +584,13 @@
   "JKDIRECT|needoh-2026-advent-calendar-replacement-spare-items": {
    "56392734933319": 1797506110.8283668,
    "56392734998855": 1797506929.338134,
-   "56392807153991": 1797506110.8283668
+   "56392735031623": 1797507569.3167212,
+   "56392735129927": 1797507569.3167212,
+   "56392807153991": 1797506110.8283668,
+   "56392807219527": 1797507569.3167212,
+   "56392807252295": 1797507569.3167212,
+   "56392807416135": 1797507569.3167212,
+   "56392807448903": 1797507569.3167212
   },
   "JKDIRECT|needoh-candy-swirl-bundle": {
    "55435957403975": 1797135654.047195
@@ -4303,11 +4309,9 @@
   },
   "JKDIRECT|needoh-2026-advent-calendar-replacement-spare-items": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/56392735031623:1",
+   "checkout": "https://jkdirectstore.com/cart/56392735097159:1",
    "options": {
-    "56392735031623": "Day 4 - Swirl",
     "56392735097159": "Day 6 - Squee Mask",
-    "56392735129927": "Day 7 - Sunny Daze",
     "56392735162695": "Day 8 - Subma Squeeze",
     "56392735195463": "Day 9 - Lucky Duck",
     "56392735228231": "Day 10 - Cow Poke",
@@ -4315,14 +4319,10 @@
     "56392735293767": "Day 12 - Peace Out",
     "56392807121223": "Day 13 - Groovy Shroom",
     "56392807186759": "Day 15 - Space Spinner",
-    "56392807219527": "Day 16 - Fun Bus",
-    "56392807252295": "Day 17 - Tickled Pink",
     "56392807285063": "Day 18 - Squishy Lips",
     "56392807317831": "Day 19 - Funky Toes",
     "56392807350599": "Day 20 - Flip Phone",
     "56392807383367": "Day 21 - Hide The Pickle",
-    "56392807416135": "Day 22 - Squeeze Burger",
-    "56392807448903": "Day 23 - Jelly Squish",
     "56392807481671": "Day 24 - Joy Stick"
    },
    "price": "£3.00",
