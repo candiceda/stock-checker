@@ -414,10 +414,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1797516116.7640958,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -434,11 +430,11 @@
  },
  "full_scan_slot": 998621,
  "last_checked": {
-  "Austins": 1797517883.8287036,
-  "Hobbycraft": 1797517883.8285217,
-  "John Lewis": 1797517883.828517,
-  "Toytown": 1797517883.827517,
-  "Urban Outfitters": 1797517883.8283007
+  "Austins": 1797518416.970589,
+  "Hobbycraft": 1797518416.9702528,
+  "John Lewis": 1797518416.9702413,
+  "Toytown": 1797518416.9686303,
+  "Urban Outfitters": 1797518416.9697945
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
