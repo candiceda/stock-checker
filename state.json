@@ -14,6 +14,7 @@
   "stock|Cloud Nine Boutique|needoh dream drop raindrop squishy fidget toy (pre-order)": 1797374358.3061619,
   "stock|Cloud Nine Boutique|needoh sploot splat super solid squish fidget toy": 1797536583.6438446,
   "stock|Cloud Nine Boutique|needoh teenie fuzzball velvet squeeze groovy squishy fidget toy 3 pack": 1797535887.928356,
+  "stock|Cloud Nine Boutique|teenie needoh nice ice baby inc 1 cube (colour choosen at random)": 1797536712.0986447,
   "stock|Fidget Fables|needoh peace o' cake": 1797418844.9883914,
   "stock|Funhouse Toys|needoh cool kittens teenie velvet squeeze mini cat fidget toy 4 pack": 1797437544.7970636,
   "stock|Funky Fidgets|needoh cool cats 4pack": 1797447643.365939,
@@ -1923,10 +1924,13 @@
    "url": "https://cloudnineboutique.net/products/needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy"
   },
   "Cloud Nine Boutique|needoh-nice-ice-baby-groovy-squishy-fidget-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://cloudnineboutique.net/cart/54693728977229:1",
+   "options": {
+    "54693728977229": "Default Title"
+   },
    "price": "£6.00",
-   "title": "Teenie NeeDoh Nice Ice Baby(Pre-Order) Inc 1 cube (colour choosen at random)",
+   "title": "Teenie NeeDoh Nice Ice Baby Inc 1 cube (colour choosen at random)",
    "url": "https://cloudnineboutique.net/products/needoh-nice-ice-baby-groovy-squishy-fidget-toy"
   },
   "Cloud Nine Boutique|needoh-nice-sicle-super-solid-squish-ice-lolly-fidget-toy": {
