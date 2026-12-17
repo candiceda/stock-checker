@@ -48,6 +48,7 @@
   "stock|The Dyslexia Shop|needoh gumdrop": 1797522491.3584619,
   "stock|The Dyslexia Shop|needoh teenie singles nice ice baby": 1797514305.9418056,
   "stock|The Kid Collective|needoh cool cats teenie multi-pack": 1797511170.1721165,
+  "stock|Toys4you|needoh nice berg swirl giant marbled fidget cube (random colour supplied)": 1797527023.3876932,
   "stock|Toys4you|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797516466.214975
  },
  "baselined": [
@@ -256,6 +257,7 @@
    "needoh-nice-ice-baby-4-pack",
    "needoh-nice-lump-of-coal-us-exclusive",
    "needoh-nice-sicle",
+   "needoh-peace-o-cake",
    "needoh-pink-bundle-5-items-included",
    "needoh-pink-bundle-5-items-included-1",
    "needoh-pink-colour-change-bundle-5-items-included",
@@ -289,8 +291,7 @@
    "speks-gump-tree",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh",
-   "needoh-peace-o-cake"
+   "world-s-smallest-needoh"
   ],
   "Jadlam Toys": [],
   "Jukupop": [
@@ -436,7 +437,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998625,
+ "full_scan_slot": 998626,
  "last_checked": {
   "Austins": 1797526853.8911085,
   "Hobbycraft": 1797526853.890725,
@@ -8393,8 +8394,11 @@
    "url": "https://www.toys4you.co.uk/products/needoh-mello-mallo-stress-ball"
   },
   "Toys4you|needoh-nice-berg-swirl-giant-marbled-fidget-cube": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.toys4you.co.uk/cart/61238324134218:1",
+   "options": {
+    "61238324134218": "Default Title"
+   },
    "price": "£43.00",
    "title": "NeeDoh Nice Berg Swirl Giant Marbled Fidget Cube (Random Colour Supplied)",
    "url": "https://www.toys4you.co.uk/products/needoh-nice-berg-swirl-giant-marbled-fidget-cube"
