@@ -725,6 +725,9 @@
   "Scribbler|teenie-needoh-fuzz-ball": {
    "64768970129785": 1797263556.7184987
   },
+  "TDMM Family|needoh-nice-cube": {
+   "57953141358936": 1797505639.9773486
+  },
   "The Dyslexia Shop|needoh-gumdrop": {
    "45314258665721": 1796976819.579967
   },
@@ -4553,7 +4556,7 @@
    "options": {
     "55505951162695": "Default Title"
    },
-   "price": "£163.00",
+   "price": "£164.00",
    "title": "NeeDoh Hot Shots Football - RARE DISCONTINUED",
    "url": "https://jkdirectstore.com/products/needoh-hot-shots-football-rare-discontinued"
   },
@@ -6677,7 +6680,7 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£9.11",
+   "price": "£9.12",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
@@ -6712,14 +6715,14 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.54",
+   "price": "£19.55",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£9.11",
+   "price": "£9.12",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
@@ -7001,7 +7004,6 @@
    "checkout": "https://tdmmfamily.co.uk/cart/57827490824536:1",
    "options": {
     "57827490824536": "Blue",
-    "57953141358936": "Pink",
     "57953141391704": "Purple"
    },
    "price": "£13.00",
