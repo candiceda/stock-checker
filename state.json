@@ -44,6 +44,7 @@
   "stock|Scribbler|teenie needoh fuzz ball": 1797522025.5592897,
   "stock|TDMM Family|needoh nice cube": 1797505515.5635471,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797514150.767451,
+  "stock|The Dyslexia Shop|needoh gumdrop": 1797522491.3584619,
   "stock|The Dyslexia Shop|needoh teenie singles nice ice baby": 1797514305.9418056,
   "stock|The Fidget Works|scrunchems marshmallow squishy": 1797354037.6404538,
   "stock|The Kid Collective|needoh cool cats teenie multi-pack": 1797511170.1721165,
@@ -510,7 +511,6 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": 1797522147.1008239,
   "Scribbler|sploot-splat-needoh": 1796983943.6203384,
   "Scribbler|teenie-needoh-fuzz-ball": 1797522147.1008122,
-  "The Dyslexia Shop|needoh-gumdrop": 1796976819.579967,
   "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": 1797515462.2148194,
   "The Fidget Works|needoh-dream-drop": 1797255703.882084,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
@@ -760,9 +760,6 @@
   },
   "TDMM Family|needoh-nice-cube": {
    "57953141358936": 1797505639.9773486
-  },
-  "The Dyslexia Shop|needoh-gumdrop": {
-   "45314258665721": 1796976819.579967
   },
   "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": {
    "55709793157502": 1797515462.2148194
@@ -7357,8 +7354,11 @@
    "url": "https://www.thedyslexiashop.co.uk/products/needoh-good-vibes-only"
   },
   "The Dyslexia Shop|needoh-gumdrop": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.thedyslexiashop.co.uk/cart/45314258665721:1",
+   "options": {
+    "45314258665721": "Default Title"
+   },
    "price": "£9.98",
    "title": "NeeDoh Gumdrop",
    "url": "https://www.thedyslexiashop.co.uk/products/needoh-gumdrop"
