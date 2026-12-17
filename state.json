@@ -18,6 +18,7 @@
   "stock|Funky Fidgets|needoh cool cats 4pack": 1797447643.365939,
   "stock|Funky Fidgets|needoh nice cream cone": 1797447643.1404803,
   "stock|Funky Fidgets|needoh peace o’cake": 1797447642.881904,
+  "stock|JKDIRECT|needoh 2026 advent calendar – individual fidgets & replacement pieces": 1797505987.9403749,
   "stock|JKDIRECT|needoh dream drop": 1797359577.6952446,
   "stock|JKDIRECT|needoh fuzzball (all variants) w/ sticker sheet": 1797360414.7577827,
   "stock|JKDIRECT|needoh groovy fruit": 1797424974.0249722,
@@ -498,6 +499,7 @@
   "Scribbler|needoh-nice-cube-swirl-rt9817": 1797266178.4531054,
   "Scribbler|sploot-splat-needoh": 1796983943.6203384,
   "Scribbler|teenie-needoh-fuzz-ball": 1797263556.7184987,
+  "Teddy's Trove|schylling-gum-ball-squeeze-ball": 1797505987.939531,
   "The Dyslexia Shop|needoh-gumdrop": 1796976819.579967,
   "The Fidget Works|needoh-dream-drop": 1797255703.882084,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
@@ -726,6 +728,9 @@
   },
   "TDMM Family|needoh-nice-cube": {
    "57953141358936": 1797505639.9773486
+  },
+  "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
+   "51111778386184": 1797505987.939531
   },
   "The Dyslexia Shop|needoh-gumdrop": {
    "45314258665721": 1796976819.579967
@@ -4293,9 +4298,33 @@
    "url": "https://jkdirectstore.com/products/needoh-1-drop"
   },
   "JKDIRECT|needoh-2026-advent-calendar-replacement-spare-items": {
-   "available": false,
-   "options": {},
-   "price": "£0.00",
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56392734933319:1",
+   "options": {
+    "56392734933319": "Day 1 - Boom Box",
+    "56392734998855": "Day 3 - Knitten",
+    "56392735031623": "Day 4 - Swirl",
+    "56392735097159": "Day 6 - Squee Mask",
+    "56392735129927": "Day 7 - Sunny Daze",
+    "56392735162695": "Day 8 - Subma Squeeze",
+    "56392735195463": "Day 9 - Lucky Duck",
+    "56392735228231": "Day 10 - Cow Poke",
+    "56392735260999": "Day 11 - Wrist-Ulator",
+    "56392735293767": "Day 12 - Peace Out",
+    "56392807121223": "Day 13 - Groovy Shroom",
+    "56392807153991": "Day 14 - Nice Ice Baby Candy Cane Swirl",
+    "56392807186759": "Day 15 - Space Spinner",
+    "56392807219527": "Day 16 - Fun Bus",
+    "56392807252295": "Day 17 - Tickled Pink",
+    "56392807285063": "Day 18 - Squishy Lips",
+    "56392807317831": "Day 19 - Funky Toes",
+    "56392807350599": "Day 20 - Flip Phone",
+    "56392807383367": "Day 21 - Hide The Pickle",
+    "56392807416135": "Day 22 - Squeeze Burger",
+    "56392807448903": "Day 23 - Jelly Squish",
+    "56392807481671": "Day 24 - Joy Stick"
+   },
+   "price": "£3.00",
    "title": "NeeDoh 2026 Advent Calendar – Individual Fidgets & Replacement Pieces",
    "url": "https://jkdirectstore.com/products/needoh-2026-advent-calendar-replacement-spare-items"
   },
@@ -7107,11 +7136,8 @@
    "url": "https://teddystrove.co.uk/products/schylling-glow-in-the-dark-nee-doh"
   },
   "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
-   "available": true,
-   "checkout": "https://teddystrove.co.uk/cart/51111778386184:1",
-   "options": {
-    "51111778386184": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£9.99",
    "title": "Schylling Gum Ball Nee Doh Squeeze Ball",
    "url": "https://teddystrove.co.uk/products/schylling-gum-ball-squeeze-ball"
