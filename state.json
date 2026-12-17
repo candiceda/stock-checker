@@ -473,6 +473,7 @@
   "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
   "JKDIRECT|needoh-teenie-cool-cats-3-pack": 1797267983.6038742,
   "JKDIRECT|needoh-teenie-cool-cube": 1796891494.2299116,
+  "JKDIRECT|needoh-teenie-cool-kittens-4-pack": 1797508513.2106798,
   "JKDIRECT|needoh-teenie-fuzzball-3-pack": 1797411873.5772433,
   "JKDIRECT|needoh-teenie-groovy-glob": 1797239089.5504928,
   "JKDIRECT|needoh-teenie-ripples": 1796890340.1958492,
@@ -644,6 +645,9 @@
    "55651766141255": 1796891333.027804,
    "56323118137671": 1796891494.2299116,
    "56323118170439": 1796890467.5272396
+  },
+  "JKDIRECT|needoh-teenie-cool-kittens-4-pack": {
+   "55286529098055": 1797508513.2106798
   },
   "JKDIRECT|needoh-teenie-fuzzball-3-pack": {
    "55804747710791": 1797411873.5772433
@@ -4891,12 +4895,9 @@
    "url": "https://jkdirectstore.com/products/needoh-teenie-cool-cube"
   },
   "JKDIRECT|needoh-teenie-cool-kittens-4-pack": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55286529098055:1",
-   "options": {
-    "55286529098055": "Default Title"
-   },
-   "price": "£30.00",
+   "available": false,
+   "options": {},
+   "price": "£27.00",
    "title": "NeeDoh Teenie Cool Kittens 4 Pack",
    "url": "https://jkdirectstore.com/products/needoh-teenie-cool-kittens-4-pack"
   },
