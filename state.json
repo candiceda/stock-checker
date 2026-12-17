@@ -498,7 +498,9 @@
   "Jukupop|needoh-nice-berg-3-5-jumbo-nice-cube-blue-sensory-squishy-fidget-toy-for-stress-relief": 1797451925.712706,
   "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": 1796984088.382327,
   "Jukupop|needoh-rainboh-teenie-fidget-toy-stress-relief-toy-for-kids-adults-rainbow-set-of-6-sensory-balls": 1797543648.0360916,
+  "Jukupop|needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy": 1797543665.9333963,
   "Jukupop|needoh-teenie-fuzz-ball-multipack-sensory-fidget-toy": 1797329238.4965196,
+  "Jukupop|needoh®-nice-cream-cone-sensory-squishy-fidget-toy": 1797543665.9334252,
   "Jukupop|speks-gump-christmas-tree": 1796982196.3547282,
   "Jukupop|teenie-needoh-cool-cats-fidget-toy-set-pack-of-3-sensory-toy": 1797329176.2333179,
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": 1796870438.7970104,
@@ -710,8 +712,16 @@
   "Jukupop|needoh-rainboh-teenie-fidget-toy-stress-relief-toy-for-kids-adults-rainbow-set-of-6-sensory-balls": {
    "54400012943684": 1797543648.0360916
   },
+  "Jukupop|needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy": {
+   "56734482923844": 1797543665.9333963
+  },
   "Jukupop|needoh-teenie-fuzz-ball-multipack-sensory-fidget-toy": {
    "56734343299396": 1797329238.4965196
+  },
+  "Jukupop|needoh®-nice-cream-cone-sensory-squishy-fidget-toy": {
+   "57991083721028": 1797543665.9334252,
+   "57991083753796": 1797543665.9334252,
+   "57991083786564": 1797543665.9334252
   },
   "Jukupop|speks-gump-christmas-tree": {
    "57951782469956": 1796982196.3547282
@@ -5639,11 +5649,8 @@
    "url": "https://jukupop.com/products/needoh-sploot-splat-squishy-fidget-toy-for-stress-anxiety-adhd-autism"
   },
   "Jukupop|needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy": {
-   "available": true,
-   "checkout": "https://jukupop.com/cart/56734482923844:1",
-   "options": {
-    "56734482923844": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£7.99",
    "title": "NeeDoh Teenie Fuzz Ball (3 Pack)- Mini Fuzzy Sensory Toy",
    "url": "https://jukupop.com/products/needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy"
@@ -5684,13 +5691,8 @@
    "url": "https://jukupop.com/products/needoh®-melt-my-heart-sensory-squishy-fidget-toy"
   },
   "Jukupop|needoh®-nice-cream-cone-sensory-squishy-fidget-toy": {
-   "available": true,
-   "checkout": "https://jukupop.com/cart/57991083721028:1",
-   "options": {
-    "57991083721028": "pink",
-    "57991083753796": "Blue",
-    "57991083786564": "Orange"
-   },
+   "available": false,
+   "options": {},
    "price": "£7.99",
    "title": "NeeDoh® Nice Cream Cone – Sensory Squishy Fidget Toy",
    "url": "https://jukupop.com/products/needoh®-nice-cream-cone-sensory-squishy-fidget-toy"
