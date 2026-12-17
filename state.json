@@ -39,6 +39,7 @@
   "stock|Roskai|needoh peace o’cake sensory fidget": 1797459395.827951,
   "stock|Roskai|scrunchems marshmallow squishy": 1797375959.3583193,
   "stock|Scribbler|needoh nice cube stress ball": 1797522025.6029413,
+  "stock|Scribbler|needoh nice cube swirl": 1797522147.037002,
   "stock|Scribbler|needoh snow crunch stress ball": 1797522025.6376896,
   "stock|Scribbler|teenie needoh fuzz ball": 1797522025.5592897,
   "stock|TDMM Family|needoh nice cube": 1797505515.5635471,
@@ -506,8 +507,9 @@
   "Roskai|needoh-peace-o-cake-sensory-fidget": 1797459523.3104224,
   "Roskai|sensory-fidgets-bundle-including-1-random-needoh": 1797477640.406508,
   "Science Museum Shop|needoh-niceberg": 1796905876.6355236,
-  "Scribbler|needoh-nice-cube-swirl-rt9817": 1797266178.4531054,
+  "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": 1797522147.1008239,
   "Scribbler|sploot-splat-needoh": 1796983943.6203384,
+  "Scribbler|teenie-needoh-fuzz-ball": 1797522147.1008122,
   "The Dyslexia Shop|needoh-gumdrop": 1796976819.579967,
   "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": 1797515462.2148194,
   "The Fidget Works|needoh-dream-drop": 1797255703.882084,
@@ -747,11 +749,14 @@
   "Science Museum Shop|needoh-niceberg": {
    "55310193951104": 1796905876.6355236
   },
-  "Scribbler|needoh-nice-cube-swirl-rt9817": {
-   "55870272700793": 1797266178.4531054
+  "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
+   "43198001021135": 1797522147.1008239
   },
   "Scribbler|sploot-splat-needoh": {
    "65379146269049": 1796983943.6203384
+  },
+  "Scribbler|teenie-needoh-fuzz-ball": {
+   "64768970129785": 1797522147.1008122
   },
   "TDMM Family|needoh-nice-cube": {
    "57953141358936": 1797505639.9773486
@@ -6710,11 +6715,8 @@
    "url": "https://shop.sciencemuseum.org.uk/products/needoh-niceberg"
   },
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
-   "available": true,
-   "checkout": "https://www.scribbler.com/cart/43198001021135:1",
-   "options": {
-    "43198001021135": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£7.78",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
@@ -6751,8 +6753,11 @@
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.scribbler.com/cart/55870272700793:1",
+   "options": {
+    "55870272700793": "Default Title"
+   },
    "price": "£11.67",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
@@ -6779,11 +6784,8 @@
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
-   "available": true,
-   "checkout": "https://www.scribbler.com/cart/64768970129785:1",
-   "options": {
-    "64768970129785": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£10.37",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
