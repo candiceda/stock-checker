@@ -13,7 +13,6 @@
   "stock|Cloud Nine Boutique|needoh dream drop raindrop squishy fidget toy (pre-order)": 1797374358.3061619,
   "stock|Fidget Fables|needoh colour changing squish ball": 1797335354.2704592,
   "stock|Fidget Fables|needoh peace o' cake": 1797418844.9883914,
-  "stock|Fidget Fables|needoh teenie cool cats 3 pack": 1797333285.3466146,
   "stock|Funhouse Toys|needoh cool kittens teenie velvet squeeze mini cat fidget toy 4 pack": 1797437544.7970636,
   "stock|Funky Fidgets|needoh cool cats 4pack": 1797447643.365939,
   "stock|Funky Fidgets|needoh nice cream cone": 1797447643.1404803,
@@ -581,6 +580,10 @@
   },
   "Funkytoystore|needoh-nice-berg-blue": {
    "68339434422603": 1797358931.3091714
+  },
+  "JKDIRECT|needoh-2026-advent-calendar-replacement-spare-items": {
+   "56392734933319": 1797506110.8283668,
+   "56392807153991": 1797506110.8283668
   },
   "JKDIRECT|needoh-candy-swirl-bundle": {
    "55435957403975": 1797135654.047195
@@ -4299,9 +4302,8 @@
   },
   "JKDIRECT|needoh-2026-advent-calendar-replacement-spare-items": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/56392734933319:1",
+   "checkout": "https://jkdirectstore.com/cart/56392734998855:1",
    "options": {
-    "56392734933319": "Day 1 - Boom Box",
     "56392734998855": "Day 3 - Knitten",
     "56392735031623": "Day 4 - Swirl",
     "56392735097159": "Day 6 - Squee Mask",
@@ -4312,7 +4314,6 @@
     "56392735260999": "Day 11 - Wrist-Ulator",
     "56392735293767": "Day 12 - Peace Out",
     "56392807121223": "Day 13 - Groovy Shroom",
-    "56392807153991": "Day 14 - Nice Ice Baby Candy Cane Swirl",
     "56392807186759": "Day 15 - Space Spinner",
     "56392807219527": "Day 16 - Fun Bus",
     "56392807252295": "Day 17 - Tickled Pink",
