@@ -431,11 +431,11 @@
  },
  "full_scan_slot": 998619,
  "last_checked": {
-  "Austins": 1797514994.3401623,
-  "Hobbycraft": 1797514994.339915,
-  "John Lewis": 1797514994.3399048,
-  "Toytown": 1797514994.3382943,
-  "Urban Outfitters": 1797514994.3395023
+  "Austins": 1797515462.2169378,
+  "Hobbycraft": 1797515462.2166107,
+  "John Lewis": 1797515462.2166004,
+  "Toytown": 1797515462.215064,
+  "Urban Outfitters": 1797515462.216184
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -501,6 +501,7 @@
   "Scribbler|sploot-splat-needoh": 1796983943.6203384,
   "Scribbler|teenie-needoh-fuzz-ball": 1797263556.7184987,
   "The Dyslexia Shop|needoh-gumdrop": 1796976819.579967,
+  "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": 1797515462.2148194,
   "The Fidget Works|needoh-dream-drop": 1797255703.882084,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
   "The Fidget Works|needoh-nice-cube": 1797285491.4617698,
@@ -746,6 +747,9 @@
   },
   "The Dyslexia Shop|needoh-gumdrop": {
    "45314258665721": 1796976819.579967
+  },
+  "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": {
+   "55709793157502": 1797515462.2148194
   },
   "The Fidget Works|needoh-dream-drop": {
    "55636031701377": 1797255703.882084,
@@ -7579,11 +7583,8 @@
    "url": "https://www.thedyslexiashop.co.uk/products/teenie-nice-ice-baby-needoh-4-pack"
   },
   "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": {
-   "available": true,
-   "checkout": "https://www.thedyslexiashop.co.uk/cart/55709793157502:1",
-   "options": {
-    "55709793157502": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£7.00",
    "title": "Needoh Teenie Singles Nice Ice Baby",
    "url": "https://www.thedyslexiashop.co.uk/products/teenie-singles-nice-ice-baby-needoh"
