@@ -40,7 +40,8 @@
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797514150.767451,
   "stock|The Dyslexia Shop|needoh teenie singles nice ice baby": 1797514305.9418056,
   "stock|The Fidget Works|scrunchems marshmallow squishy": 1797354037.6404538,
-  "stock|The Kid Collective|needoh cool cats teenie multi-pack": 1797511170.1721165
+  "stock|The Kid Collective|needoh cool cats teenie multi-pack": 1797511170.1721165,
+  "stock|Toys4you|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797516466.214975
  },
  "baselined": [
   "Bigjigs Toys",
@@ -433,11 +434,11 @@
  },
  "full_scan_slot": 998620,
  "last_checked": {
-  "Austins": 1797515942.8423288,
-  "Hobbycraft": 1797515942.8420432,
-  "John Lewis": 1797515942.8420355,
-  "Toytown": 1797515942.8407302,
-  "Urban Outfitters": 1797515942.8416457
+  "Austins": 1797516466.3402834,
+  "Hobbycraft": 1797516466.3401167,
+  "John Lewis": 1797516466.340108,
+  "Toytown": 1797516466.2144287,
+  "Urban Outfitters": 1797516466.3398263
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -8368,6 +8369,16 @@
    "price": "£22.00",
    "title": "NeeDoh Mello Mallo Stress Ball",
    "url": "https://www.toys4you.co.uk/products/needoh-mello-mallo-stress-ball"
+  },
+  "Toys4you|needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy": {
+   "available": true,
+   "checkout": "https://www.toys4you.co.uk/cart/65109694382410:1",
+   "options": {
+    "65109694382410": "Default Title"
+   },
+   "price": "£36.00",
+   "title": "NeeDoh Nice Cube Swirl Super Solid Squish Stress Relieving Fidget Toy",
+   "url": "https://www.toys4you.co.uk/products/needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy"
   },
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": {
    "available": false,
