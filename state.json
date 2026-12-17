@@ -410,10 +410,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1797504563.750669,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -583,6 +579,7 @@
   },
   "JKDIRECT|needoh-2026-advent-calendar-replacement-spare-items": {
    "56392734933319": 1797506110.8283668,
+   "56392734998855": 1797506929.338134,
    "56392807153991": 1797506110.8283668
   },
   "JKDIRECT|needoh-candy-swirl-bundle": {
@@ -4302,9 +4299,8 @@
   },
   "JKDIRECT|needoh-2026-advent-calendar-replacement-spare-items": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/56392734998855:1",
+   "checkout": "https://jkdirectstore.com/cart/56392735031623:1",
    "options": {
-    "56392734998855": "Day 3 - Knitten",
     "56392735031623": "Day 4 - Swirl",
     "56392735097159": "Day 6 - Squee Mask",
     "56392735129927": "Day 7 - Sunny Daze",
