@@ -35,7 +35,7 @@
   "stock|Roskai|needoh peace o’cake sensory fidget": 1797459395.827951,
   "stock|Roskai|scrunchems marshmallow squishy": 1797375959.3583193,
   "stock|TDMM Family|needoh nice cube": 1797505515.5635471,
-  "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797433176.5009427,
+  "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797514150.767451,
   "stock|The Fidget Works|scrunchems marshmallow squishy": 1797354037.6404538,
   "stock|The Kid Collective|needoh cool cats teenie multi-pack": 1797511170.1721165
  },
@@ -499,7 +499,6 @@
   "Scribbler|needoh-nice-cube-swirl-rt9817": 1797266178.4531054,
   "Scribbler|sploot-splat-needoh": 1796983943.6203384,
   "Scribbler|teenie-needoh-fuzz-ball": 1797263556.7184987,
-  "Teddy's Trove|schylling-gum-ball-squeeze-ball": 1797505987.939531,
   "The Dyslexia Shop|needoh-gumdrop": 1796976819.579967,
   "The Fidget Works|needoh-dream-drop": 1797255703.882084,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
@@ -743,9 +742,6 @@
   },
   "TDMM Family|needoh-nice-cube": {
    "57953141358936": 1797505639.9773486
-  },
-  "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
-   "51111778386184": 1797505987.939531
   },
   "The Dyslexia Shop|needoh-gumdrop": {
    "45314258665721": 1796976819.579967
@@ -7142,8 +7138,11 @@
    "url": "https://teddystrove.co.uk/products/schylling-glow-in-the-dark-nee-doh"
   },
   "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://teddystrove.co.uk/cart/51111778386184:1",
+   "options": {
+    "51111778386184": "Default Title"
+   },
    "price": "£9.99",
    "title": "Schylling Gum Ball Nee Doh Squeeze Ball",
    "url": "https://teddystrove.co.uk/products/schylling-gum-ball-squeeze-ball"
