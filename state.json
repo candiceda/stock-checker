@@ -29,7 +29,9 @@
   "stock|JKDIRECT|needoh teenie fuzzball 3 pack": 1797360414.2028482,
   "stock|JKDIRECT|speks gump tree": 1797409931.3272414,
   "stock|Jadlam Toys|needoh polar glow penguin - assorted": 1797352181.8610804,
+  "stock|Jukupop|needoh colour change stress ball fidget sensory toy": 1797515961.4037688,
   "stock|Jukupop|needoh nice berg 3.5\" - swirl - glitter & glow - jumbo nice cube blue - sensory squishy fidget toy for stress relief": 1797451875.0393016,
+  "stock|Jukupop|needoh® nice cream cone – sensory squishy fidget toy": 1797515961.2497127,
   "stock|Roskai|christmas mixed squishy bundle including needoh christmas themed (5 items in total)": 1797459267.7018948,
   "stock|Roskai|needoh nice cream cone sensory fidget": 1797459395.5887563,
   "stock|Roskai|needoh peace o’cake sensory fidget": 1797459395.827951,
@@ -5454,8 +5456,13 @@
    "url": "https://jukupop.com/products/needoh-color-change-cube-colour-changing-fidget-sensory-toy"
   },
   "Jukupop|needoh-colour-change-stress-ball-fidget-sensory-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jukupop.com/cart/54400002785604:1",
+   "options": {
+    "54400002785604": "Blue",
+    "54400003506500": "Yellow",
+    "54400003539268": "Purple"
+   },
    "price": "£6.99",
    "title": "NeeDoh Colour Change STRESS BALL Fidget Sensory Toy",
    "url": "https://jukupop.com/products/needoh-colour-change-stress-ball-fidget-sensory-toy"
@@ -5622,8 +5629,12 @@
    "url": "https://jukupop.com/products/needoh®-melt-my-heart-sensory-squishy-fidget-toy"
   },
   "Jukupop|needoh®-nice-cream-cone-sensory-squishy-fidget-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jukupop.com/cart/57991083721028:1",
+   "options": {
+    "57991083721028": "pink",
+    "57991083753796": "Blue"
+   },
    "price": "£7.99",
    "title": "NeeDoh® Nice Cream Cone – Sensory Squishy Fidget Toy",
    "url": "https://jukupop.com/products/needoh®-nice-cream-cone-sensory-squishy-fidget-toy"
