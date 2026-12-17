@@ -11,7 +11,6 @@
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797410461.8930893,
   "stock|Bigjigs Toys|needoh teenie swirl multipack - mini stress ball toys, kids' sensory toy packs": 1797415371.0790005,
   "stock|Cloud Nine Boutique|needoh dream drop raindrop squishy fidget toy (pre-order)": 1797374358.3061619,
-  "stock|Fidget Fables|needoh colour changing squish ball": 1797335354.2704592,
   "stock|Fidget Fables|needoh peace o' cake": 1797418844.9883914,
   "stock|Funhouse Toys|needoh cool kittens teenie velvet squeeze mini cat fidget toy 4 pack": 1797437544.7970636,
   "stock|Funky Fidgets|needoh cool cats 4pack": 1797447643.365939,
@@ -430,11 +429,11 @@
  },
  "full_scan_slot": 998615,
  "last_checked": {
-  "Austins": 1797507793.349027,
-  "Hobbycraft": 1797507793.348707,
-  "John Lewis": 1797507793.3486993,
-  "Toytown": 1797507793.3471477,
-  "Urban Outfitters": 1797507793.3482847
+  "Austins": 1797508260.4065833,
+  "Hobbycraft": 1797508260.406284,
+  "John Lewis": 1797508260.4062736,
+  "Toytown": 1797508260.4048624,
+  "Urban Outfitters": 1797508260.4058912
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
