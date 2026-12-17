@@ -36,6 +36,7 @@
   "stock|Roskai|needoh nice cream cone sensory fidget": 1797459395.5887563,
   "stock|Roskai|needoh peace o’cake sensory fidget": 1797459395.827951,
   "stock|Roskai|scrunchems marshmallow squishy": 1797375959.3583193,
+  "stock|TDMM Family|needoh nice cube": 1797505515.5635471,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797433176.5009427,
   "stock|The Fidget Works|scrunchems marshmallow squishy": 1797354037.6404538
  },
@@ -6996,8 +6997,13 @@
    "url": "https://tdmmfamily.co.uk/products/needoh-jelly-hops"
   },
   "TDMM Family|needoh-nice-cube": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://tdmmfamily.co.uk/cart/57827490824536:1",
+   "options": {
+    "57827490824536": "Blue",
+    "57953141358936": "Pink",
+    "57953141391704": "Purple"
+   },
    "price": "£13.00",
    "title": "Needoh Nice Cube",
    "url": "https://tdmmfamily.co.uk/products/needoh-nice-cube"
