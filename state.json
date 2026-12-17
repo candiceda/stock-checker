@@ -36,7 +36,8 @@
   "stock|Roskai|scrunchems marshmallow squishy": 1797375959.3583193,
   "stock|TDMM Family|needoh nice cube": 1797505515.5635471,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797433176.5009427,
-  "stock|The Fidget Works|scrunchems marshmallow squishy": 1797354037.6404538
+  "stock|The Fidget Works|scrunchems marshmallow squishy": 1797354037.6404538,
+  "stock|The Kid Collective|needoh cool cats teenie multi-pack": 1797511170.1721165
  },
  "baselined": [
   "Bigjigs Toys",
@@ -429,11 +430,11 @@
  },
  "full_scan_slot": 998617,
  "last_checked": {
-  "Austins": 1797510659.3174586,
-  "Hobbycraft": 1797510659.3170798,
-  "John Lewis": 1797510659.3170617,
-  "Toytown": 1797510659.3149202,
-  "Urban Outfitters": 1797510659.3163867
+  "Austins": 1797511170.2164674,
+  "Hobbycraft": 1797511170.216063,
+  "John Lewis": 1797511170.2160542,
+  "Toytown": 1797511170.2147121,
+  "Urban Outfitters": 1797511170.215749
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -7668,8 +7669,11 @@
    "url": "https://thekidcollective.co.uk/products/needoh-colour-changing"
   },
   "The Kid Collective|needoh-cool-cats-teenie-multi-pack": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thekidcollective.co.uk/cart/56853252407631:1",
+   "options": {
+    "56853252407631": "Default Title"
+   },
    "price": "£8.95",
    "title": "NeeDoh Cool Cats Teenie Multi-Pack",
    "url": "https://thekidcollective.co.uk/products/needoh-cool-cats-teenie-multi-pack"
