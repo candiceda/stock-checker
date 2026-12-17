@@ -8,6 +8,7 @@
   "listing|Roskai|needoh nice cream cone sensory fidget": 1797454938.3153248,
   "listing|Roskai|needoh peace o’cake sensory fidget": 1797454775.9217997,
   "listing|The Dyslexia Shop|needoh nice cream cone": 1797519032.3697872,
+  "listing|Toys4you|needoh nice berg swirl giant marbled fidget cube (random colour supplied)": 1797526853.5877578,
   "stock|Ali's Sensory Boxes|needoh peace o’ cake": 1797356855.8081985,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797522213.1068246,
   "stock|Bigjigs Toys|needoh squisher the reindoh - squishy reindeer christmas fidget toy for kids": 1797520540.3625896,
@@ -26,6 +27,7 @@
   "stock|JKDIRECT|needoh mello mallo": 1797360284.4215267,
   "stock|JKDIRECT|needoh nice berg blue": 1797360414.570765,
   "stock|JKDIRECT|needoh nice ice baby 4 pack": 1797360549.275787,
+  "stock|JKDIRECT|needoh peace o’cake": 1797526853.77969,
   "stock|JKDIRECT|needoh sugar skull cats": 1797360064.0699344,
   "stock|JKDIRECT|needoh teenie cool kittens 4 pack": 1797360414.3875759,
   "stock|JKDIRECT|needoh teenie fuzzball 3 pack": 1797360414.2028482,
@@ -45,7 +47,6 @@
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797514150.767451,
   "stock|The Dyslexia Shop|needoh gumdrop": 1797522491.3584619,
   "stock|The Dyslexia Shop|needoh teenie singles nice ice baby": 1797514305.9418056,
-  "stock|The Fidget Works|scrunchems marshmallow squishy": 1797354037.6404538,
   "stock|The Kid Collective|needoh cool cats teenie multi-pack": 1797511170.1721165,
   "stock|Toys4you|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797516466.214975
  },
@@ -421,10 +422,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1797521675.3412876,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -441,11 +438,11 @@
  },
  "full_scan_slot": 998625,
  "last_checked": {
-  "Austins": 1797526338.724472,
-  "Hobbycraft": 1797526338.724171,
-  "John Lewis": 1797526338.7241595,
-  "Toytown": 1797526325.2350948,
-  "Urban Outfitters": 1797526331.9671507
+  "Austins": 1797526853.8911085,
+  "Hobbycraft": 1797526853.890725,
+  "John Lewis": 1797526853.8907065,
+  "Toytown": 1797526853.5870461,
+  "Urban Outfitters": 1797526853.779368
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -4763,6 +4760,16 @@
    "title": "NeeDoh Nice-Sicle - Random Colour",
    "url": "https://jkdirectstore.com/products/needoh-nice-sicle"
   },
+  "JKDIRECT|needoh-peace-o-cake": {
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56475638563143:1",
+   "options": {
+    "56475638563143": "Default Title"
+   },
+   "price": "£26.00",
+   "title": "NeeDoh Peace O’Cake",
+   "url": "https://jkdirectstore.com/products/needoh-peace-o-cake"
+  },
   "JKDIRECT|needoh-pink-bundle-5-items-included": {
    "available": false,
    "options": {},
@@ -8384,6 +8391,13 @@
    "price": "£22.00",
    "title": "NeeDoh Mello Mallo Stress Ball",
    "url": "https://www.toys4you.co.uk/products/needoh-mello-mallo-stress-ball"
+  },
+  "Toys4you|needoh-nice-berg-swirl-giant-marbled-fidget-cube": {
+   "available": false,
+   "options": {},
+   "price": "£43.00",
+   "title": "NeeDoh Nice Berg Swirl Giant Marbled Fidget Cube (Random Colour Supplied)",
+   "url": "https://www.toys4you.co.uk/products/needoh-nice-berg-swirl-giant-marbled-fidget-cube"
   },
   "Toys4you|needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy": {
    "available": true,
