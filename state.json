@@ -29,6 +29,7 @@
   "stock|Roskai|needoh nice cream cone sensory fidget": 1797459395.5887563,
   "stock|Roskai|needoh peace o’cake sensory fidget": 1797459395.827951,
   "stock|Roskai|scrunchems marshmallow squishy": 1797375959.3583193,
+  "stock|Science Museum Shop|needoh nice cube swirl - squish sensory toy": 1797536238.2243946,
   "stock|Scribbler|needoh nice cube stress ball": 1797522025.6029413,
   "stock|Scribbler|needoh nice cube swirl": 1797522147.037002,
   "stock|Scribbler|needoh snow crunch stress ball": 1797522025.6376896,
@@ -318,7 +319,9 @@
    "scrunchems-marshmallow-squishy",
    "speks-tree-gump-24-units-with-display-christmas-the-memory-gel-stress-ball-sensory-fidget"
   ],
-  "Science Museum Shop": [],
+  "Science Museum Shop": [
+   "needoh-swirl-nice-cube"
+  ],
   "Scribbler": [
    "nee-doh-snow-crunch-stress-ball-rt6245",
    "needoh-candy-swirl-nice-cube",
@@ -6727,6 +6730,16 @@
    "price": "£15.00",
    "title": "NeeDoh Niceberg Large Cube - Super Solid Squish Sensory Toy",
    "url": "https://shop.sciencemuseum.org.uk/products/needoh-niceberg"
+  },
+  "Science Museum Shop|needoh-swirl-nice-cube": {
+   "available": true,
+   "checkout": "https://shop.sciencemuseum.org.uk/cart/60805980455296:1",
+   "options": {
+    "60805980455296": "NA / NA"
+   },
+   "price": "£7.00",
+   "title": "NeeDoh Nice Cube Swirl - Squish Sensory Toy",
+   "url": "https://shop.sciencemuseum.org.uk/products/needoh-swirl-nice-cube"
   },
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
