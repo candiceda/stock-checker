@@ -180,6 +180,7 @@
    "needoh-donut-colour-picked-at-random",
    "needoh-jelly-squish-pink-blue-or-purple",
    "needoh-mello-mallo-classic-groovy-soft-pastel-marshmellow-squishy",
+   "needoh-nice-berg-swirl-fidget-toy-squish",
    "needoh-nice-cream-squishy-fidget-toy-one-colour-picked-at-random",
    "needoh-nice-ice-baby-cube",
    "needoh-nice-ice-baby-fidget-toy-4-pack",
@@ -191,8 +192,7 @@
    "needoh-swirl-cube-set-of-4",
    "needoh-teenie-needoh-fuzz-ball-3-pack",
    "scrunchems-marshmallow-foam-squishy",
-   "super-needoh-fuzzball",
-   "needoh-nice-berg-swirl-fidget-toy-squish"
+   "super-needoh-fuzzball"
   ],
   "Funky Fidgets": [
    "colour-change-needoh-1",
@@ -441,7 +441,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998635,
+ "full_scan_slot": 998636,
  "last_checked": {
   "Austins": 1797544888.4509134,
   "Hobbycraft": 1797544888.450451,
