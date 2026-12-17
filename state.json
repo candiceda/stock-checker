@@ -7,6 +7,7 @@
   "listing|Roskai|christmas mixed squishy bundle including needoh christmas themed (5 items in total)": 1797445299.2110612,
   "listing|Roskai|needoh nice cream cone sensory fidget": 1797454938.3153248,
   "listing|Roskai|needoh peace o’cake sensory fidget": 1797454775.9217997,
+  "listing|The Dyslexia Shop|needoh nice cream cone": 1797519032.3697872,
   "stock|Ali's Sensory Boxes|needoh peace o’ cake": 1797356855.8081985,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797410461.8930893,
   "stock|Bigjigs Toys|needoh teenie swirl multipack - mini stress ball toys, kids' sensory toy packs": 1797415371.0790005,
@@ -7410,6 +7411,13 @@
    "price": "£13.99",
    "title": "NeeDoh Nice Berg Swirl",
    "url": "https://www.thedyslexiashop.co.uk/products/needoh-nice-berg-swirl"
+  },
+  "The Dyslexia Shop|needoh-nice-cream-cone": {
+   "available": false,
+   "options": {},
+   "price": "£8.99",
+   "title": "NeeDoh Nice Cream Cone",
+   "url": "https://www.thedyslexiashop.co.uk/products/needoh-nice-cream-cone"
   },
   "The Dyslexia Shop|needoh-panic-pete": {
    "available": false,
