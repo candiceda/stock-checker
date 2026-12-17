@@ -12,6 +12,7 @@
   "stock|Bigjigs Toys|needoh squisher the reindoh - squishy reindeer christmas fidget toy for kids": 1797520540.3625896,
   "stock|Bigjigs Toys|needoh teenie swirl multipack - mini stress ball toys, kids' sensory toy packs": 1797415371.0790005,
   "stock|Cloud Nine Boutique|needoh dream drop raindrop squishy fidget toy (pre-order)": 1797374358.3061619,
+  "stock|Cloud Nine Boutique|needoh sploot splat super solid squish fidget toy": 1797536583.6438446,
   "stock|Cloud Nine Boutique|needoh teenie fuzzball velvet squeeze groovy squishy fidget toy 3 pack": 1797535887.928356,
   "stock|Fidget Fables|needoh peace o' cake": 1797418844.9883914,
   "stock|Funhouse Toys|needoh cool kittens teenie velvet squeeze mini cat fidget toy 4 pack": 1797437544.7970636,
@@ -436,11 +437,11 @@
  },
  "full_scan_slot": 998631,
  "last_checked": {
-  "Austins": 1797536112.263763,
-  "Hobbycraft": 1797536112.2634785,
-  "John Lewis": 1797536112.2634706,
-  "Toytown": 1797536112.262186,
-  "Urban Outfitters": 1797536112.2630978
+  "Austins": 1797536583.8954115,
+  "Hobbycraft": 1797536583.8952339,
+  "John Lewis": 1797536583.8952255,
+  "Toytown": 1797536583.643688,
+  "Urban Outfitters": 1797536583.8949425
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -1992,10 +1993,13 @@
    "url": "https://cloudnineboutique.net/products/needoh-snow-ball-crunch-squishy-fidget-toy"
   },
   "Cloud Nine Boutique|needoh-sploot-splat-super-solid-squish-fidget-toy": {
-   "available": false,
-   "options": {},
-   "price": "£15.00",
-   "title": "NeeDoh Sploot Splat Super Solid Squish Fidget Toy (Pre-Order)",
+   "available": true,
+   "checkout": "https://cloudnineboutique.net/cart/54693704466765:1",
+   "options": {
+    "54693704466765": "Default Title"
+   },
+   "price": "£12.00",
+   "title": "NeeDoh Sploot Splat Super Solid Squish Fidget Toy",
    "url": "https://cloudnineboutique.net/products/needoh-sploot-splat-super-solid-squish-fidget-toy"
   },
   "Cloud Nine Boutique|needoh-squeezza-pizza-shaped-groovy-squishy-fidget-toy": {
