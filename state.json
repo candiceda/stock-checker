@@ -22,7 +22,6 @@
   "stock|JKDIRECT|needoh fuzzball (all variants) w/ sticker sheet": 1797360414.7577827,
   "stock|JKDIRECT|needoh groovy fruit": 1797424974.0249722,
   "stock|JKDIRECT|needoh gumdrop": 1797360549.0934534,
-  "stock|JKDIRECT|needoh mello mallo": 1797360284.4215267,
   "stock|JKDIRECT|needoh nice berg blue": 1797360414.570765,
   "stock|JKDIRECT|needoh nice ice baby 4 pack": 1797360549.275787,
   "stock|JKDIRECT|needoh peace o’cake": 1797526853.77969,
@@ -440,11 +439,11 @@
  },
  "full_scan_slot": 998629,
  "last_checked": {
-  "Austins": 1797532739.289069,
-  "Hobbycraft": 1797532739.2888079,
-  "John Lewis": 1797532739.288799,
-  "Toytown": 1797532739.2875116,
-  "Urban Outfitters": 1797532739.2883823
+  "Austins": 1797533205.3129275,
+  "Hobbycraft": 1797533205.3126614,
+  "John Lewis": 1797533205.3126528,
+  "Toytown": 1797533205.3112562,
+  "Urban Outfitters": 1797533205.3122416
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
