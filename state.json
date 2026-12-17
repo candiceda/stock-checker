@@ -411,6 +411,10 @@
    "since": 1793206714.6797936,
    "warned": true
   },
+  "Isaac's Treasures": {
+   "since": 1797473344.974183,
+   "warned": false
+  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -4661,7 +4665,7 @@
     "55478227239239": "Pink",
     "55478227272007": "Purple"
    },
-   "price": "£13.00",
+   "price": "£14.00",
    "title": "NeeDoh Nice Ice Baby",
    "url": "https://jkdirectstore.com/products/needoh-nice-ice-baby"
   },
@@ -4894,14 +4898,14 @@
   "JKDIRECT|needoh-teenie-glow-in-the-dark": {
    "available": false,
    "options": {},
-   "price": "£13.00",
+   "price": "£14.00",
    "title": "NeeDoh Teenie Glow In The Dark",
    "url": "https://jkdirectstore.com/products/needoh-teenie-glow-in-the-dark"
   },
   "JKDIRECT|needoh-teenie-groovy-glob": {
    "available": false,
    "options": {},
-   "price": "£13.00",
+   "price": "£14.00",
    "title": "NeeDoh Teenie Groovy Glob",
    "url": "https://jkdirectstore.com/products/needoh-teenie-groovy-glob"
   },
@@ -6688,7 +6692,7 @@
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£11.70",
+   "price": "£11.71",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
@@ -6702,7 +6706,7 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.51",
+   "price": "£19.52",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
