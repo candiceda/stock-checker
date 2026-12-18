@@ -528,6 +528,7 @@
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": 1796984708.6565976,
   "Jukupop|needoh-colour-change-stress-ball-fidget-sensory-toy": 1797516135.6536684,
+  "Jukupop|needoh-glow-in-the-dark-sensory-fidget-toy-for-stress-relief": 1797616401.79458,
   "Jukupop|needoh-nice-berg-3-5-jumbo-nice-cube-blue-sensory-squishy-fidget-toy-for-stress-relief": 1797601445.735098,
   "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": 1796984088.382327,
   "Jukupop|needoh-rainboh-teenie-fidget-toy-stress-relief-toy-for-kids-adults-rainbow-set-of-6-sensory-balls": 1797601410.0644052,
@@ -781,6 +782,7 @@
   },
   "Jukupop|needoh-glow-in-the-dark-sensory-fidget-toy-for-stress-relief": {
    "54399976702276": 1797601445.7351565,
+   "54399977816388": 1797616401.79458,
    "54399977849156": 1797601410.064437,
    "54399977881924": 1797601479.2456646,
    "54399977914692": 1797601410.064437
@@ -5657,11 +5659,8 @@
    "url": "https://jukupop.com/products/needoh-glitter-glow-nice-cube-sensory-fidget-toy"
   },
   "Jukupop|needoh-glow-in-the-dark-sensory-fidget-toy-for-stress-relief": {
-   "available": true,
-   "checkout": "https://jukupop.com/cart/54399977816388:1",
-   "options": {
-    "54399977816388": "Green"
-   },
+   "available": false,
+   "options": {},
    "price": "£7.99",
    "title": "Needoh Glow In the Dark Sensory Fidget Toy For Stress Relief",
    "url": "https://jukupop.com/products/needoh-glow-in-the-dark-sensory-fidget-toy-for-stress-relief"
