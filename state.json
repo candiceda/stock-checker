@@ -48,6 +48,7 @@
   "stock|Scribbler|teenie needoh fuzz ball": 1797522025.5592897,
   "stock|TDMM Family|needoh nice cube": 1797505515.5635471,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797600712.075405,
+  "stock|The Dyslexia Shop|needoh": 1797610652.6060436,
   "stock|The Dyslexia Shop|needoh gumdrop": 1797522491.3584619,
   "stock|The Dyslexia Shop|needoh teenie singles nice ice baby": 1797514305.9418056,
   "stock|The Kid Collective|needoh cool cats teenie multi-pack": 1797511170.1721165,
@@ -457,11 +458,11 @@
  },
  "full_scan_slot": 998672,
  "last_checked": {
-  "Austins": 1797610177.6167452,
-  "Hobbycraft": 1797610177.6165063,
-  "John Lewis": 1797610177.6164987,
-  "Toytown": 1797610177.6152766,
-  "Urban Outfitters": 1797610177.616109
+  "Austins": 1797610652.7752628,
+  "Hobbycraft": 1797610652.775035,
+  "John Lewis": 1797610652.775028,
+  "Toytown": 1797610652.7741516,
+  "Urban Outfitters": 1797610652.774773
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -7430,8 +7431,11 @@
    "url": "https://www.thedyslexiashop.co.uk/products/mello-mallo-needoh"
   },
   "The Dyslexia Shop|needoh": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.thedyslexiashop.co.uk/cart/45314322366713:1",
+   "options": {
+    "45314322366713": "Default Title"
+   },
    "price": "£6.98",
    "title": "Needoh",
    "url": "https://www.thedyslexiashop.co.uk/products/needoh"
