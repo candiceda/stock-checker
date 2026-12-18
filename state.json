@@ -23,6 +23,7 @@
   "stock|Funky Fidgets|needoh nice cream cone": 1797447643.1404803,
   "stock|Funky Fidgets|needoh peace o’cake": 1797447642.881904,
   "stock|JKDIRECT|needoh 2026 advent calendar – individual fidgets & replacement pieces": 1797505987.9403749,
+  "stock|JKDIRECT|needoh good vibes only heart - random colour": 1797583030.347637,
   "stock|JKDIRECT|needoh groovy fruit": 1797424974.0249722,
   "stock|JKDIRECT|needoh peace o’cake": 1797526853.77969,
   "stock|JKDIRECT|needoh teenie cool kittens 4 pack": 1797553300.7075205,
@@ -288,7 +289,8 @@
    "speks-gump-tree",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh"
+   "world-s-smallest-needoh",
+   "needoh-good-vibes-only-heart-random-colour"
   ],
   "Jadlam Toys": [],
   "Jukupop": [
@@ -4620,6 +4622,16 @@
    "title": "NeeDoh Gobs Of Globs 18 Teenie Groovy Globs - 18 NEEDOHS IN 1!",
    "url": "https://jkdirectstore.com/products/needoh-gobs-of-globs-18-teenie-groovy-globs"
   },
+  "JKDIRECT|needoh-good-vibes-only-heart-random-colour": {
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56492671271239:1",
+   "options": {
+    "56492671271239": "Default Title"
+   },
+   "price": "£27.00",
+   "title": "NeeDoh Good Vibes Only Heart - Random Colour",
+   "url": "https://jkdirectstore.com/products/needoh-good-vibes-only-heart-random-colour"
+  },
   "JKDIRECT|needoh-green-bundle-4-items-included": {
    "available": false,
    "options": {},
@@ -4720,8 +4732,9 @@
   },
   "JKDIRECT|needoh-mellow-mallow": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55526767755591:1",
+   "checkout": "https://jkdirectstore.com/cart/55506064802119:1",
    "options": {
+    "55506064802119": "Yellow",
     "55526767755591": "Pink"
    },
    "price": "£27.00",
