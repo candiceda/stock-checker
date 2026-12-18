@@ -26,6 +26,7 @@
   "stock|JKDIRECT|needoh good vibes only heart - random colour": 1797583030.347637,
   "stock|JKDIRECT|needoh groovy fruit": 1797424974.0249722,
   "stock|JKDIRECT|needoh knittens": 1797586232.818754,
+  "stock|JKDIRECT|needoh nice lump of coal - us exclusive": 1797586417.6601653,
   "stock|JKDIRECT|needoh peace o’cake": 1797526853.77969,
   "stock|JKDIRECT|needoh squisher the reindoh w/ sticker pack": 1797586232.5542204,
   "stock|JKDIRECT|needoh teenie cool kittens 4 pack": 1797553300.7075205,
@@ -266,6 +267,7 @@
    "needoh-purple-funky-pup-bundle-4-items-included",
    "needoh-snowball-crunch-bundle-w-sticker-pack",
    "needoh-sploot-splat-blue",
+   "needoh-squisher-the-reindoh-bundle-w-sticker-pack-blue",
    "needoh-sugar-skull-cats",
    "needoh-super-fuzzball",
    "needoh-super-groovy-glob-random-colour",
@@ -292,8 +294,7 @@
    "speks-gump-tree",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh",
-   "needoh-squisher-the-reindoh-bundle-w-sticker-pack-blue"
+   "world-s-smallest-needoh"
   ],
   "Jadlam Toys": [],
   "Jukupop": [
@@ -427,10 +428,6 @@
    "since": 1793206714.6797936,
    "warned": true
   },
-  "Isaac's Treasures": {
-   "since": 1797581136.058702,
-   "warned": false
-  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -445,7 +442,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998658,
+ "full_scan_slot": 998659,
  "last_checked": {
   "Austins": 1797586233.161774,
   "Hobbycraft": 1797586233.161576,
@@ -4822,9 +4819,12 @@
    "url": "https://jkdirectstore.com/products/needoh-nice-ice-baby-pink-bundle-4-items"
   },
   "JKDIRECT|needoh-nice-lump-of-coal-us-exclusive": {
-   "available": false,
-   "options": {},
-   "price": "£0.00",
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56323608084807:1",
+   "options": {
+    "56323608084807": "Default Title"
+   },
+   "price": "£66.00",
    "title": "NeeDoh Nice Lump Of Coal - US Exclusive",
    "url": "https://jkdirectstore.com/products/needoh-nice-lump-of-coal-us-exclusive"
   },
