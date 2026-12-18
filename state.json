@@ -12,7 +12,6 @@
   "listing|Toys4you|needoh nice berg swirl giant marbled fidget cube (random colour supplied)": 1797526853.5877578,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797522213.1068246,
   "stock|Bigjigs Toys|needoh squisher the reindoh - squishy reindeer christmas fidget toy for kids": 1797520540.3625896,
-  "stock|Bigjigs Toys|needoh teenie swirl multipack - mini stress ball toys, kids' sensory toy packs": 1797415371.0790005,
   "stock|Chocoloons|needoh niceberg swirl assortment": 1797547889.8607872,
   "stock|Cloud Nine Boutique|needoh sploot splat super solid squish fidget toy": 1797536583.6438446,
   "stock|Cloud Nine Boutique|needoh teenie fuzzball velvet squeeze groovy squishy fidget toy 3 pack": 1797535887.928356,
@@ -29,6 +28,7 @@
   "stock|JKDIRECT|needoh nice lump of coal - us exclusive": 1797587954.5028481,
   "stock|JKDIRECT|needoh peace o’cake": 1797526853.77969,
   "stock|JKDIRECT|needoh squisher the reindoh w/ sticker pack": 1797586232.5542204,
+  "stock|JKDIRECT|needoh stack pack pink - us exclusive": 1797588189.0368848,
   "stock|JKDIRECT|needoh teenie cool kittens 4 pack": 1797553300.7075205,
   "stock|Jukupop|needoh colour change stress ball fidget sensory toy": 1797515961.4037688,
   "stock|Jukupop|needoh nice berg 3.5\" - swirl - glitter & glow - jumbo nice cube blue - sensory squishy fidget toy for stress relief": 1797451875.0393016,
@@ -268,6 +268,7 @@
    "needoh-snowball-crunch-bundle-w-sticker-pack",
    "needoh-sploot-splat-blue",
    "needoh-squisher-the-reindoh-bundle-w-sticker-pack-blue",
+   "needoh-stack-pack-pink-us-exclusive",
    "needoh-sugar-skull-cats",
    "needoh-super-fuzzball",
    "needoh-super-groovy-glob-random-colour",
@@ -446,13 +447,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998659,
+ "full_scan_slot": 998660,
  "last_checked": {
-  "Austins": 1797587701.5137093,
-  "Hobbycraft": 1797587701.5134995,
-  "John Lewis": 1797587701.5134938,
-  "Toytown": 1797587701.512402,
-  "Urban Outfitters": 1797587701.513189
+  "Austins": 1797588189.2809668,
+  "Hobbycraft": 1797588189.280659,
+  "John Lewis": 1797588189.2806492,
+  "Toytown": 1797588189.035807,
+  "Urban Outfitters": 1797588189.0366585
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -4929,6 +4930,16 @@
    "price": "£42.00",
    "title": "Needoh Squisher the Reindoh Bundle w/ Sticker Pack - Pink",
    "url": "https://jkdirectstore.com/products/needoh-squisher-the-reindoh-bundle-w-sticker-pack-pink"
+  },
+  "JKDIRECT|needoh-stack-pack-pink-us-exclusive": {
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56494880325959:1",
+   "options": {
+    "56494880325959": "Default Title"
+   },
+   "price": "£79.00",
+   "title": "NeeDoh Stack Pack Pink - US Exclusive",
+   "url": "https://jkdirectstore.com/products/needoh-stack-pack-pink-us-exclusive"
   },
   "JKDIRECT|needoh-sugar-skull-cats": {
    "available": false,
