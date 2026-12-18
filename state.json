@@ -487,6 +487,7 @@
   "JKDIRECT|needoh-candy-swirl-bundle": 1797135654.047195,
   "JKDIRECT|needoh-colour-change-cube-random-colour": 1797098843.558622,
   "JKDIRECT|needoh-fuzzball-flower-power": 1797540303.801175,
+  "JKDIRECT|needoh-groovy-fruit": 1797588793.0090678,
   "JKDIRECT|needoh-gum-drop": 1797363726.45341,
   "JKDIRECT|needoh-gummy-bear": 1797245000.5738056,
   "JKDIRECT|needoh-nice-berg": 1797376661.7047288,
@@ -649,6 +650,9 @@
    "55435987550535": 1797431388.1777127,
    "55435987583303": 1797100440.1947865,
    "55435987648839": 1797540303.801175
+  },
+  "JKDIRECT|needoh-groovy-fruit": {
+   "55432983970119": 1797588793.0090678
   },
   "JKDIRECT|needoh-gum-drop": {
    "55506058346823": 1797158127.8090956,
@@ -4649,11 +4653,8 @@
    "url": "https://jkdirectstore.com/products/needoh-green-bundle-4-items-included"
   },
   "JKDIRECT|needoh-groovy-fruit": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55432983970119:1",
-   "options": {
-    "55432983970119": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£40.00",
    "title": "NeeDoh Groovy Fruit",
    "url": "https://jkdirectstore.com/products/needoh-groovy-fruit"
