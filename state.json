@@ -442,10 +442,6 @@
    "since": 1793206714.6797817,
    "warned": true
   },
-  "Tink n Stink": {
-   "since": 1797600913.1770084,
-   "warned": false
-  },
   "Toy-Box Hampshire": {
    "since": 1796484082.755796,
    "warned": true
@@ -458,11 +454,11 @@
  },
  "full_scan_slot": 998667,
  "last_checked": {
-  "Austins": 1797600712.3067157,
-  "Hobbycraft": 1797600712.30638,
-  "John Lewis": 1797600712.3063703,
-  "Toytown": 1797600712.0746183,
-  "Urban Outfitters": 1797600712.306028
+  "Austins": 1797601130.5449903,
+  "Hobbycraft": 1797601130.5445673,
+  "John Lewis": 1797601130.5445507,
+  "Toytown": 1797601130.5422783,
+  "Urban Outfitters": 1797601130.5439062
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
