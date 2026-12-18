@@ -625,6 +625,7 @@
    "56392807153991": 1797506110.8283668,
    "56392807219527": 1797507569.3167212,
    "56392807252295": 1797507569.3167212,
+   "56392807285063": 1797584955.370634,
    "56392807416135": 1797507569.3167212,
    "56392807448903": 1797507569.3167212
   },
@@ -4403,7 +4404,6 @@
     "56392735293767": "Day 12 - Peace Out",
     "56392807121223": "Day 13 - Groovy Shroom",
     "56392807186759": "Day 15 - Space Spinner",
-    "56392807285063": "Day 18 - Squishy Lips",
     "56392807317831": "Day 19 - Funky Toes",
     "56392807350599": "Day 20 - Flip Phone",
     "56392807383367": "Day 21 - Hide The Pickle",
@@ -4676,7 +4676,7 @@
    "options": {
     "55505951162695": "Default Title"
    },
-   "price": "£164.00",
+   "price": "£163.00",
    "title": "NeeDoh Hot Shots Football - RARE DISCONTINUED",
    "url": "https://jkdirectstore.com/products/needoh-hot-shots-football-rare-discontinued"
   },
@@ -6815,7 +6815,7 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£9.12",
+   "price": "£9.11",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
@@ -6836,7 +6836,7 @@
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£11.73",
+   "price": "£11.72",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
@@ -6857,7 +6857,7 @@
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£9.12",
+   "price": "£9.11",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
