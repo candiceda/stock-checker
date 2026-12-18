@@ -442,11 +442,11 @@
  },
  "full_scan_slot": 998639,
  "last_checked": {
-  "Austins": 1797551608.7222202,
-  "Hobbycraft": 1797551608.721904,
-  "John Lewis": 1797551608.721877,
-  "Toytown": 1797551608.719941,
-  "Urban Outfitters": 1797551608.7212846
+  "Austins": 1797552074.1739783,
+  "Hobbycraft": 1797552074.1736474,
+  "John Lewis": 1797552074.1736233,
+  "Toytown": 1797552074.1717112,
+  "Urban Outfitters": 1797552074.1730099
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -485,7 +485,9 @@
   "JKDIRECT|needoh-nice-berg": 1797376661.7047288,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
+  "JKDIRECT|needoh-nice-ice-baby-4-pack": 1797552074.1735651,
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": 1797275922.5305865,
+  "JKDIRECT|needoh-sugar-skull-cats": 1797552074.1735299,
   "JKDIRECT|needoh-swirl-4-pack": 1797242640.4658148,
   "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
   "JKDIRECT|needoh-teenie-cool-cats-3-pack": 1797267983.6038742,
@@ -646,6 +648,9 @@
   "JKDIRECT|needoh-gummy-bear": {
    "55665639424327": 1797245000.5738056
   },
+  "JKDIRECT|needoh-mellow-mallow": {
+   "55506064769351": 1797552074.1735592
+  },
   "JKDIRECT|needoh-nice-berg": {
    "55436028576071": 1797376661.7047288
   },
@@ -657,8 +662,14 @@
   "JKDIRECT|needoh-nice-cube-glow-random-colours": {
    "56099246670151": 1797174611.705489
   },
+  "JKDIRECT|needoh-nice-ice-baby-4-pack": {
+   "55652007575879": 1797552074.1735651
+  },
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": {
    "55392445497671": 1797275922.5305865
+  },
+  "JKDIRECT|needoh-sugar-skull-cats": {
+   "55436965904711": 1797552074.1735299
   },
   "JKDIRECT|needoh-super-fuzzball": {
    "55500721291591": 1797428364.028126
@@ -4705,9 +4716,8 @@
   },
   "JKDIRECT|needoh-mellow-mallow": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55506064769351:1",
+   "checkout": "https://jkdirectstore.com/cart/55526767755591:1",
    "options": {
-    "55506064769351": "Blue",
     "55526767755591": "Pink"
    },
    "price": "£27.00",
@@ -4775,11 +4785,8 @@
    "url": "https://jkdirectstore.com/products/needoh-nice-ice-baby"
   },
   "JKDIRECT|needoh-nice-ice-baby-4-pack": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55652007575879:1",
-   "options": {
-    "55652007575879": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£27.00",
    "title": "NeeDoh Nice Ice Baby 4 Pack",
    "url": "https://jkdirectstore.com/products/needoh-nice-ice-baby-4-pack"
@@ -4893,11 +4900,8 @@
    "url": "https://jkdirectstore.com/products/needoh-squisher-the-reindoh-bundle-w-sticker-pack-pink"
   },
   "JKDIRECT|needoh-sugar-skull-cats": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55436965904711:1",
-   "options": {
-    "55436965904711": "Variation #2"
-   },
+   "available": false,
+   "options": {},
    "price": "£40.00",
    "title": "NeeDoh Sugar Skull Cats",
    "url": "https://jkdirectstore.com/products/needoh-sugar-skull-cats"
