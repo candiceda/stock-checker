@@ -519,6 +519,7 @@
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": 1796984708.6565976,
   "Jukupop|needoh-colour-change-stress-ball-fidget-sensory-toy": 1797516135.6536684,
+  "Jukupop|needoh-nice-berg-3-5-jumbo-nice-cube-blue-sensory-squishy-fidget-toy-for-stress-relief": 1797601445.735098,
   "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": 1796984088.382327,
   "Jukupop|needoh-rainboh-teenie-fidget-toy-stress-relief-toy-for-kids-adults-rainbow-set-of-6-sensory-balls": 1797601410.0644052,
   "Jukupop|needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy": 1797543665.9333963,
@@ -753,11 +754,15 @@
    "54400003539268": 1797516032.4649382
   },
   "Jukupop|needoh-glow-in-the-dark-sensory-fidget-toy-for-stress-relief": {
+   "54399976702276": 1797601445.7351565,
+   "54399977816388": 1797601445.7351565,
    "54399977849156": 1797601410.064437,
    "54399977914692": 1797601410.064437
   },
   "Jukupop|needoh-nice-berg-3-5-jumbo-nice-cube-blue-sensory-squishy-fidget-toy-for-stress-relief": {
-   "56438694543684": 1797601427.4793258
+   "56438694543684": 1797601427.4793258,
+   "56438694576452": 1797601445.735098,
+   "56438694609220": 1797601445.735098
   },
   "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": {
    "57411892773188": 1796984088.382327
@@ -5635,10 +5640,8 @@
   },
   "Jukupop|needoh-glow-in-the-dark-sensory-fidget-toy-for-stress-relief": {
    "available": true,
-   "checkout": "https://jukupop.com/cart/54399977816388:1",
+   "checkout": "https://jukupop.com/cart/54399977881924:1",
    "options": {
-    "54399976702276": "Pink",
-    "54399977816388": "Green",
     "54399977881924": "Orange"
    },
    "price": "£7.99",
@@ -5674,12 +5677,8 @@
    "url": "https://jukupop.com/products/needoh-mello-mallo-sensory-squishy-colour-change-fidget-toy"
   },
   "Jukupop|needoh-nice-berg-3-5-jumbo-nice-cube-blue-sensory-squishy-fidget-toy-for-stress-relief": {
-   "available": true,
-   "checkout": "https://jukupop.com/cart/56438694576452:1",
-   "options": {
-    "56438694576452": "Nice Berg Swirl - Purple",
-    "56438694609220": "Nice Berg Swirl - Orange"
-   },
+   "available": false,
+   "options": {},
    "price": "£14.99",
    "title": "NeeDoh Nice Berg 3.5\" - Swirl - Glitter & Glow - Jumbo Nice Cube Blue - Sensory Squishy Fidget Toy For Stress Relief",
    "url": "https://jukupop.com/products/needoh-nice-berg-3-5-jumbo-nice-cube-blue-sensory-squishy-fidget-toy-for-stress-relief"
