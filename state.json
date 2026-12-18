@@ -423,6 +423,10 @@
    "since": 1793206714.6797936,
    "warned": true
   },
+  "Isaac's Treasures": {
+   "since": 1797575465.755381,
+   "warned": false
+  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -437,7 +441,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998652,
+ "full_scan_slot": 998653,
  "last_checked": {
   "Austins": 1797575321.1408389,
   "Hobbycraft": 1797575321.140598,
