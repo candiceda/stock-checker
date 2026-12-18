@@ -490,6 +490,7 @@
   "JKDIRECT|needoh-groovy-fruit": 1797588793.0090678,
   "JKDIRECT|needoh-gum-drop": 1797363726.45341,
   "JKDIRECT|needoh-gummy-bear": 1797245000.5738056,
+  "JKDIRECT|needoh-knittens": 1797588920.5208297,
   "JKDIRECT|needoh-nice-berg": 1797376661.7047288,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
@@ -661,6 +662,9 @@
   },
   "JKDIRECT|needoh-gummy-bear": {
    "55665639424327": 1797245000.5738056
+  },
+  "JKDIRECT|needoh-knittens": {
+   "55669341323591": 1797588920.5208297
   },
   "JKDIRECT|needoh-mellow-mallow": {
    "55506064769351": 1797552074.1735592
@@ -4728,11 +4732,8 @@
    "url": "https://jkdirectstore.com/products/needoh-jelly-squish-pink"
   },
   "JKDIRECT|needoh-knittens": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55669341323591:1",
-   "options": {
-    "55669341323591": "Green"
-   },
+   "available": false,
+   "options": {},
    "price": "£33.00",
    "title": "NeeDoh Knittens",
    "url": "https://jkdirectstore.com/products/needoh-knittens"
