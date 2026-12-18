@@ -13,8 +13,12 @@
   "stock|Bigjigs Toys|needoh squisher the reindoh - squishy reindeer christmas fidget toy for kids": 1797520540.3625896,
   "stock|Chocoloons|needoh niceberg swirl assortment": 1797547889.8607872,
   "stock|Cloud Nine Boutique|needoh classic groovy squishy fidget toy": 1797629980.6945255,
+  "stock|Cloud Nine Boutique|needoh mello mallo marshmallow groovy squishy fidget toy (pre-order)": 1797635907.1157327,
+  "stock|Cloud Nine Boutique|needoh niceberg swirl super solid squish large ice cube fidget toy (pre-order)": 1797635906.6571822,
   "stock|Cloud Nine Boutique|needoh sploot splat super solid squish fidget toy": 1797621912.9248495,
+  "stock|Cloud Nine Boutique|needoh teenie cool cats squishy fidget toy 3 pack (pre-order)": 1797635906.8827288,
   "stock|Cloud Nine Boutique|needoh teenie fuzzball velvet squeeze groovy squishy fidget toy 3 pack": 1797535887.928356,
+  "stock|Cloud Nine Boutique|needoh teenie hot shots sports ball fidget toy 4 pack (pre-order)": 1797635906.2858844,
   "stock|Cloud Nine Boutique|teenie needoh nice ice baby inc 1 cube (colour choosen at random)": 1797536712.0986447,
   "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797615569.1713982,
   "stock|Funky Fidgets|needoh nice cream cone": 1797629586.2156637,
@@ -1996,8 +2000,11 @@
    "url": "https://cloudnineboutique.net/products/needoh-lava-squish-n-flow-classic-lamp-squishy-fidget-toy"
   },
   "Cloud Nine Boutique|needoh-mello-mallo-marshmallow-groovy-squishy-fidget-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://cloudnineboutique.net/cart/54693725438285:1",
+   "options": {
+    "54693725438285": "Default Title"
+   },
    "price": "£15.00",
    "title": "NeeDoh Mello Mallo Marshmallow Groovy Squishy Fidget Toy (Pre-Order)",
    "url": "https://cloudnineboutique.net/products/needoh-mello-mallo-marshmallow-groovy-squishy-fidget-toy"
@@ -2073,8 +2080,11 @@
    "url": "https://cloudnineboutique.net/products/needoh-niceberg-super-solid-squish-large-ice-cube-fidget-toy"
   },
   "Cloud Nine Boutique|needoh-niceberg-swirl-super-solid-squish-large-ice-cube-fidget-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://cloudnineboutique.net/cart/54693705154893:1",
+   "options": {
+    "54693705154893": "Default Title"
+   },
    "price": "£18.00",
    "title": "NeeDoh Niceberg Swirl Super Solid Squish Large Ice Cube Fidget Toy (Pre-Order)",
    "url": "https://cloudnineboutique.net/products/needoh-niceberg-swirl-super-solid-squish-large-ice-cube-fidget-toy"
@@ -2178,8 +2188,11 @@
    "url": "https://cloudnineboutique.net/products/needoh-teenie-classic-groovy-squishy-fidget-toy-3-pack"
   },
   "Cloud Nine Boutique|needoh-teenie-cool-cats-squishy-fidget-toy-3-pack": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://cloudnineboutique.net/cart/54693701845325:1",
+   "options": {
+    "54693701845325": "Default Title"
+   },
    "price": "£18.00",
    "title": "NeeDoh Teenie Cool Cats Squishy Fidget Toy 3 Pack (Pre-Order)",
    "url": "https://cloudnineboutique.net/products/needoh-teenie-cool-cats-squishy-fidget-toy-3-pack"
@@ -2216,8 +2229,11 @@
    "url": "https://cloudnineboutique.net/products/needoh-teenie-fuzzball-velvet-squeeze-groovy-squishy-fidget-toy-3-pack"
   },
   "Cloud Nine Boutique|needoh-teenie-hot-shots-sports-ball-fidget-toy-4-pack": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://cloudnineboutique.net/cart/54693685920077:1",
+   "options": {
+    "54693685920077": "Default Title"
+   },
    "price": "£15.00",
    "title": "NeeDoh Teenie Hot Shots Sports Ball Fidget Toy 4 Pack (Pre-Order)",
    "url": "https://cloudnineboutique.net/products/needoh-teenie-hot-shots-sports-ball-fidget-toy-4-pack"
