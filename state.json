@@ -25,7 +25,9 @@
   "stock|JKDIRECT|needoh 2026 advent calendar – individual fidgets & replacement pieces": 1797505987.9403749,
   "stock|JKDIRECT|needoh good vibes only heart - random colour": 1797583030.347637,
   "stock|JKDIRECT|needoh groovy fruit": 1797424974.0249722,
+  "stock|JKDIRECT|needoh knittens": 1797586232.818754,
   "stock|JKDIRECT|needoh peace o’cake": 1797526853.77969,
+  "stock|JKDIRECT|needoh squisher the reindoh w/ sticker pack": 1797586232.5542204,
   "stock|JKDIRECT|needoh teenie cool kittens 4 pack": 1797553300.7075205,
   "stock|Jukupop|needoh colour change stress ball fidget sensory toy": 1797515961.4037688,
   "stock|Jukupop|needoh nice berg 3.5\" - swirl - glitter & glow - jumbo nice cube blue - sensory squishy fidget toy for stress relief": 1797451875.0393016,
@@ -290,7 +292,8 @@
    "speks-gump-tree",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh"
+   "world-s-smallest-needoh",
+   "needoh-squisher-the-reindoh-bundle-w-sticker-pack-blue"
   ],
   "Jadlam Toys": [],
   "Jukupop": [
@@ -444,11 +447,11 @@
  },
  "full_scan_slot": 998658,
  "last_checked": {
-  "Austins": 1797585764.6867769,
-  "Hobbycraft": 1797585764.6866093,
-  "John Lewis": 1797585764.6866028,
-  "Toytown": 1797585764.6856697,
-  "Urban Outfitters": 1797585764.6863577
+  "Austins": 1797586233.161774,
+  "Hobbycraft": 1797586233.161576,
+  "John Lewis": 1797586233.161567,
+  "Toytown": 1797586232.5532148,
+  "Urban Outfitters": 1797586232.5540407
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -4718,8 +4721,11 @@
    "url": "https://jkdirectstore.com/products/needoh-jelly-squish-pink"
   },
   "JKDIRECT|needoh-knittens": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55669341323591:1",
+   "options": {
+    "55669341323591": "Green"
+   },
    "price": "£33.00",
    "title": "NeeDoh Knittens",
    "url": "https://jkdirectstore.com/products/needoh-knittens"
@@ -4900,9 +4906,12 @@
    "url": "https://jkdirectstore.com/products/needoh-sploot-splat-blue"
   },
   "JKDIRECT|needoh-squisher-the-reindoh-bundle-w-sticker-pack-blue": {
-   "available": false,
-   "options": {},
-   "price": "£41.00",
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55478002352455:1",
+   "options": {
+    "55478002352455": "Blue"
+   },
+   "price": "£40.00",
    "title": "NeeDoh Squisher the Reindoh w/ Sticker Pack",
    "url": "https://jkdirectstore.com/products/needoh-squisher-the-reindoh-bundle-w-sticker-pack-blue"
   },
