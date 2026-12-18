@@ -35,10 +35,11 @@
   "stock|JKDIRECT|needoh teenie cool kittens 4 pack": 1797553300.7075205,
   "stock|JKDIRECT|rare mystery needoh! - coal, gingerbread man + more": 1797594072.934774,
   "stock|Jukupop|needoh colour change stress ball fidget sensory toy": 1797515961.4037688,
-  "stock|Jukupop|needoh nice berg 3.5\" - swirl - glitter & glow - jumbo nice cube blue - sensory squishy fidget toy for stress relief": 1797451875.0393016,
+  "stock|Jukupop|needoh glow in the dark sensory fidget toy for stress relief": 1797601278.1177056,
+  "stock|Jukupop|needoh nice berg 3.5\" - swirl - glitter & glow - jumbo nice cube blue - sensory squishy fidget toy for stress relief": 1797601277.6720471,
   "stock|Jukupop|needoh rainboh teenie fidget toy - stress relief toy for kids & adults - rainbow set of 6 sensory balls": 1797543596.0507479,
   "stock|Jukupop|needoh teenie fuzz ball (3 pack)- mini fuzzy sensory toy": 1797543595.5873337,
-  "stock|Jukupop|needoh® nice cream cone – sensory squishy fidget toy": 1797543595.8306983,
+  "stock|Jukupop|needoh® nice cream cone – sensory squishy fidget toy": 1797601277.8890686,
   "stock|Roskai|christmas mixed squishy bundle including needoh christmas themed (5 items in total)": 1797459267.7018948,
   "stock|Roskai|needoh nice cream cone sensory fidget": 1797459395.5887563,
   "stock|Roskai|needoh peace o’cake sensory fidget": 1797459395.827951,
@@ -518,12 +519,10 @@
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": 1796984708.6565976,
   "Jukupop|needoh-colour-change-stress-ball-fidget-sensory-toy": 1797516135.6536684,
-  "Jukupop|needoh-nice-berg-3-5-jumbo-nice-cube-blue-sensory-squishy-fidget-toy-for-stress-relief": 1797451925.712706,
   "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": 1796984088.382327,
   "Jukupop|needoh-rainboh-teenie-fidget-toy-stress-relief-toy-for-kids-adults-rainbow-set-of-6-sensory-balls": 1797543648.0360916,
   "Jukupop|needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy": 1797543665.9333963,
   "Jukupop|needoh-teenie-fuzz-ball-multipack-sensory-fidget-toy": 1797329238.4965196,
-  "Jukupop|needoh®-nice-cream-cone-sensory-squishy-fidget-toy": 1797543665.9334252,
   "Jukupop|speks-gump-christmas-tree": 1796982196.3547282,
   "Jukupop|teenie-needoh-cool-cats-fidget-toy-set-pack-of-3-sensory-toy": 1797329176.2333179,
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": 1796870438.7970104,
@@ -753,9 +752,6 @@
    "54400003506500": 1797516135.6536684,
    "54400003539268": 1797516032.4649382
   },
-  "Jukupop|needoh-nice-berg-3-5-jumbo-nice-cube-blue-sensory-squishy-fidget-toy-for-stress-relief": {
-   "56438694609220": 1797451925.712706
-  },
   "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": {
    "57411892773188": 1796984088.382327
   },
@@ -767,11 +763,6 @@
   },
   "Jukupop|needoh-teenie-fuzz-ball-multipack-sensory-fidget-toy": {
    "56734343299396": 1797329238.4965196
-  },
-  "Jukupop|needoh®-nice-cream-cone-sensory-squishy-fidget-toy": {
-   "57991083721028": 1797543665.9334252,
-   "57991083753796": 1797543665.9334252,
-   "57991083786564": 1797543665.9334252
   },
   "Jukupop|speks-gump-christmas-tree": {
    "57951782469956": 1796982196.3547282
@@ -5632,8 +5623,15 @@
    "url": "https://jukupop.com/products/needoh-glitter-glow-nice-cube-sensory-fidget-toy"
   },
   "Jukupop|needoh-glow-in-the-dark-sensory-fidget-toy-for-stress-relief": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jukupop.com/cart/54399977849156:1",
+   "options": {
+    "54399976702276": "Pink",
+    "54399977816388": "Green",
+    "54399977849156": "Blue",
+    "54399977881924": "Orange",
+    "54399977914692": "Purple"
+   },
    "price": "£7.99",
    "title": "Needoh Glow In the Dark Sensory Fidget Toy For Stress Relief",
    "url": "https://jukupop.com/products/needoh-glow-in-the-dark-sensory-fidget-toy-for-stress-relief"
@@ -5667,8 +5665,11 @@
    "url": "https://jukupop.com/products/needoh-mello-mallo-sensory-squishy-colour-change-fidget-toy"
   },
   "Jukupop|needoh-nice-berg-3-5-jumbo-nice-cube-blue-sensory-squishy-fidget-toy-for-stress-relief": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jukupop.com/cart/56438694609220:1",
+   "options": {
+    "56438694609220": "Nice Berg Swirl - Orange"
+   },
    "price": "£14.99",
    "title": "NeeDoh Nice Berg 3.5\" - Swirl - Glitter & Glow - Jumbo Nice Cube Blue - Sensory Squishy Fidget Toy For Stress Relief",
    "url": "https://jukupop.com/products/needoh-nice-berg-3-5-jumbo-nice-cube-blue-sensory-squishy-fidget-toy-for-stress-relief"
@@ -5772,8 +5773,13 @@
    "url": "https://jukupop.com/products/needoh®-melt-my-heart-sensory-squishy-fidget-toy"
   },
   "Jukupop|needoh®-nice-cream-cone-sensory-squishy-fidget-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jukupop.com/cart/57991083721028:1",
+   "options": {
+    "57991083721028": "pink",
+    "57991083753796": "Blue",
+    "57991083786564": "Orange"
+   },
    "price": "£7.99",
    "title": "NeeDoh® Nice Cream Cone – Sensory Squishy Fidget Toy",
    "url": "https://jukupop.com/products/needoh®-nice-cream-cone-sensory-squishy-fidget-toy"
