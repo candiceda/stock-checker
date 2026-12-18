@@ -760,6 +760,9 @@
   "Jukupop|needoh-teenie-fuzz-ball-multipack-sensory-fidget-toy": {
    "56734343299396": 1797329238.4965196
   },
+  "Jukupop|needoh®-nice-cream-cone-sensory-squishy-fidget-toy": {
+   "57991083721028": 1797601330.4756186
+  },
   "Jukupop|speks-gump-christmas-tree": {
    "57951782469956": 1796982196.3547282
   },
@@ -5775,9 +5778,8 @@
   },
   "Jukupop|needoh®-nice-cream-cone-sensory-squishy-fidget-toy": {
    "available": true,
-   "checkout": "https://jukupop.com/cart/57991083721028:1",
+   "checkout": "https://jukupop.com/cart/57991083753796:1",
    "options": {
-    "57991083721028": "pink",
     "57991083753796": "Blue",
     "57991083786564": "Orange"
    },
