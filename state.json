@@ -442,6 +442,10 @@
    "since": 1793206714.6797817,
    "warned": true
   },
+  "Tink n Stink": {
+   "since": 1797600913.1770084,
+   "warned": false
+  },
   "Toy-Box Hampshire": {
    "since": 1796484082.755796,
    "warned": true
@@ -452,7 +456,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998666,
+ "full_scan_slot": 998667,
  "last_checked": {
   "Austins": 1797600712.3067157,
   "Hobbycraft": 1797600712.30638,
