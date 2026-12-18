@@ -17,7 +17,7 @@
   "stock|Cloud Nine Boutique|needoh sploot splat super solid squish fidget toy": 1797536583.6438446,
   "stock|Cloud Nine Boutique|needoh teenie fuzzball velvet squeeze groovy squishy fidget toy 3 pack": 1797535887.928356,
   "stock|Cloud Nine Boutique|teenie needoh nice ice baby inc 1 cube (colour choosen at random)": 1797536712.0986447,
-  "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797598105.6708689,
+  "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797615569.1713982,
   "stock|Funky Fidgets|needoh cool cats 4pack": 1797447643.365939,
   "stock|Funky Fidgets|needoh nice cream cone": 1797447643.1404803,
   "stock|Funky Fidgets|needoh peace o’cake": 1797447642.881904,
@@ -480,7 +480,6 @@
   "Fidget Fables|needoh-teenie-cool-cats-3-pack": 1797333442.9293578,
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
   "Funhouse Toys|needoh-cool-cats-teenie-velvet-squeeze-mini-cat-fidget-toy-4-pack": 1797437672.9484777,
-  "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": 1797604528.3180017,
   "Funhouse Toys|needoh-swirl-cube-set-of-4": 1796925367.4475884,
   "Funky Fidgets|colour-change-needoh-1": 1797271299.8400183,
   "Funky Fidgets|needoh-cake": 1797447750.176254,
@@ -606,8 +605,6 @@
    "61053662986585": 1797437672.9484777
   },
   "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": {
-   "61170979963225": 1797604528.3180017,
-   "61170979995993": 1797604304.8316753,
    "61170980028761": 1797604304.8316753
   },
   "Funhouse Toys|needoh-swirl-cube-set-of-4": {
@@ -2731,8 +2728,12 @@
    "url": "https://funhousetoys.co.uk/products/needoh-mello-mallo-classic-groovy-soft-pastel-marshmellow-squishy"
   },
   "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funhousetoys.co.uk/cart/61170979963225:1",
+   "options": {
+    "61170979963225": "Orange",
+    "61170979995993": "Purple/Pinks"
+   },
    "price": "£17.99",
    "title": "NeeDoh Nice Berg Swirl Fidget Toy Squish",
    "url": "https://funhousetoys.co.uk/products/needoh-nice-berg-swirl-fidget-toy-squish"
