@@ -48,7 +48,7 @@
   "stock|Scribbler|needoh snow crunch stress ball": 1797522025.6376896,
   "stock|Scribbler|teenie needoh fuzz ball": 1797522025.5592897,
   "stock|TDMM Family|needoh nice cube": 1797505515.5635471,
-  "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797514150.767451,
+  "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797600712.075405,
   "stock|The Dyslexia Shop|needoh gumdrop": 1797522491.3584619,
   "stock|The Dyslexia Shop|needoh teenie singles nice ice baby": 1797514305.9418056,
   "stock|The Kid Collective|needoh cool cats teenie multi-pack": 1797511170.1721165,
@@ -414,7 +414,7 @@
   "City Beach UK": 1794357257.4755497,
   "Cloud Nine Boutique": 1793504295.8748732,
   "Hobbycraft": 1793217833.2333064,
-  "Isaac's Treasures": 1795763365.0403218,
+  "Isaac's Treasures": 1797600711.8326614,
   "John Lewis": 1793217833.1281118,
   "Plush Paradise": 1795717479.5564604,
   "Toy-Box Hampshire": 1796870438.6679862,
@@ -436,7 +436,7 @@
   },
   "Isaac's Treasures": {
    "since": 1797589755.4492939,
-   "warned": false
+   "warned": true
   },
   "John Lewis": {
    "since": 1793206714.6797817,
@@ -454,11 +454,11 @@
  },
  "full_scan_slot": 998666,
  "last_checked": {
-  "Austins": 1797600224.7085972,
-  "Hobbycraft": 1797600224.7082248,
-  "John Lewis": 1797600224.7082105,
-  "Toytown": 1797600224.7059762,
-  "Urban Outfitters": 1797600224.7075903
+  "Austins": 1797600712.3067157,
+  "Hobbycraft": 1797600712.30638,
+  "John Lewis": 1797600712.3063703,
+  "Toytown": 1797600712.0746183,
+  "Urban Outfitters": 1797600712.306028
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -538,7 +538,6 @@
   "Scribbler|needoh-nice-cube-swirl-rt9817": 1797529782.8269658,
   "Scribbler|sploot-splat-needoh": 1796983943.6203384,
   "Scribbler|teenie-needoh-fuzz-ball": 1797522147.1008122,
-  "Teddy's Trove|schylling-gum-ball-squeeze-ball": 1797596147.4452322,
   "The Dyslexia Shop|needoh-gumdrop": 1797527633.903166,
   "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": 1797515462.2148194,
   "The Fidget Works|needoh-dream-drop": 1797255703.882084,
@@ -836,9 +835,6 @@
   },
   "TDMM Family|needoh-nice-cube": {
    "57953141358936": 1797505639.9773486
-  },
-  "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
-   "51111778386184": 1797596147.4452322
   },
   "The Dyslexia Shop|needoh-gumdrop": {
    "45314258665721": 1797527633.903166
@@ -7305,8 +7301,11 @@
    "url": "https://teddystrove.co.uk/products/schylling-glow-in-the-dark-nee-doh"
   },
   "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://teddystrove.co.uk/cart/51111778386184:1",
+   "options": {
+    "51111778386184": "Default Title"
+   },
    "price": "£9.99",
    "title": "Schylling Gum Ball Nee Doh Squeeze Ball",
    "url": "https://teddystrove.co.uk/products/schylling-gum-ball-squeeze-ball"
@@ -8670,5 +8669,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1797599415.0487235
+ "saved_at": 1797600712.2958813
 }
