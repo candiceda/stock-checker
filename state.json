@@ -520,6 +520,7 @@
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": 1796984708.6565976,
   "Jukupop|needoh-colour-change-stress-ball-fidget-sensory-toy": 1797516135.6536684,
   "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": 1796984088.382327,
+  "Jukupop|needoh-rainboh-teenie-fidget-toy-stress-relief-toy-for-kids-adults-rainbow-set-of-6-sensory-balls": 1797601410.0644052,
   "Jukupop|needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy": 1797543665.9333963,
   "Jukupop|needoh-teenie-fuzz-ball-multipack-sensory-fidget-toy": 1797329238.4965196,
   "Jukupop|speks-gump-christmas-tree": 1796982196.3547282,
@@ -751,8 +752,15 @@
    "54400003506500": 1797516135.6536684,
    "54400003539268": 1797516032.4649382
   },
+  "Jukupop|needoh-glow-in-the-dark-sensory-fidget-toy-for-stress-relief": {
+   "54399977849156": 1797601410.064437,
+   "54399977914692": 1797601410.064437
+  },
   "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": {
    "57411892773188": 1796984088.382327
+  },
+  "Jukupop|needoh-rainboh-teenie-fidget-toy-stress-relief-toy-for-kids-adults-rainbow-set-of-6-sensory-balls": {
+   "54400012943684": 1797601410.0644052
   },
   "Jukupop|needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy": {
    "56734482923844": 1797543665.9333963
@@ -761,7 +769,8 @@
    "56734343299396": 1797329238.4965196
   },
   "Jukupop|needoh®-nice-cream-cone-sensory-squishy-fidget-toy": {
-   "57991083721028": 1797601330.4756186
+   "57991083721028": 1797601330.4756186,
+   "57991083786564": 1797601410.0643804
   },
   "Jukupop|speks-gump-christmas-tree": {
    "57951782469956": 1796982196.3547282
@@ -5623,13 +5632,11 @@
   },
   "Jukupop|needoh-glow-in-the-dark-sensory-fidget-toy-for-stress-relief": {
    "available": true,
-   "checkout": "https://jukupop.com/cart/54399977849156:1",
+   "checkout": "https://jukupop.com/cart/54399977816388:1",
    "options": {
     "54399976702276": "Pink",
     "54399977816388": "Green",
-    "54399977849156": "Blue",
-    "54399977881924": "Orange",
-    "54399977914692": "Purple"
+    "54399977881924": "Orange"
    },
    "price": "£7.99",
    "title": "Needoh Glow In the Dark Sensory Fidget Toy For Stress Relief",
@@ -5711,11 +5718,8 @@
    "url": "https://jukupop.com/products/needoh-nice-ice-baby-teenie-squishy-nice-cube-2-5cm-sensory-squishy-fidget-toy-for-stress-relief"
   },
   "Jukupop|needoh-rainboh-teenie-fidget-toy-stress-relief-toy-for-kids-adults-rainbow-set-of-6-sensory-balls": {
-   "available": true,
-   "checkout": "https://jukupop.com/cart/54400012943684:1",
-   "options": {
-    "54400012943684": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£9.99",
    "title": "Needoh Rainboh Teenie Fidget Toy - Stress Relief Toy for Kids & Adults - Rainbow Set of 6 Sensory Balls",
    "url": "https://jukupop.com/products/needoh-rainboh-teenie-fidget-toy-stress-relief-toy-for-kids-adults-rainbow-set-of-6-sensory-balls"
@@ -5780,8 +5784,7 @@
    "available": true,
    "checkout": "https://jukupop.com/cart/57991083753796:1",
    "options": {
-    "57991083753796": "Blue",
-    "57991083786564": "Orange"
+    "57991083753796": "Blue"
    },
    "price": "£7.99",
    "title": "NeeDoh® Nice Cream Cone – Sensory Squishy Fidget Toy",
