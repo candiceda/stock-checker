@@ -13,6 +13,7 @@
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797604184.6477056,
   "stock|Bigjigs Toys|needoh squisher the reindoh - squishy reindeer christmas fidget toy for kids": 1797520540.3625896,
   "stock|Chocoloons|needoh niceberg swirl assortment": 1797547889.8607872,
+  "stock|Cloud Nine Boutique|needoh classic groovy squishy fidget toy": 1797629980.6945255,
   "stock|Cloud Nine Boutique|needoh sploot splat super solid squish fidget toy": 1797621912.9248495,
   "stock|Cloud Nine Boutique|needoh teenie fuzzball velvet squeeze groovy squishy fidget toy 3 pack": 1797535887.928356,
   "stock|Cloud Nine Boutique|teenie needoh nice ice baby inc 1 cube (colour choosen at random)": 1797536712.0986447,
@@ -471,6 +472,7 @@
   "Chocoloons|needoh-nice-berg-swirl-giant-marbled-fidget-cube": 1797551732.8246112,
   "Chocoloons|nice-cube-swirl-needoh": 1797076054.504146,
   "Cloud Nine Boutique|needoh-dream-drop-raindrop-squishy-fidget-toy": 1797538258.1308167,
+  "Cloud Nine Boutique|needoh-nice-ice-baby-groovy-squishy-fidget-toy": 1797629980.9335809,
   "Cloud Nine Boutique|needoh-sploot-splat-super-solid-squish-fidget-toy": 1797622287.8816047,
   "Fidget Fables|needoh-colour-changing-squish-ball": 1797335407.3177378,
   "Fidget Fables|needoh-peace-o-cake": 1797418862.7183015,
@@ -525,6 +527,7 @@
   "JKDIRECT|needoh-teenie-twirl-the-groovy-glob": 1797267983.6038113,
   "JKDIRECT|rare-mystery-needoh-coal-glitter-glow-berg-more": 1797603190.881145,
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
+  "Jadlam Toys|needoh-snow-ball-crunch-fidget-stress-toy": 1797629980.6939716,
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": 1796984708.6565976,
   "Jukupop|needoh-colour-change-stress-ball-fidget-sensory-toy": 1797516135.6536684,
   "Jukupop|needoh-glow-in-the-dark-sensory-fidget-toy-for-stress-relief": 1797616514.9062753,
@@ -583,6 +586,9 @@
   },
   "Cloud Nine Boutique|needoh-dream-drop-raindrop-squishy-fidget-toy": {
    "54693716853069": 1797538258.1308167
+  },
+  "Cloud Nine Boutique|needoh-nice-ice-baby-groovy-squishy-fidget-toy": {
+   "54693728977229": 1797629980.9335809
   },
   "Cloud Nine Boutique|needoh-sploot-splat-super-solid-squish-fidget-toy": {
    "54693704466765": 1797622287.8816047
@@ -779,6 +785,9 @@
   },
   "JKDIRECT|world-s-smallest-needoh": {
    "55817118187847": 1796870438.796866
+  },
+  "Jadlam Toys|needoh-snow-ball-crunch-fidget-stress-toy": {
+   "52340200636753": 1797629980.6939716
   },
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": {
    "57655225418052": 1796984708.6565976
@@ -1806,8 +1815,11 @@
    "url": "https://cloudnineboutique.net/products/needoh-candy-swirl-nice-cube-super-solid-squish-fidget-toy"
   },
   "Cloud Nine Boutique|needoh-classic-groovy-squishy-fidget-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://cloudnineboutique.net/cart/54693722718541:1",
+   "options": {
+    "54693722718541": "Default Title"
+   },
    "price": "£12.00",
    "title": "NeeDoh Classic Groovy Squishy Fidget Toy",
    "url": "https://cloudnineboutique.net/products/needoh-classic-groovy-squishy-fidget-toy"
@@ -2037,11 +2049,8 @@
    "url": "https://cloudnineboutique.net/products/needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy"
   },
   "Cloud Nine Boutique|needoh-nice-ice-baby-groovy-squishy-fidget-toy": {
-   "available": true,
-   "checkout": "https://cloudnineboutique.net/cart/54693728977229:1",
-   "options": {
-    "54693728977229": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£5.00",
    "title": "Teenie NeeDoh Nice Ice Baby Inc 1 cube (colour choosen at random)",
    "url": "https://cloudnineboutique.net/products/needoh-nice-ice-baby-groovy-squishy-fidget-toy"
@@ -5442,11 +5451,8 @@
    "url": "https://www.jadlamracingmodels.com/products/needoh-snow-ball-crunch-cute-critters-bundle"
   },
   "Jadlam Toys|needoh-snow-ball-crunch-fidget-stress-toy": {
-   "available": true,
-   "checkout": "https://www.jadlamracingmodels.com/cart/52340200636753:1",
-   "options": {
-    "52340200636753": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£6.99",
    "title": "NeeDoh Snow Ball Crunch Fidget Stress Toy",
    "url": "https://www.jadlamracingmodels.com/products/needoh-snow-ball-crunch-fidget-stress-toy"
