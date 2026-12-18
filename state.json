@@ -17,7 +17,7 @@
   "stock|Cloud Nine Boutique|needoh teenie fuzzball velvet squeeze groovy squishy fidget toy 3 pack": 1797535887.928356,
   "stock|Cloud Nine Boutique|teenie needoh nice ice baby inc 1 cube (colour choosen at random)": 1797536712.0986447,
   "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797615569.1713982,
-  "stock|Funky Fidgets|needoh nice cream cone": 1797629021.9189065,
+  "stock|Funky Fidgets|needoh nice cream cone": 1797629151.430756,
   "stock|JKDIRECT|needoh 2026 advent calendar – individual fidgets & replacement pieces": 1797505987.9403749,
   "stock|JKDIRECT|needoh glow in the dark orange - rare full size!": 1797592512.4575956,
   "stock|JKDIRECT|needoh good vibes only heart - random colour": 1797583030.347637,
@@ -484,7 +484,6 @@
   "Funky Fidgets|needoh-cool-cats-4pack": 1797447750.1762626,
   "Funky Fidgets|needoh-dream-drop": 1797257828.7384126,
   "Funky Fidgets|needoh-mello-mallo-colour-changing": 1797159731.6910553,
-  "Funky Fidgets|needoh-nice-cream-cone": 1797629055.1820638,
   "Funky Fidgets|needoh-nice-cube": 1797249064.088702,
   "Funky Fidgets|needoh-nice-cube-glitter-glow": 1797159951.623594,
   "Funky Fidgets|needoh-nice-cube-swirl": 1797159951.623598,
@@ -626,9 +625,6 @@
   },
   "Funky Fidgets|needoh-mello-mallo-colour-changing": {
    "55592061665659": 1797159731.6910553
-  },
-  "Funky Fidgets|needoh-nice-cream-cone": {
-   "56633829392763": 1797629055.1820638
   },
   "Funky Fidgets|needoh-nice-cube": {
    "44893236363497": 1797249064.088702
@@ -2938,8 +2934,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-mello-mallo-colour-changing"
   },
   "Funky Fidgets|needoh-nice-cream-cone": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/56633829392763:1",
+   "options": {
+    "56633829392763": "Default Title"
+   },
    "price": "£11.00",
    "title": "Needoh Nice Cream cone",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cream-cone"
