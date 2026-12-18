@@ -3,6 +3,7 @@
   "listing|Chocoloons|needoh niceberg swirl assortment": 1797458425.7487316,
   "listing|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797543211.2620676,
   "listing|JKDIRECT|needoh 2026 advent calendar – individual fidgets & replacement pieces": 1797504220.4547899,
+  "listing|JKDIRECT|needoh glow in the dark green - rare full size!": 1797592512.2383134,
   "listing|JKDIRECT|needoh glow in the dark orange - rare full size!": 1797592294.8035676,
   "listing|Jukupop|needoh rainboh teenie fidget toy - stress relief toy for kids & adults - rainbow set of 6 sensory balls": 1797543279.9445992,
   "listing|My Small World Toy Shop|mello mallo needoh": 1797429973.2925732,
@@ -22,6 +23,7 @@
   "stock|Funky Fidgets|needoh nice cream cone": 1797447643.1404803,
   "stock|Funky Fidgets|needoh peace o’cake": 1797447642.881904,
   "stock|JKDIRECT|needoh 2026 advent calendar – individual fidgets & replacement pieces": 1797505987.9403749,
+  "stock|JKDIRECT|needoh glow in the dark orange - rare full size!": 1797592512.4575956,
   "stock|JKDIRECT|needoh good vibes only heart - random colour": 1797583030.347637,
   "stock|JKDIRECT|needoh groovy fruit": 1797424974.0249722,
   "stock|JKDIRECT|needoh knittens": 1797586232.818754,
@@ -297,7 +299,8 @@
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
    "world-s-smallest-needoh",
-   "needoh-glow-in-the-dark-orange-rare-full-size"
+   "needoh-glow-in-the-dark-orange-rare-full-size",
+   "needoh-glow-in-the-dark-green-rare-full-size"
   ],
   "Jadlam Toys": [],
   "Jukupop": [
@@ -451,11 +454,11 @@
  },
  "full_scan_slot": 998662,
  "last_checked": {
-  "Austins": 1797592024.3763535,
-  "Hobbycraft": 1797592024.3760931,
-  "John Lewis": 1797592024.3760772,
-  "Toytown": 1797592024.374659,
-  "Urban Outfitters": 1797592024.3756409
+  "Austins": 1797592512.6730661,
+  "Hobbycraft": 1797592512.6728194,
+  "John Lewis": 1797592512.6728048,
+  "Toytown": 1797592512.2372112,
+  "Urban Outfitters": 1797592512.238131
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -4634,9 +4637,19 @@
    "title": "NeeDoh Galactic Glow Dream Drops - US Exclusive",
    "url": "https://jkdirectstore.com/products/needoh-galactic-glow-dream-drops-us-exclusive"
   },
-  "JKDIRECT|needoh-glow-in-the-dark-orange-rare-full-size": {
+  "JKDIRECT|needoh-glow-in-the-dark-green-rare-full-size": {
    "available": false,
    "options": {},
+   "price": "£27.00",
+   "title": "NeeDoh Glow In The Dark Green - RARE FULL SIZE!",
+   "url": "https://jkdirectstore.com/products/needoh-glow-in-the-dark-green-rare-full-size"
+  },
+  "JKDIRECT|needoh-glow-in-the-dark-orange-rare-full-size": {
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56495203746119:1",
+   "options": {
+    "56495203746119": "Default Title"
+   },
    "price": "£27.00",
    "title": "NeeDoh Glow In The Dark Orange - RARE FULL SIZE!",
    "url": "https://jkdirectstore.com/products/needoh-glow-in-the-dark-orange-rare-full-size"
