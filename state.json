@@ -423,6 +423,10 @@
    "since": 1793206714.6797936,
    "warned": true
   },
+  "Isaac's Treasures": {
+   "since": 1797566931.4299846,
+   "warned": false
+  },
   "John Lewis": {
    "since": 1793206714.6797817,
    "warned": true
@@ -4977,7 +4981,7 @@
   "JKDIRECT|needoh-teenie-funky-pup-3-pack": {
    "available": false,
    "options": {},
-   "price": "£31.00",
+   "price": "£30.00",
    "title": "NeeDoh Teenie Funky Pup 3 Pack",
    "url": "https://jkdirectstore.com/products/needoh-teenie-funky-pup-3-pack"
   },
@@ -4998,7 +5002,7 @@
   "JKDIRECT|needoh-teenie-fuzzball-4-pack": {
    "available": false,
    "options": {},
-   "price": "£31.00",
+   "price": "£30.00",
    "title": "NeeDoh Teenie Fuzzball 4 Pack",
    "url": "https://jkdirectstore.com/products/needoh-teenie-fuzzball-4-pack"
   },
@@ -5111,7 +5115,7 @@
    "options": {
     "55645745512775": "Default Title"
    },
-   "price": "£31.00",
+   "price": "£30.00",
    "title": "NeeDoh Mini Groovy Jewel - Random Colour",
    "url": "https://jkdirectstore.com/products/untitled-30-oct-at-20-33"
   },
@@ -6834,7 +6838,7 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.57",
+   "price": "£19.56",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
