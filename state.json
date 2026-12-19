@@ -725,9 +725,6 @@
   "Funkytoystore|needoh-nice-berg-blue": {
    "68339434422603": 1797358931.3091714
   },
-  "Giftology|stress-ball-jelly-squish-fidget-toy-individual-needoh": {
-   "52568052203848": 1797711607.7844665
-  },
   "Giftology|stress-ball-sploot-splat-fidget-toy-individual-blob-like-extensions-assorted-colours": {
    "51901361652040": 1797713002.498255
   },
@@ -3267,8 +3264,9 @@
   },
   "Giftology|stress-ball-jelly-squish-fidget-toy-individual-needoh": {
    "available": true,
-   "checkout": "https://giftology-uk.com/cart/52568052236616:1",
+   "checkout": "https://giftology-uk.com/cart/52568052203848:1",
    "options": {
+    "52568052203848": "Blue",
     "52568052236616": "Pink",
     "52568052269384": "Purple"
    },
