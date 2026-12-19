@@ -15,6 +15,7 @@
   "listing|Jukupop|needoh rainboh teenie fidget toy - stress relief toy for kids & adults - rainbow set of 6 sensory balls": 1797543279.9445992,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797604184.6477056,
   "stock|Chocoloons|needoh niceberg swirl assortment": 1797547889.8607872,
+  "stock|Chocoloons|needoh sploot splat squishy fidget toy - assortment": 1797706262.2989657,
   "stock|Cloud Nine Boutique|needoh classic groovy squishy fidget toy": 1797629980.6945255,
   "stock|Cloud Nine Boutique|needoh fuzzball wonder waves velvet squeeze squishy fidget toy (pre-order)": 1797639725.9327762,
   "stock|Cloud Nine Boutique|needoh mello mallo marshmallow groovy squishy fidget toy (pre-order)": 1797635907.1157327,
@@ -473,11 +474,11 @@
  },
  "full_scan_slot": 998725,
  "last_checked": {
-  "Austins": 1797705786.4036405,
-  "Hobbycraft": 1797705786.4033694,
-  "John Lewis": 1797705786.4033613,
-  "Toytown": 1797705786.40202,
-  "Urban Outfitters": 1797705786.4029474
+  "Austins": 1797706262.348888,
+  "Hobbycraft": 1797706262.348663,
+  "John Lewis": 1797706262.3486524,
+  "Toytown": 1797706262.2979078,
+  "Urban Outfitters": 1797706262.3480065
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -1773,8 +1774,11 @@
    "url": "https://chocoloonstoys.com/products/needoh-snow-ball-crunch"
   },
   "Chocoloons|needoh-sploot-splat-squishy-fidget-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://chocoloonstoys.com/cart/57385136914816:1",
+   "options": {
+    "57385136914816": "Default Title"
+   },
    "price": "£8.00",
    "title": "NeeDoh Sploot Splat Squishy Fidget Toy - Assortment",
    "url": "https://chocoloonstoys.com/products/needoh-sploot-splat-squishy-fidget-toy"
@@ -8883,5 +8887,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1797704951.7955742
+ "saved_at": 1797706262.3371074
 }
