@@ -20,7 +20,7 @@
   "stock|Cloud Nine Boutique|needoh sploot splat super solid squish fidget toy": 1797621912.9248495,
   "stock|Cloud Nine Boutique|needoh teenie cool cats squishy fidget toy 3 pack (pre-order)": 1797635906.8827288,
   "stock|Cloud Nine Boutique|needoh teenie fuzzball velvet squeeze groovy squishy fidget toy 3 pack": 1797535887.928356,
-  "stock|Cloud Nine Boutique|needoh teenie hot shots sports ball fidget toy 4 pack (pre-order)": 1797635906.2858844,
+  "stock|Cloud Nine Boutique|needoh teenie hot shots sports ball fidget toy 4 pack (pre-order)": 1797639943.6828816,
   "stock|Cloud Nine Boutique|teenie needoh nice ice baby inc 1 cube (colour choosen at random)": 1797536712.0986447,
   "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797615569.1713982,
   "stock|Funky Fidgets|needoh nice cream cone": 1797629586.2156637,
@@ -459,11 +459,11 @@
  },
  "full_scan_slot": 998688,
  "last_checked": {
-  "Austins": 1797639473.5106752,
-  "Hobbycraft": 1797639473.5104063,
-  "John Lewis": 1797639473.5103986,
-  "Toytown": 1797639473.2312198,
-  "Urban Outfitters": 1797639473.5100868
+  "Austins": 1797639943.9539769,
+  "Hobbycraft": 1797639943.953688,
+  "John Lewis": 1797639943.953657,
+  "Toytown": 1797639943.6826706,
+  "Urban Outfitters": 1797639943.953074
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -477,7 +477,6 @@
   "Cloud Nine Boutique|needoh-nice-ice-baby-groovy-squishy-fidget-toy": 1797629980.9335809,
   "Cloud Nine Boutique|needoh-polar-glow-penguin-crunchy-snow-groovy-squishy-fidget-toy": 1797639599.7620263,
   "Cloud Nine Boutique|needoh-sploot-splat-super-solid-squish-fidget-toy": 1797622287.8816047,
-  "Cloud Nine Boutique|needoh-teenie-hot-shots-sports-ball-fidget-toy-4-pack": 1797636125.3546731,
   "Fidget Fables|needoh-colour-changing-squish-ball": 1797335407.3177378,
   "Fidget Fables|needoh-peace-o-cake": 1797418862.7183015,
   "Fidget Fables|needoh-teenie-cool-cats-3-pack": 1797333442.9293578,
@@ -599,9 +598,6 @@
   },
   "Cloud Nine Boutique|needoh-sploot-splat-super-solid-squish-fidget-toy": {
    "54693704466765": 1797622287.8816047
-  },
-  "Cloud Nine Boutique|needoh-teenie-hot-shots-sports-ball-fidget-toy-4-pack": {
-   "54693685920077": 1797636125.3546731
   },
   "Fidget Fables|needoh-colour-changing-squish-ball": {
    "55516960194900": 1797332985.4340317,
@@ -2242,8 +2238,11 @@
    "url": "https://cloudnineboutique.net/products/needoh-teenie-fuzzball-velvet-squeeze-groovy-squishy-fidget-toy-3-pack"
   },
   "Cloud Nine Boutique|needoh-teenie-hot-shots-sports-ball-fidget-toy-4-pack": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://cloudnineboutique.net/cart/54693685920077:1",
+   "options": {
+    "54693685920077": "Default Title"
+   },
    "price": "£15.00",
    "title": "NeeDoh Teenie Hot Shots Sports Ball Fidget Toy 4 Pack (Pre-Order)",
    "url": "https://cloudnineboutique.net/products/needoh-teenie-hot-shots-sports-ball-fidget-toy-4-pack"
