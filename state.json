@@ -3,6 +3,9 @@
   "listing|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797543211.2620676,
   "listing|Funhouse Toys|needoh nice cream cone 3 pack - one of each colour": 1797665655.0903754,
   "listing|Funhouse Toys|needoh sploot splat - 3 pack": 1797693167.3706305,
+  "listing|Giftology|stress ball: fuzz ball wonder waves fidget toy - assorted colours - needoh": 1797695617.195845,
+  "listing|Giftology|stress ball: jelly squish fidget toy individual - needoh": 1797695617.1504683,
+  "listing|Giftology|stress ball: nice ice baby mini cube fidget toy individual - needoh": 1797695617.0952933,
   "listing|JKDIRECT|needoh glow in the dark green - rare full size!": 1797592512.2383134,
   "listing|JKDIRECT|needoh glow in the dark orange - rare full size!": 1797592294.8035676,
   "listing|Jadlam Toys|needoh nice-sicle squishy sensory toy": 1797621308.2895663,
@@ -3202,12 +3205,26 @@
    "title": "World's Smallest NeeDoh",
    "url": "https://www.funkytoystore.com/products/worlds-smallest-needoh"
   },
+  "Giftology|stress-ball-fuzz-ball-wonder-waves-fidget-toy-assorted-colours-needoh": {
+   "available": false,
+   "options": {},
+   "price": "£13.00",
+   "title": "Stress Ball: Fuzz Ball Wonder Waves Fidget Toy - Assorted Colours - Needoh",
+   "url": "https://giftology-uk.com/products/stress-ball-fuzz-ball-wonder-waves-fidget-toy-assorted-colours-needoh"
+  },
   "Giftology|stress-ball-gumdrop-fidget-toy-individual-needoh": {
    "available": false,
    "options": {},
    "price": "£20.00",
    "title": "Stress Ball: Gumdrop Fidget Toy Individual - Needoh",
    "url": "https://giftology-uk.com/products/stress-ball-gumdrop-fidget-toy-individual-needoh"
+  },
+  "Giftology|stress-ball-jelly-squish-fidget-toy-individual-needoh": {
+   "available": false,
+   "options": {},
+   "price": "£21.00",
+   "title": "Stress Ball: Jelly Squish Fidget Toy Individual - Needoh",
+   "url": "https://giftology-uk.com/products/stress-ball-jelly-squish-fidget-toy-individual-needoh"
   },
   "Giftology|stress-ball-nice-berg-large-fidget-toy-blue-needoh": {
    "available": false,
@@ -3239,6 +3256,13 @@
    "price": "£18.00",
    "title": "Stress Ball: Nice Cube Swirl - Fidget Toy Individual - Needoh",
    "url": "https://giftology-uk.com/products/stress-ball-nice-cube-swirl-fidget-toy-individual-needoh"
+  },
+  "Giftology|stress-ball-nice-ice-baby-mini-fidget-toy-individual-needoh": {
+   "available": false,
+   "options": {},
+   "price": "£7.00",
+   "title": "Stress Ball: Nice Ice Baby Mini cube Fidget Toy Individual - Needoh",
+   "url": "https://giftology-uk.com/products/stress-ball-nice-ice-baby-mini-fidget-toy-individual-needoh"
   },
   "Giftology|stress-ball-nice-icle-ice-lolly-individual-multi-needoh": {
    "available": false,
