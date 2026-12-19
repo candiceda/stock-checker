@@ -32,6 +32,7 @@
   "stock|Funky Fidgets|needoh nice cube": 1797700821.740361,
   "stock|Giftology|stress ball: jelly squish fidget toy individual - needoh": 1797699247.2486067,
   "stock|Giftology|stress ball: nice ice baby mini cube fidget toy individual - needoh": 1797697394.8200243,
+  "stock|Giftology|stress ball: nice-icle ice lolly individual - multi - needoh": 1797701148.6208954,
   "stock|JKDIRECT|needoh glow in the dark orange - rare full size!": 1797592512.4575956,
   "stock|JKDIRECT|needoh good vibes only heart - random colour": 1797583030.347637,
   "stock|JKDIRECT|needoh knittens": 1797586232.818754,
@@ -54,6 +55,8 @@
   "stock|Science Museum Shop|needoh nice cube swirl - squish sensory toy": 1797536238.2243946,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797600712.075405,
   "stock|The Dyslexia Shop|needoh": 1797610652.6060436,
+  "stock|The Fidget Works|needoh glitter & glow nice cube": 1797701148.8548882,
+  "stock|The Fidget Works|teenie needoh cool cats fidget toys 3": 1797701148.732541,
   "stock|Toys4you|needoh fidget toy bundle – pack of 5 sensory stress toys | perfect christmas gift for kids": 1797688917.197469,
   "stock|Toys4you|needoh nice berg swirl giant marbled fidget cube (random colour supplied)": 1797695157.6434734,
   "stock|Toys4you|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797695157.703887,
@@ -382,7 +385,9 @@
    "needoh-snow-ball-crunch",
    "needoh-sploot-splat",
    "needoh-teenie-swirl-fidget-toy-4-pack",
-   "scrunchems-marshmallow-squishy"
+   "scrunchems-marshmallow-squishy",
+   "teenie-needoh-cool-cats-fidget-toys-3",
+   "needoh-glitter-glow-nice-cube"
   ],
   "The Kid Collective": [],
   "Tinker & Tot": [],
@@ -697,6 +702,9 @@
   },
   "Funkytoystore|needoh-nice-berg-blue": {
    "68339434422603": 1797358931.3091714
+  },
+  "Giftology|stress-ball-nice-ice-baby-mini-fidget-toy-individual-needoh": {
+   "51469591806280": 1797701148.6208787
   },
   "Giftology|stress-ball-sploot-splat-fidget-toy-individual-blob-like-extensions-assorted-colours": {
    "51901361717576": 1797681741.429766
@@ -3266,7 +3274,6 @@
    "checkout": "https://giftology-uk.com/cart/51469591773512:1",
    "options": {
     "51469591773512": "pink",
-    "51469591806280": "purple",
     "51469591839048": "blue"
    },
    "price": "£7.00",
@@ -3274,8 +3281,11 @@
    "url": "https://giftology-uk.com/products/stress-ball-nice-ice-baby-mini-fidget-toy-individual-needoh"
   },
   "Giftology|stress-ball-nice-icle-ice-lolly-individual-multi-needoh": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://giftology-uk.com/cart/53922536685896:1",
+   "options": {
+    "53922536685896": "Green"
+   },
    "price": "£21.00",
    "title": "Stress Ball: Nice-icle Ice Lolly Individual - Multi - Needoh",
    "url": "https://giftology-uk.com/products/stress-ball-nice-icle-ice-lolly-individual-multi-needoh"
@@ -7923,6 +7933,16 @@
    "title": "NeeDoh Dream Drop",
    "url": "https://thefidgetworks.co.uk/products/needoh-dream-drop"
   },
+  "The Fidget Works|needoh-glitter-glow-nice-cube": {
+   "available": true,
+   "checkout": "https://thefidgetworks.co.uk/cart/55653193613697:1",
+   "options": {
+    "55653193613697": "Blue"
+   },
+   "price": "£9.99",
+   "title": "NeeDoh Glitter & Glow Nice Cube",
+   "url": "https://thefidgetworks.co.uk/products/needoh-glitter-glow-nice-cube"
+  },
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
    "available": false,
    "options": {},
@@ -7971,6 +7991,16 @@
    "price": "£4.99",
    "title": "Scrunchems Marshmallow Squishy",
    "url": "https://thefidgetworks.co.uk/products/scrunchems-marshmallow-squishy"
+  },
+  "The Fidget Works|teenie-needoh-cool-cats-fidget-toys-3": {
+   "available": true,
+   "checkout": "https://thefidgetworks.co.uk/cart/55919691432321:1",
+   "options": {
+    "55919691432321": "Default Title"
+   },
+   "price": "£11.99",
+   "title": "Teenie NeeDoh Cool Cats Fidget Toys 3",
+   "url": "https://thefidgetworks.co.uk/products/teenie-needoh-cool-cats-fidget-toys-3"
   },
   "The Kid Collective|needoh-candy-swirl-nice-cube": {
    "available": false,
