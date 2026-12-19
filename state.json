@@ -471,11 +471,11 @@
  },
  "full_scan_slot": 998722,
  "last_checked": {
-  "Austins": 1797701025.2055974,
-  "Hobbycraft": 1797701025.2053223,
-  "John Lewis": 1797701025.2053094,
-  "Toytown": 1797701025.2041426,
-  "Urban Outfitters": 1797701025.204941
+  "Austins": 1797701493.394484,
+  "Hobbycraft": 1797701493.394173,
+  "John Lewis": 1797701493.3941615,
+  "Toytown": 1797701493.3923461,
+  "Urban Outfitters": 1797701493.3936594
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -933,6 +933,9 @@
   },
   "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": {
    "55709793157502": 1797515462.2148194
+  },
+  "The Fidget Works|needoh-dream-drop": {
+   "55636031766913": 1797701493.3937755
   },
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
    "55588184326529": 1797263556.7184467
@@ -7930,8 +7933,7 @@
    "available": true,
    "checkout": "https://thefidgetworks.co.uk/cart/55636031701377:1",
    "options": {
-    "55636031701377": "Blue",
-    "55636031766913": "Purple"
+    "55636031701377": "Blue"
    },
    "price": "£12.99",
    "title": "NeeDoh Dream Drop",
