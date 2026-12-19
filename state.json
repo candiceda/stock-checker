@@ -30,6 +30,7 @@
   "stock|Funhouse Toys|needoh sploot splat - 3 pack": 1797700804.0740094,
   "stock|Funky Fidgets|needoh nice cream cone": 1797629586.2156637,
   "stock|Funky Fidgets|needoh nice cube": 1797700821.740361,
+  "stock|Giftology|stress ball: fuzz ball wonder waves fidget toy - assorted colours - needoh": 1797705315.726062,
   "stock|Giftology|stress ball: jelly squish fidget toy individual - needoh": 1797699247.2486067,
   "stock|Giftology|stress ball: nice ice baby mini cube fidget toy individual - needoh": 1797697394.8200243,
   "stock|Giftology|stress ball: nice-icle ice lolly individual - multi - needoh": 1797701148.6208954,
@@ -471,11 +472,11 @@
  },
  "full_scan_slot": 998725,
  "last_checked": {
-  "Austins": 1797704826.342335,
-  "Hobbycraft": 1797704826.3420613,
-  "John Lewis": 1797704826.3420532,
-  "Toytown": 1797704826.340577,
-  "Urban Outfitters": 1797704826.3416276
+  "Austins": 1797705315.9933908,
+  "Hobbycraft": 1797705315.9932275,
+  "John Lewis": 1797705315.993222,
+  "Toytown": 1797705315.7259333,
+  "Urban Outfitters": 1797705315.9928944
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -3221,8 +3222,15 @@
    "url": "https://www.funkytoystore.com/products/worlds-smallest-needoh"
   },
   "Giftology|stress-ball-fuzz-ball-wonder-waves-fidget-toy-assorted-colours-needoh": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://giftology-uk.com/cart/51469635092808:1",
+   "options": {
+    "51469635092808": "Pink",
+    "51469635125576": "Blue",
+    "51469635158344": "Orange",
+    "51469635191112": "Green",
+    "51469635223880": "Purple"
+   },
    "price": "£13.00",
    "title": "Stress Ball: Fuzz Ball Wonder Waves Fidget Toy - Assorted Colours - Needoh",
    "url": "https://giftology-uk.com/products/stress-ball-fuzz-ball-wonder-waves-fidget-toy-assorted-colours-needoh"
