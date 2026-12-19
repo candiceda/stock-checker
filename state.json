@@ -29,6 +29,7 @@
   "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797688917.4616785,
   "stock|Funhouse Toys|needoh sploot splat - 3 pack": 1797700804.0740094,
   "stock|Funky Fidgets|needoh nice cream cone": 1797629586.2156637,
+  "stock|Funky Fidgets|needoh nice cube": 1797700821.740361,
   "stock|Giftology|stress ball: jelly squish fidget toy individual - needoh": 1797699247.2486067,
   "stock|Giftology|stress ball: nice ice baby mini cube fidget toy individual - needoh": 1797697394.8200243,
   "stock|JKDIRECT|needoh glow in the dark orange - rare full size!": 1797592512.4575956,
@@ -504,7 +505,6 @@
   "Funky Fidgets|needoh-dream-drop": 1797257828.7384126,
   "Funky Fidgets|needoh-mello-mallo-colour-changing": 1797159731.6910553,
   "Funky Fidgets|needoh-nice-cream-cone": 1797629650.640059,
-  "Funky Fidgets|needoh-nice-cube": 1797249064.088702,
   "Funky Fidgets|needoh-nice-cube-glitter-glow": 1797159951.623594,
   "Funky Fidgets|needoh-nice-cube-swirl": 1797159951.623598,
   "Funky Fidgets|needoh-tiny-fuzz": 1797275219.9223514,
@@ -679,9 +679,6 @@
   },
   "Funky Fidgets|needoh-nice-cream-cone": {
    "56633829392763": 1797629650.640059
-  },
-  "Funky Fidgets|needoh-nice-cube": {
-   "44893236363497": 1797249064.088702
   },
   "Funky Fidgets|needoh-nice-cube-glitter-glow": {
    "55671534092667": 1797159951.623594
@@ -2995,8 +2992,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cream-cone"
   },
   "Funky Fidgets|needoh-nice-cube": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/44893236363497:1",
+   "options": {
+    "44893236363497": "Default Title"
+   },
    "price": "£11.00",
    "title": "NeeDoh Nice Cube",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cube"
