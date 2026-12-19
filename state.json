@@ -30,6 +30,7 @@
   "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797688917.4616785,
   "stock|Funhouse Toys|needoh sploot splat - 3 pack": 1797694915.8397577,
   "stock|Funky Fidgets|needoh nice cream cone": 1797629586.2156637,
+  "stock|Giftology|stress ball: jelly squish fidget toy individual - needoh": 1797699247.2486067,
   "stock|Giftology|stress ball: nice ice baby mini cube fidget toy individual - needoh": 1797697394.8200243,
   "stock|JKDIRECT|needoh glow in the dark orange - rare full size!": 1797592512.4575956,
   "stock|JKDIRECT|needoh good vibes only heart - random colour": 1797583030.347637,
@@ -56,7 +57,7 @@
   "stock|Toys4you|needoh fidget toy bundle – pack of 5 sensory stress toys | perfect christmas gift for kids": 1797688917.197469,
   "stock|Toys4you|needoh nice berg swirl giant marbled fidget cube (random colour supplied)": 1797695157.6434734,
   "stock|Toys4you|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797695157.703887,
-  "stock|Toys4you|needoh nice ice baby fidget cube": 1797697514.8316207
+  "stock|Toys4you|needoh nice ice baby fidget cube": 1797699247.282057
  },
  "baselined": [
   "Bigjigs Toys",
@@ -576,8 +577,7 @@
   "The Fidget Works|needoh-nice-cube": 1797285491.4617698,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1797367461.4325705,
   "The Kid Collective|needoh-cool-cats-teenie-multi-pack": 1797511293.371133,
-  "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": 1796989816.053669,
-  "Toys4you|schylling-needoh-nice-ice-baby-sensory-squeeze-toy": 1797697881.509607
+  "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": 1796989816.053669
  },
  "opt_gone": {
   "Ali's Sensory Boxes|peace-o-cake": {
@@ -957,9 +957,6 @@
   },
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": {
    "53233716134218": 1796989816.053669
-  },
-  "Toys4you|schylling-needoh-nice-ice-baby-sensory-squeeze-toy": {
-   "50292059799882": 1797697881.509607
   }
  },
  "products": {
@@ -3228,8 +3225,12 @@
    "url": "https://giftology-uk.com/products/stress-ball-gumdrop-fidget-toy-individual-needoh"
   },
   "Giftology|stress-ball-jelly-squish-fidget-toy-individual-needoh": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://giftology-uk.com/cart/52568052236616:1",
+   "options": {
+    "52568052236616": "Pink",
+    "52568052269384": "Purple"
+   },
    "price": "£21.00",
    "title": "Stress Ball: Jelly Squish Fidget Toy Individual - Needoh",
    "url": "https://giftology-uk.com/products/stress-ball-jelly-squish-fidget-toy-individual-needoh"
@@ -8712,8 +8713,11 @@
    "url": "https://www.toys4you.co.uk/products/schylling-needoh-gumdrop-squishy-fidget-toy"
   },
   "Toys4you|schylling-needoh-nice-ice-baby-sensory-squeeze-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.toys4you.co.uk/cart/50292059799882:1",
+   "options": {
+    "50292059799882": "Default Title"
+   },
    "price": "£12.00",
    "title": "Needoh Nice Ice Baby Fidget Cube",
    "url": "https://www.toys4you.co.uk/products/schylling-needoh-nice-ice-baby-sensory-squeeze-toy"
