@@ -465,11 +465,11 @@
  },
  "full_scan_slot": 998712,
  "last_checked": {
-  "Austins": 1797682084.0313969,
-  "Hobbycraft": 1797682084.0311224,
-  "John Lewis": 1797682084.031103,
-  "Toytown": 1797682083.908579,
-  "Urban Outfitters": 1797682083.9099245
+  "Austins": 1797682543.8863435,
+  "Hobbycraft": 1797682543.8859055,
+  "John Lewis": 1797682543.8858895,
+  "Toytown": 1797682543.8836584,
+  "Urban Outfitters": 1797682543.8852458
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -704,6 +704,7 @@
    "51901361717576": 1797681741.429766
   },
   "JKDIRECT|needoh-2026-advent-calendar-replacement-spare-items": {
+   "56392735064391": 1797682543.8856769,
    "56392807416135": 1797678907.703604
   },
   "JKDIRECT|needoh-candy-swirl-bundle": {
@@ -4519,7 +4520,6 @@
     "56392734966087": "Day 2 - Nice-Sicle",
     "56392734998855": "Day 3 - Knitten",
     "56392735031623": "Day 4 - Swirl",
-    "56392735064391": "Day 5 - Sparkle Ball",
     "56392735097159": "Day 6 - Squee Mask",
     "56392735129927": "Day 7 - Sunny Daze",
     "56392735162695": "Day 8 - Subma Squeeze",
