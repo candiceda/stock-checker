@@ -465,11 +465,11 @@
  },
  "full_scan_slot": 998708,
  "last_checked": {
-  "Austins": 1797674491.5574841,
-  "Hobbycraft": 1797674491.557224,
-  "John Lewis": 1797674491.557209,
-  "Toytown": 1797674491.555695,
-  "Urban Outfitters": 1797674491.5567713
+  "Austins": 1797674994.3814034,
+  "Hobbycraft": 1797674994.381196,
+  "John Lewis": 1797674994.381186,
+  "Toytown": 1797674994.1456826,
+  "Urban Outfitters": 1797674994.146562
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -703,7 +703,6 @@
    "68339434422603": 1797358931.3091714
   },
   "JKDIRECT|needoh-2026-advent-calendar-replacement-spare-items": {
-   "56392734933319": 1797506110.8283668,
    "56392734998855": 1797506929.338134,
    "56392735031623": 1797507569.3167212,
    "56392735129927": 1797507569.3167212,
@@ -4524,8 +4523,10 @@
   },
   "JKDIRECT|needoh-2026-advent-calendar-replacement-spare-items": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/56392735097159:1",
+   "checkout": "https://jkdirectstore.com/cart/56392734933319:1",
    "options": {
+    "56392734933319": "Day 1 - Boom Box",
+    "56392734966087": "Day 2 - Nice-Sicle",
     "56392735097159": "Day 6 - Squee Mask",
     "56392735162695": "Day 8 - Subma Squeeze",
     "56392735195463": "Day 9 - Lucky Duck",
