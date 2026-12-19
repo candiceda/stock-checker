@@ -29,6 +29,7 @@
   "stock|Cloud Nine Boutique|teenie needoh nice ice baby inc 1 cube (colour choosen at random)": 1797641981.8556454,
   "stock|Funhouse Toys|1 x needoh nice cream cone squishy fidget toy - one colour picked at random": 1797691767.1973553,
   "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797688917.4616785,
+  "stock|Funhouse Toys|needoh nice cream cone 3 pack - one of each colour": 1797708138.9542205,
   "stock|Funhouse Toys|needoh sploot splat - 3 pack": 1797700804.0740094,
   "stock|Funky Fidgets|needoh nice cream cone": 1797629586.2156637,
   "stock|Funky Fidgets|needoh nice cube": 1797700821.740361,
@@ -474,11 +475,11 @@
  },
  "full_scan_slot": 998726,
  "last_checked": {
-  "Austins": 1797707680.3091738,
-  "Hobbycraft": 1797707680.3088367,
-  "John Lewis": 1797707680.3088167,
-  "Toytown": 1797707680.3068402,
-  "Urban Outfitters": 1797707680.3081956
+  "Austins": 1797708139.0326629,
+  "Hobbycraft": 1797708139.032334,
+  "John Lewis": 1797708139.0323257,
+  "Toytown": 1797708138.9528437,
+  "Urban Outfitters": 1797708139.0318904
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -2817,8 +2818,11 @@
    "url": "https://funhousetoys.co.uk/products/needoh-nice-cream-cone"
   },
   "Funhouse Toys|needoh-nice-cream-cone-3-pack-one-of-each-colour": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funhousetoys.co.uk/cart/61195523916121:1",
+   "options": {
+    "61195523916121": "Default Title"
+   },
    "price": "£27.99",
    "title": "NeeDoh Nice Cream Cone 3 PACK - One of Each Colour",
    "url": "https://funhousetoys.co.uk/products/needoh-nice-cream-cone-3-pack-one-of-each-colour"
