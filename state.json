@@ -15,6 +15,7 @@
   "stock|Cloud Nine Boutique|needoh classic groovy squishy fidget toy": 1797629980.6945255,
   "stock|Cloud Nine Boutique|needoh mello mallo marshmallow groovy squishy fidget toy (pre-order)": 1797635907.1157327,
   "stock|Cloud Nine Boutique|needoh niceberg swirl super solid squish large ice cube fidget toy (pre-order)": 1797635906.6571822,
+  "stock|Cloud Nine Boutique|needoh polar glow penguin crunchy snow groovy squishy fidget toy": 1797639473.231433,
   "stock|Cloud Nine Boutique|needoh sploot splat super solid squish fidget toy": 1797621912.9248495,
   "stock|Cloud Nine Boutique|needoh teenie cool cats squishy fidget toy 3 pack (pre-order)": 1797635906.8827288,
   "stock|Cloud Nine Boutique|needoh teenie fuzzball velvet squeeze groovy squishy fidget toy 3 pack": 1797535887.928356,
@@ -457,11 +458,11 @@
  },
  "full_scan_slot": 998688,
  "last_checked": {
-  "Austins": 1797639002.8793266,
-  "Hobbycraft": 1797639002.8791134,
-  "John Lewis": 1797639002.8791056,
-  "Toytown": 1797639002.8775811,
-  "Urban Outfitters": 1797639002.878794
+  "Austins": 1797639473.5106752,
+  "Hobbycraft": 1797639473.5104063,
+  "John Lewis": 1797639473.5103986,
+  "Toytown": 1797639473.2312198,
+  "Urban Outfitters": 1797639473.5100868
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -2101,10 +2102,13 @@
    "url": "https://cloudnineboutique.net/products/needoh-panic-pete-squishy-fidget-toy"
   },
   "Cloud Nine Boutique|needoh-polar-glow-penguin-crunchy-snow-groovy-squishy-fidget-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://cloudnineboutique.net/cart/54693726650701:1",
+   "options": {
+    "54693726650701": "Default Title"
+   },
    "price": "£12.00",
-   "title": "NeeDoh Polar Glow Penguin Crunchy Snow Groovy Squishy Fidget Toy (Pre-Order)",
+   "title": "NeeDoh Polar Glow Penguin Crunchy Snow Groovy Squishy Fidget Toy",
    "url": "https://cloudnineboutique.net/products/needoh-polar-glow-penguin-crunchy-snow-groovy-squishy-fidget-toy"
   },
   "Cloud Nine Boutique|needoh-ramen-noodlies-stretchy-squishy-fidget-toy": {
