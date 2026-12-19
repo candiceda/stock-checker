@@ -38,6 +38,7 @@
   "stock|JKDIRECT|needoh teenie cool kittens 4 pack": 1797553300.7075205,
   "stock|JKDIRECT|rare mystery needoh! - coal, gingerbread man + more": 1797594072.934774,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1797613658.2640257,
+  "stock|Jadlam Toys|needoh teenie nice ice baby cube bundle": 1797673210.1818423,
   "stock|Jukupop|needoh colour change stress ball fidget sensory toy": 1797515961.4037688,
   "stock|Jukupop|needoh glow in the dark sensory fidget toy for stress relief": 1797616419.1349823,
   "stock|Jukupop|needoh nice berg 3.5\" - swirl - glitter & glow - jumbo nice cube blue - sensory squishy fidget toy for stress relief": 1797601277.6720471,
@@ -307,7 +308,9 @@
    "untitled-30-oct-at-20-33",
    "world-s-smallest-needoh"
   ],
-  "Jadlam Toys": [],
+  "Jadlam Toys": [
+   "needoh-teenie-nice-ice-baby-cube-bundle"
+  ],
   "Jukupop": [
    "scrunchems-marshmallow-squishy",
    "speks-christmas-bundle-includes-gump-tree-5-other-items",
@@ -5599,8 +5602,11 @@
    "url": "https://www.jadlamracingmodels.com/products/needoh-teenie-needoh-3-pack-fidget-stress-toy-assorted-colours"
   },
   "Jadlam Toys|needoh-teenie-nice-ice-baby-cube-bundle": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.jadlamracingmodels.com/cart/56415632294225:1",
+   "options": {
+    "56415632294225": "Default Title"
+   },
    "price": "£9.99",
    "title": "NeeDoh Teenie Nice Ice Baby Cube Bundle",
    "url": "https://www.jadlamracingmodels.com/products/needoh-teenie-nice-ice-baby-cube-bundle"
