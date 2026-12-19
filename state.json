@@ -28,6 +28,7 @@
   "stock|JKDIRECT|needoh glow in the dark orange - rare full size!": 1797592512.4575956,
   "stock|JKDIRECT|needoh good vibes only heart - random colour": 1797583030.347637,
   "stock|JKDIRECT|needoh knittens": 1797586232.818754,
+  "stock|JKDIRECT|needoh nice berg swirl - random colour": 1797680200.75168,
   "stock|JKDIRECT|needoh nice cream cone - random colour": 1797591066.1105394,
   "stock|JKDIRECT|needoh nice lump of coal - us exclusive": 1797587954.5028481,
   "stock|JKDIRECT|needoh peace o’cake": 1797591065.8139412,
@@ -304,7 +305,8 @@
    "speks-gump-tree",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh"
+   "world-s-smallest-needoh",
+   "needoh"
   ],
   "Jadlam Toys": [
    "needoh-teenie-nice-ice-baby-cube-bundle"
@@ -463,11 +465,11 @@
  },
  "full_scan_slot": 998711,
  "last_checked": {
-  "Austins": 1797679703.8922386,
-  "Hobbycraft": 1797679703.891921,
-  "John Lewis": 1797679703.8918962,
-  "Toytown": 1797679703.8901234,
-  "Urban Outfitters": 1797679703.8912237
+  "Austins": 1797680200.8108675,
+  "Hobbycraft": 1797680200.8105028,
+  "John Lewis": 1797680200.8104792,
+  "Toytown": 1797680200.74986,
+  "Urban Outfitters": 1797680200.7512536
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -4494,10 +4496,13 @@
    "url": "https://www.isaacstreasures.com/product/needoh-peace-o-cake-squishy-fidget-toy/"
   },
   "JKDIRECT|needoh": {
-   "available": false,
-   "options": {},
-   "price": "£47.00",
-   "title": "NeeDoh Nice Berg Swirl - Random Colour (Damaged Packaging)",
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55646113431879:1",
+   "options": {
+    "55646113431879": "Default Title"
+   },
+   "price": "£40.00",
+   "title": "NeeDoh Nice Berg Swirl - Random Colour",
    "url": "https://jkdirectstore.com/products/needoh"
   },
   "JKDIRECT|needoh-1-drop": {
