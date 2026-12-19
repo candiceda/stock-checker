@@ -1,6 +1,7 @@
 {
  "announced": {
   "listing|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797543211.2620676,
+  "listing|Funhouse Toys|needoh nice cream cone 3 pack - one of each colour": 1797665655.0903754,
   "listing|JKDIRECT|needoh 2026 advent calendar – individual fidgets & replacement pieces": 1797504220.4547899,
   "listing|JKDIRECT|needoh glow in the dark green - rare full size!": 1797592512.2383134,
   "listing|JKDIRECT|needoh glow in the dark orange - rare full size!": 1797592294.8035676,
@@ -201,7 +202,8 @@
    "needoh-swirl-cube-set-of-4",
    "needoh-teenie-needoh-fuzz-ball-3-pack",
    "scrunchems-marshmallow-foam-squishy",
-   "super-needoh-fuzzball"
+   "super-needoh-fuzzball",
+   "needoh-nice-cream-cone-3-pack-one-of-each-colour"
   ],
   "Funky Fidgets": [
    "colour-change-needoh-1",
@@ -567,6 +569,7 @@
   "The Fidget Works|scrunchems-marshmallow-squishy": 1797367461.4325705,
   "The Kid Collective|needoh-cool-cats-teenie-multi-pack": 1797511293.371133,
   "Toys4you|needoh-nice-berg-swirl-giant-marbled-fidget-cube": 1797606920.4947827,
+  "Toys4you|needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy": 1797665655.0901902,
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": 1796989816.053669
  },
  "opt_gone": {
@@ -935,6 +938,9 @@
   },
   "Toys4you|needoh-nice-berg-swirl-giant-marbled-fidget-cube": {
    "61238324134218": 1797606920.4947827
+  },
+  "Toys4you|needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy": {
+   "65109694382410": 1797665655.0901902
   },
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": {
    "53233716134218": 1796989816.053669
@@ -2787,6 +2793,13 @@
    "price": "£0.00",
    "title": "Coming Soon... Needoh Nice Cream Cone NEW FOR 2026",
    "url": "https://funhousetoys.co.uk/products/needoh-nice-cream-cone"
+  },
+  "Funhouse Toys|needoh-nice-cream-cone-3-pack-one-of-each-colour": {
+   "available": false,
+   "options": {},
+   "price": "£26.99",
+   "title": "NeeDoh Nice Cream Cone 3 PACK - One of Each Colour",
+   "url": "https://funhousetoys.co.uk/products/needoh-nice-cream-cone-3-pack-one-of-each-colour"
   },
   "Funhouse Toys|needoh-nice-cream-squishy-fidget-toy-one-colour-picked-at-random": {
    "available": false,
@@ -8607,11 +8620,8 @@
    "url": "https://www.toys4you.co.uk/products/needoh-nice-berg-swirl-giant-marbled-fidget-cube"
   },
   "Toys4you|needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy": {
-   "available": true,
-   "checkout": "https://www.toys4you.co.uk/cart/65109694382410:1",
-   "options": {
-    "65109694382410": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£29.00",
    "title": "NeeDoh Nice Cube Swirl Super Solid Squish Stress Relieving Fidget Toy",
    "url": "https://www.toys4you.co.uk/products/needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy"
