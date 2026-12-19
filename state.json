@@ -15,9 +15,10 @@
   "stock|Cloud Nine Boutique|needoh classic groovy squishy fidget toy": 1797629980.6945255,
   "stock|Cloud Nine Boutique|needoh fuzzball wonder waves velvet squeeze squishy fidget toy (pre-order)": 1797639725.9327762,
   "stock|Cloud Nine Boutique|needoh mello mallo marshmallow groovy squishy fidget toy (pre-order)": 1797635907.1157327,
+  "stock|Cloud Nine Boutique|needoh nice cube swirl super solid squish stress relieving fidget toy (pre-order)": 1797640070.2799895,
   "stock|Cloud Nine Boutique|needoh niceberg swirl super solid squish large ice cube fidget toy (pre-order)": 1797635906.6571822,
   "stock|Cloud Nine Boutique|needoh polar glow penguin crunchy snow groovy squishy fidget toy": 1797639473.231433,
-  "stock|Cloud Nine Boutique|needoh sploot splat super solid squish fidget toy": 1797621912.9248495,
+  "stock|Cloud Nine Boutique|needoh sploot splat super solid squish fidget toy": 1797640070.5154185,
   "stock|Cloud Nine Boutique|needoh teenie cool cats squishy fidget toy 3 pack (pre-order)": 1797635906.8827288,
   "stock|Cloud Nine Boutique|needoh teenie fuzzball velvet squeeze groovy squishy fidget toy 3 pack": 1797535887.928356,
   "stock|Cloud Nine Boutique|needoh teenie hot shots sports ball fidget toy 4 pack (pre-order)": 1797639943.6828816,
@@ -476,7 +477,7 @@
   "Cloud Nine Boutique|needoh-dream-drop-raindrop-squishy-fidget-toy": 1797538258.1308167,
   "Cloud Nine Boutique|needoh-nice-ice-baby-groovy-squishy-fidget-toy": 1797629980.9335809,
   "Cloud Nine Boutique|needoh-polar-glow-penguin-crunchy-snow-groovy-squishy-fidget-toy": 1797639599.7620263,
-  "Cloud Nine Boutique|needoh-sploot-splat-super-solid-squish-fidget-toy": 1797622287.8816047,
+  "Cloud Nine Boutique|needoh-teenie-hot-shots-sports-ball-fidget-toy-4-pack": 1797640070.75823,
   "Fidget Fables|needoh-colour-changing-squish-ball": 1797335407.3177378,
   "Fidget Fables|needoh-peace-o-cake": 1797418862.7183015,
   "Fidget Fables|needoh-teenie-cool-cats-3-pack": 1797333442.9293578,
@@ -596,8 +597,8 @@
   "Cloud Nine Boutique|needoh-polar-glow-penguin-crunchy-snow-groovy-squishy-fidget-toy": {
    "54693726650701": 1797639599.7620263
   },
-  "Cloud Nine Boutique|needoh-sploot-splat-super-solid-squish-fidget-toy": {
-   "54693704466765": 1797622287.8816047
+  "Cloud Nine Boutique|needoh-teenie-hot-shots-sports-ball-fidget-toy-4-pack": {
+   "54693685920077": 1797640070.75823
   },
   "Fidget Fables|needoh-colour-changing-squish-ball": {
    "55516960194900": 1797332985.4340317,
@@ -2054,9 +2055,12 @@
    "url": "https://cloudnineboutique.net/products/needoh-nice-cube-super-solid-squish-fidget-toy"
   },
   "Cloud Nine Boutique|needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy": {
-   "available": false,
-   "options": {},
-   "price": "£15.00",
+   "available": true,
+   "checkout": "https://cloudnineboutique.net/cart/54693688541517:1",
+   "options": {
+    "54693688541517": "Default Title"
+   },
+   "price": "£12.00",
    "title": "NeeDoh Nice Cube Swirl Super Solid Squish Stress Relieving Fidget Toy (Pre-Order)",
    "url": "https://cloudnineboutique.net/products/needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy"
   },
@@ -2134,8 +2138,11 @@
    "url": "https://cloudnineboutique.net/products/needoh-snow-ball-crunch-squishy-fidget-toy"
   },
   "Cloud Nine Boutique|needoh-sploot-splat-super-solid-squish-fidget-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://cloudnineboutique.net/cart/54693704466765:1",
+   "options": {
+    "54693704466765": "Default Title"
+   },
    "price": "£12.00",
    "title": "NeeDoh Sploot Splat Super Solid Squish Fidget Toy",
    "url": "https://cloudnineboutique.net/products/needoh-sploot-splat-super-solid-squish-fidget-toy"
@@ -2238,11 +2245,8 @@
    "url": "https://cloudnineboutique.net/products/needoh-teenie-fuzzball-velvet-squeeze-groovy-squishy-fidget-toy-3-pack"
   },
   "Cloud Nine Boutique|needoh-teenie-hot-shots-sports-ball-fidget-toy-4-pack": {
-   "available": true,
-   "checkout": "https://cloudnineboutique.net/cart/54693685920077:1",
-   "options": {
-    "54693685920077": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£15.00",
    "title": "NeeDoh Teenie Hot Shots Sports Ball Fidget Toy 4 Pack (Pre-Order)",
    "url": "https://cloudnineboutique.net/products/needoh-teenie-hot-shots-sports-ball-fidget-toy-4-pack"
