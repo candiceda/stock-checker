@@ -470,11 +470,11 @@
  },
  "full_scan_slot": 998735,
  "last_checked": {
-  "Austins": 1797722798.330744,
-  "Hobbycraft": 1797722798.3305244,
-  "John Lewis": 1797722798.3305166,
-  "Toytown": 1797722798.3290267,
-  "Urban Outfitters": 1797722798.3300695
+  "Austins": 1797723324.244321,
+  "Hobbycraft": 1797723324.2440507,
+  "John Lewis": 1797723324.2440424,
+  "Toytown": 1797723324.2426727,
+  "Urban Outfitters": 1797723324.2436464
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -798,7 +798,8 @@
    "55436965904711": 1797552074.1735299
   },
   "JKDIRECT|needoh-super-fuzzball": {
-   "55500721291591": 1797428364.028126
+   "55500721291591": 1797428364.028126,
+   "55500721324359": 1797723324.2439747
   },
   "JKDIRECT|needoh-super-groovy-glob-random-colour": {
    "56050194579783": 1797594073.198213
@@ -5157,9 +5158,8 @@
   },
   "JKDIRECT|needoh-super-fuzzball": {
    "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55500721324359:1",
+   "checkout": "https://jkdirectstore.com/cart/55500721357127:1",
    "options": {
-    "55500721324359": "Purple",
     "55500721357127": "Green"
    },
    "price": "£46.00",
