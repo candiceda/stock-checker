@@ -23,7 +23,7 @@
   "stock|Cloud Nine Boutique|needoh teenie fuzzball velvet squeeze groovy squishy fidget toy 3 pack": 1797535887.928356,
   "stock|Cloud Nine Boutique|needoh teenie hot shots sports ball fidget toy 4 pack (pre-order)": 1797639943.6828816,
   "stock|Cloud Nine Boutique|teenie needoh nice ice baby inc 1 cube (colour choosen at random)": 1797641981.8556454,
-  "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797615569.1713982,
+  "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797665157.7840333,
   "stock|Funky Fidgets|needoh nice cream cone": 1797629586.2156637,
   "stock|JKDIRECT|needoh 2026 advent calendar – individual fidgets & replacement pieces": 1797505987.9403749,
   "stock|JKDIRECT|needoh glow in the dark orange - rare full size!": 1797592512.4575956,
@@ -487,7 +487,6 @@
   "Fidget Fables|needoh-teenie-cool-cats-3-pack": 1797333442.9293578,
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
   "Funhouse Toys|needoh-cool-cats-teenie-velvet-squeeze-mini-cat-fidget-toy-4-pack": 1797437672.9484777,
-  "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": 1797628031.0719595,
   "Funhouse Toys|needoh-swirl-cube-set-of-4": 1796925367.4475884,
   "Funky Fidgets|colour-change-needoh-1": 1797271299.8400183,
   "Funky Fidgets|needoh-cake": 1797447750.176254,
@@ -632,11 +631,6 @@
   },
   "Funhouse Toys|needoh-cool-cats-teenie-velvet-squeeze-mini-cat-fidget-toy-4-pack": {
    "61053662986585": 1797437672.9484777
-  },
-  "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": {
-   "61170979963225": 1797628031.0719595,
-   "61170979995993": 1797618923.2470477,
-   "61170980028761": 1797618083.9570796
   },
   "Funhouse Toys|needoh-swirl-cube-set-of-4": {
    "60571884912985": 1796925367.4475884
@@ -2774,8 +2768,13 @@
    "url": "https://funhousetoys.co.uk/products/needoh-mello-mallo-classic-groovy-soft-pastel-marshmellow-squishy"
   },
   "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funhousetoys.co.uk/cart/61170979963225:1",
+   "options": {
+    "61170979963225": "Orange",
+    "61170979995993": "Purple/Pinks",
+    "61170980028761": "Blue/Pinks"
+   },
    "price": "£17.99",
    "title": "NeeDoh Nice Berg Swirl Fidget Toy Squish",
    "url": "https://funhousetoys.co.uk/products/needoh-nice-berg-swirl-fidget-toy-squish"
