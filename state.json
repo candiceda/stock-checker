@@ -381,14 +381,14 @@
   ],
   "The Fidget Works": [
    "needoh-dream-drop",
+   "needoh-glitter-glow-nice-cube",
    "needoh-nice-cube",
    "needoh-nice-ice-baby",
    "needoh-snow-ball-crunch",
    "needoh-sploot-splat",
    "needoh-teenie-swirl-fidget-toy-4-pack",
    "scrunchems-marshmallow-squishy",
-   "teenie-needoh-cool-cats-fidget-toys-3",
-   "needoh-glitter-glow-nice-cube"
+   "teenie-needoh-cool-cats-fidget-toys-3"
   ],
   "The Kid Collective": [],
   "Tinker & Tot": [],
@@ -469,7 +469,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998722,
+ "full_scan_slot": 998723,
  "last_checked": {
   "Austins": 1797701493.394484,
   "Hobbycraft": 1797701493.394173,
@@ -575,6 +575,8 @@
   "The Dyslexia Shop|needoh": 1797619383.3308148,
   "The Dyslexia Shop|needoh-gumdrop": 1797527633.903166,
   "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": 1797515462.2148194,
+  "The Fidget Works|needoh-dream-drop": 1797701648.3859105,
+  "The Fidget Works|needoh-glitter-glow-nice-cube": 1797701648.3859038,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
   "The Fidget Works|needoh-nice-cube": 1797285491.4617698,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1797367461.4325705,
@@ -935,7 +937,11 @@
    "55709793157502": 1797515462.2148194
   },
   "The Fidget Works|needoh-dream-drop": {
+   "55636031701377": 1797701648.3859105,
    "55636031766913": 1797701493.3937755
+  },
+  "The Fidget Works|needoh-glitter-glow-nice-cube": {
+   "55653193613697": 1797701648.3859038
   },
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
    "55588184326529": 1797263556.7184467
@@ -7930,21 +7936,15 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-advent-calendar-2026"
   },
   "The Fidget Works|needoh-dream-drop": {
-   "available": true,
-   "checkout": "https://thefidgetworks.co.uk/cart/55636031701377:1",
-   "options": {
-    "55636031701377": "Blue"
-   },
+   "available": false,
+   "options": {},
    "price": "£12.99",
    "title": "NeeDoh Dream Drop",
    "url": "https://thefidgetworks.co.uk/products/needoh-dream-drop"
   },
   "The Fidget Works|needoh-glitter-glow-nice-cube": {
-   "available": true,
-   "checkout": "https://thefidgetworks.co.uk/cart/55653193613697:1",
-   "options": {
-    "55653193613697": "Blue"
-   },
+   "available": false,
+   "options": {},
    "price": "£9.99",
    "title": "NeeDoh Glitter & Glow Nice Cube",
    "url": "https://thefidgetworks.co.uk/products/needoh-glitter-glow-nice-cube"
