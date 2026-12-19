@@ -458,7 +458,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998702,
+ "full_scan_slot": 998703,
  "last_checked": {
   "Austins": 1797665374.9661086,
   "Hobbycraft": 1797665374.9657526,
@@ -631,6 +631,9 @@
   },
   "Funhouse Toys|needoh-cool-cats-teenie-velvet-squeeze-mini-cat-fidget-toy-4-pack": {
    "61053662986585": 1797437672.9484777
+  },
+  "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": {
+   "61170979963225": 1797665535.566066
   },
   "Funhouse Toys|needoh-swirl-cube-set-of-4": {
    "60571884912985": 1796925367.4475884
@@ -2769,9 +2772,8 @@
   },
   "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": {
    "available": true,
-   "checkout": "https://funhousetoys.co.uk/cart/61170979963225:1",
+   "checkout": "https://funhousetoys.co.uk/cart/61170979995993:1",
    "options": {
-    "61170979963225": "Orange",
     "61170979995993": "Purple/Pinks",
     "61170980028761": "Blue/Pinks"
    },
