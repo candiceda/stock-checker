@@ -458,11 +458,11 @@
  },
  "full_scan_slot": 998692,
  "last_checked": {
-  "Austins": 1797645648.7685947,
-  "Hobbycraft": 1797645648.7682495,
-  "John Lewis": 1797645648.7682376,
-  "Toytown": 1797645648.7662702,
-  "Urban Outfitters": 1797645648.7677124
+  "Austins": 1797646151.5918798,
+  "Hobbycraft": 1797646151.5915196,
+  "John Lewis": 1797646151.5915072,
+  "Toytown": 1797646151.589595,
+  "Urban Outfitters": 1797646151.5909934
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -5934,7 +5934,7 @@
   "Learning Space|dream-drop-needoh-squishy-toy": {
    "available": false,
    "options": {},
-   "price": "£12.51",
+   "price": "£12.52",
    "title": "NEEDOH Dream Drop - Squishy Toy",
    "url": "https://learningspace.co.uk/products/dream-drop-needoh-squishy-toy"
   },
@@ -5983,7 +5983,7 @@
   "Learning Space|needoh-booper": {
    "available": false,
    "options": {},
-   "price": "£10.95",
+   "price": "£10.96",
    "title": "Needoh Booper",
    "url": "https://learningspace.co.uk/products/needoh-booper"
   },
@@ -6004,7 +6004,7 @@
   "Learning Space|needoh-donut": {
    "available": false,
    "options": {},
-   "price": "£14.07",
+   "price": "£14.08",
    "title": "Needoh Donut",
    "url": "https://learningspace.co.uk/products/needoh-donut"
   },
@@ -6018,7 +6018,7 @@
   "Learning Space|needoh-jelly-donuts-stress-fidget-toy": {
    "available": false,
    "options": {},
-   "price": "£12.51",
+   "price": "£12.52",
    "title": "Needoh Jelly Donuts Stress Fidget Toy",
    "url": "https://learningspace.co.uk/products/needoh-jelly-donuts-stress-fidget-toy"
   },
@@ -6032,7 +6032,7 @@
   "Learning Space|needoh-nice-cube-swirl-fidget-toy": {
    "available": false,
    "options": {},
-   "price": "£10.95",
+   "price": "£10.96",
    "title": "NeeDoh Nice Cube Swirl Fidget Toy",
    "url": "https://learningspace.co.uk/products/needoh-nice-cube-swirl-fidget-toy"
   },
@@ -6934,7 +6934,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£11.25",
+   "price": "£11.26",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -6948,7 +6948,7 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£13.13",
+   "price": "£13.14",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
@@ -6962,14 +6962,14 @@
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£15.01",
+   "price": "£15.02",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£16.89",
+   "price": "£16.90",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
@@ -6983,21 +6983,21 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£28.16",
+   "price": "£28.17",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£13.13",
+   "price": "£13.14",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£15.01",
+   "price": "£15.02",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
