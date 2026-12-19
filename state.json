@@ -13,6 +13,7 @@
   "stock|Bigjigs Toys|needoh squisher the reindoh - squishy reindeer christmas fidget toy for kids": 1797520540.3625896,
   "stock|Chocoloons|needoh niceberg swirl assortment": 1797547889.8607872,
   "stock|Cloud Nine Boutique|needoh classic groovy squishy fidget toy": 1797629980.6945255,
+  "stock|Cloud Nine Boutique|needoh fuzzball wonder waves velvet squeeze squishy fidget toy (pre-order)": 1797639725.9327762,
   "stock|Cloud Nine Boutique|needoh mello mallo marshmallow groovy squishy fidget toy (pre-order)": 1797635907.1157327,
   "stock|Cloud Nine Boutique|needoh niceberg swirl super solid squish large ice cube fidget toy (pre-order)": 1797635906.6571822,
   "stock|Cloud Nine Boutique|needoh polar glow penguin crunchy snow groovy squishy fidget toy": 1797639473.231433,
@@ -1911,9 +1912,12 @@
    "url": "https://cloudnineboutique.net/products/needoh-fuzzball-velvet-squeeze-stress-relief-fidget-toy"
   },
   "Cloud Nine Boutique|needoh-fuzzball-wonder-waves-velvet-squeeze-squishy-fidget-toy": {
-   "available": false,
-   "options": {},
-   "price": "£20.00",
+   "available": true,
+   "checkout": "https://cloudnineboutique.net/cart/54693723767117:1",
+   "options": {
+    "54693723767117": "Default Title"
+   },
+   "price": "£12.00",
    "title": "NeeDoh Fuzzball Wonder Waves Velvet Squeeze Squishy Fidget Toy (Pre-Order)",
    "url": "https://cloudnineboutique.net/products/needoh-fuzzball-wonder-waves-velvet-squeeze-squishy-fidget-toy"
   },
