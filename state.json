@@ -29,7 +29,7 @@
   "stock|JKDIRECT|needoh good vibes only heart - random colour": 1797583030.347637,
   "stock|JKDIRECT|needoh knittens": 1797586232.818754,
   "stock|JKDIRECT|needoh nice berg swirl - random colour": 1797680200.75168,
-  "stock|JKDIRECT|needoh nice cream cone - random colour": 1797591066.1105394,
+  "stock|JKDIRECT|needoh nice cream cone - random colour": 1797681741.4309347,
   "stock|JKDIRECT|needoh nice lump of coal - us exclusive": 1797587954.5028481,
   "stock|JKDIRECT|needoh peace o’cake": 1797591065.8139412,
   "stock|JKDIRECT|needoh squisher the reindoh w/ sticker pack": 1797586232.5542204,
@@ -232,6 +232,7 @@
   "Giftology": [],
   "Infinity Collectables": [],
   "JKDIRECT": [
+   "needoh",
    "needoh-1-drop",
    "needoh-2026-advent-calendar-replacement-spare-items",
    "needoh-baby-boos-3-pack",
@@ -305,8 +306,7 @@
    "speks-gump-tree",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh",
-   "needoh"
+   "world-s-smallest-needoh"
   ],
   "Jadlam Toys": [
    "needoh-teenie-nice-ice-baby-cube-bundle"
@@ -463,7 +463,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998711,
+ "full_scan_slot": 998712,
  "last_checked": {
   "Austins": 1797681586.360451,
   "Hobbycraft": 1797681586.3600461,
@@ -522,7 +522,6 @@
   "JKDIRECT|needoh-knittens": 1797588920.5208297,
   "JKDIRECT|needoh-mellow-mallow": 1797591192.8446596,
   "JKDIRECT|needoh-nice-berg": 1797376661.7047288,
-  "JKDIRECT|needoh-nice-cream-cone": 1797604528.318432,
   "JKDIRECT|needoh-nice-cube-blue": 1796870438.796852,
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
   "JKDIRECT|needoh-nice-ice-baby-4-pack": 1797552074.1735651,
@@ -701,6 +700,9 @@
   "Funkytoystore|needoh-nice-berg-blue": {
    "68339434422603": 1797358931.3091714
   },
+  "Giftology|stress-ball-sploot-splat-fidget-toy-individual-blob-like-extensions-assorted-colours": {
+   "51901361717576": 1797681741.429766
+  },
   "JKDIRECT|needoh-2026-advent-calendar-replacement-spare-items": {
    "56392807416135": 1797678907.703604
   },
@@ -743,9 +745,6 @@
   },
   "JKDIRECT|needoh-nice-berg": {
    "55436028576071": 1797376661.7047288
-  },
-  "JKDIRECT|needoh-nice-cream-cone": {
-   "55665654825287": 1797604528.318432
   },
   "JKDIRECT|needoh-nice-cube-blue": {
    "55700378386759": 1796870438.796852,
@@ -3263,8 +3262,7 @@
    "checkout": "https://giftology-uk.com/cart/51901361652040:1",
    "options": {
     "51901361652040": "Purple",
-    "51901361684808": "Green",
-    "51901361717576": "Blue"
+    "51901361684808": "Green"
    },
    "price": "£20.00",
    "title": "Stress Ball: Sploot Splat Fidget Toy Individual - Blob - Assorted Colours - NEEDOH",
@@ -4901,8 +4899,11 @@
    "url": "https://jkdirectstore.com/products/needoh-nice-berg-swirl-random-colour"
   },
   "JKDIRECT|needoh-nice-cream-cone": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55665654825287:1",
+   "options": {
+    "55665654825287": "Default Title"
+   },
    "price": "£27.00",
    "title": "NeeDoh Nice Cream Cone - Random Colour",
    "url": "https://jkdirectstore.com/products/needoh-nice-cream-cone"
