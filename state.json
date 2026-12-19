@@ -465,11 +465,11 @@
  },
  "full_scan_slot": 998709,
  "last_checked": {
-  "Austins": 1797676892.038407,
-  "Hobbycraft": 1797676892.0382605,
-  "John Lewis": 1797676892.0382526,
-  "Toytown": 1797676892.037482,
-  "Urban Outfitters": 1797676892.037972
+  "Austins": 1797677363.290117,
+  "Hobbycraft": 1797677363.2899008,
+  "John Lewis": 1797677363.2898962,
+  "Toytown": 1797677363.2889235,
+  "Urban Outfitters": 1797677363.2896516
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -2766,7 +2766,7 @@
   "Funhouse Toys|needoh-mello-mallo-classic-groovy-soft-pastel-marshmellow-squishy": {
    "available": false,
    "options": {},
-   "price": "£19.99",
+   "price": "£18.99",
    "title": "NeeDoh Mello Mallo Colour Changingl Marshmallow Fidget Squishy",
    "url": "https://funhousetoys.co.uk/products/needoh-mello-mallo-classic-groovy-soft-pastel-marshmellow-squishy"
   },
