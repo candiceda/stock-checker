@@ -55,6 +55,7 @@
   "stock|Science Museum Shop|needoh nice cube swirl - squish sensory toy": 1797536238.2243946,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797600712.075405,
   "stock|The Dyslexia Shop|needoh": 1797610652.6060436,
+  "stock|The Fidget Works|needoh dream drop": 1797701272.659428,
   "stock|The Fidget Works|needoh glitter & glow nice cube": 1797701148.8548882,
   "stock|The Fidget Works|teenie needoh cool cats fidget toys 3": 1797701148.732541,
   "stock|Toys4you|needoh fidget toy bundle – pack of 5 sensory stress toys | perfect christmas gift for kids": 1797688917.197469,
@@ -574,10 +575,10 @@
   "The Dyslexia Shop|needoh": 1797619383.3308148,
   "The Dyslexia Shop|needoh-gumdrop": 1797527633.903166,
   "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": 1797515462.2148194,
-  "The Fidget Works|needoh-dream-drop": 1797255703.882084,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
   "The Fidget Works|needoh-nice-cube": 1797285491.4617698,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1797367461.4325705,
+  "The Fidget Works|teenie-needoh-cool-cats-fidget-toys-3": 1797701272.6594055,
   "The Kid Collective|needoh-cool-cats-teenie-multi-pack": 1797511293.371133,
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": 1796989816.053669
  },
@@ -933,10 +934,6 @@
   "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": {
    "55709793157502": 1797515462.2148194
   },
-  "The Fidget Works|needoh-dream-drop": {
-   "55636031701377": 1797255703.882084,
-   "55636031766913": 1797255703.882084
-  },
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
    "55588184326529": 1797263556.7184467
   },
@@ -947,6 +944,9 @@
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
    "55797200355713": 1797367461.4325705
+  },
+  "The Fidget Works|teenie-needoh-cool-cats-fidget-toys-3": {
+   "55919691432321": 1797701272.6594055
   },
   "The Kid Collective|needoh-cool-cats-teenie-multi-pack": {
    "56853252407631": 1797511293.371133
@@ -7927,8 +7927,12 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-advent-calendar-2026"
   },
   "The Fidget Works|needoh-dream-drop": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thefidgetworks.co.uk/cart/55636031701377:1",
+   "options": {
+    "55636031701377": "Blue",
+    "55636031766913": "Purple"
+   },
    "price": "£12.99",
    "title": "NeeDoh Dream Drop",
    "url": "https://thefidgetworks.co.uk/products/needoh-dream-drop"
@@ -7993,11 +7997,8 @@
    "url": "https://thefidgetworks.co.uk/products/scrunchems-marshmallow-squishy"
   },
   "The Fidget Works|teenie-needoh-cool-cats-fidget-toys-3": {
-   "available": true,
-   "checkout": "https://thefidgetworks.co.uk/cart/55919691432321:1",
-   "options": {
-    "55919691432321": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£11.99",
    "title": "Teenie NeeDoh Cool Cats Fidget Toys 3",
    "url": "https://thefidgetworks.co.uk/products/teenie-needoh-cool-cats-fidget-toys-3"
