@@ -5,6 +5,7 @@
   "listing|Funhouse Toys|needoh sploot splat - 3 pack": 1797693167.3706305,
   "listing|Giftology|stress ball: fuzz ball wonder waves fidget toy - assorted colours - needoh": 1797695617.195845,
   "listing|Giftology|stress ball: jelly squish fidget toy individual - needoh": 1797695617.1504683,
+  "listing|Giftology|stress ball: needoh teenie singles groovy glob! mini fidget toy individual - needoh": 1797697394.854219,
   "listing|Giftology|stress ball: nice ice baby mini cube fidget toy individual - needoh": 1797695617.0952933,
   "listing|JKDIRECT|needoh glow in the dark green - rare full size!": 1797592512.2383134,
   "listing|JKDIRECT|needoh glow in the dark orange - rare full size!": 1797592294.8035676,
@@ -29,6 +30,7 @@
   "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797688917.4616785,
   "stock|Funhouse Toys|needoh sploot splat - 3 pack": 1797694915.8397577,
   "stock|Funky Fidgets|needoh nice cream cone": 1797629586.2156637,
+  "stock|Giftology|stress ball: nice ice baby mini cube fidget toy individual - needoh": 1797697394.8200243,
   "stock|JKDIRECT|needoh glow in the dark orange - rare full size!": 1797592512.4575956,
   "stock|JKDIRECT|needoh good vibes only heart - random colour": 1797583030.347637,
   "stock|JKDIRECT|needoh knittens": 1797586232.818754,
@@ -3261,8 +3263,13 @@
    "url": "https://giftology-uk.com/products/stress-ball-nice-cube-swirl-fidget-toy-individual-needoh"
   },
   "Giftology|stress-ball-nice-ice-baby-mini-fidget-toy-individual-needoh": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://giftology-uk.com/cart/51469591773512:1",
+   "options": {
+    "51469591773512": "pink",
+    "51469591806280": "purple",
+    "51469591839048": "blue"
+   },
    "price": "£7.00",
    "title": "Stress Ball: Nice Ice Baby Mini cube Fidget Toy Individual - Needoh",
    "url": "https://giftology-uk.com/products/stress-ball-nice-ice-baby-mini-fidget-toy-individual-needoh"
@@ -3305,6 +3312,13 @@
    "price": "£27.00",
    "title": "Stress Ball: Teenie Set 4 Fuzz Ball Fidget Toy - Assorted Colours - Needoh",
    "url": "https://giftology-uk.com/products/stress-ball-teenie-set-4-fuzz-ball-fidget-toy-assorted-colours-needoh"
+  },
+  "Giftology|stress-ball-the-groovy-glob-mini-fidget-toy-individual-needoh": {
+   "available": false,
+   "options": {},
+   "price": "£7.00",
+   "title": "Stress Ball: NeeDoh Teenie Singles Groovy Glob! Mini Fidget Toy Individual - Needoh",
+   "url": "https://giftology-uk.com/products/stress-ball-the-groovy-glob-mini-fidget-toy-individual-needoh"
   },
   "Infinity Collectables|color-changing-nee-doh": {
    "available": false,
