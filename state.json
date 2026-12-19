@@ -2,6 +2,7 @@
  "announced": {
   "listing|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797543211.2620676,
   "listing|Funhouse Toys|needoh nice cream cone 3 pack - one of each colour": 1797665655.0903754,
+  "listing|Funhouse Toys|needoh sploot splat - 3 pack": 1797693167.3706305,
   "listing|JKDIRECT|needoh glow in the dark green - rare full size!": 1797592512.2383134,
   "listing|JKDIRECT|needoh glow in the dark orange - rare full size!": 1797592294.8035676,
   "listing|Jadlam Toys|needoh nice-sicle squishy sensory toy": 1797621308.2895663,
@@ -200,7 +201,8 @@
    "needoh-swirl-cube-set-of-4",
    "needoh-teenie-needoh-fuzz-ball-3-pack",
    "scrunchems-marshmallow-foam-squishy",
-   "super-needoh-fuzzball"
+   "super-needoh-fuzzball",
+   "needoh-sploot-splat-3-pack"
   ],
   "Funky Fidgets": [
    "colour-change-needoh-1",
@@ -2851,6 +2853,13 @@
    "price": "£7.99",
    "title": "Coming Soon... Needoh Peace O' Cake - NEW FOR 2026",
    "url": "https://funhousetoys.co.uk/products/needoh-piece-o-cake-new-for-2026-launching-august"
+  },
+  "Funhouse Toys|needoh-sploot-splat-3-pack": {
+   "available": false,
+   "options": {},
+   "price": "£23.99",
+   "title": "NeeDoh Sploot Splat - 3 Pack",
+   "url": "https://funhousetoys.co.uk/products/needoh-sploot-splat-3-pack"
   },
   "Funhouse Toys|needoh-swirl-cube-set-of-4": {
    "available": false,
