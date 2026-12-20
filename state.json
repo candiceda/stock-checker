@@ -30,6 +30,7 @@
   "stock|Funky Fidgets|needoh nice cream cone": 1797629586.2156637,
   "stock|Funky Fidgets|needoh nice cube": 1797700821.740361,
   "stock|Funkytoystore|needoh color change": 1797766028.896941,
+  "stock|Funkytoystore|needoh nice ice cube super solid squish": 1797770591.4004107,
   "stock|Giftology|stress ball: fuzz ball wonder waves fidget toy - assorted colours - needoh": 1797705315.726062,
   "stock|Giftology|stress ball: jelly squish fidget toy individual - needoh": 1797699247.2486067,
   "stock|Giftology|stress ball: nice ice baby mini cube fidget toy individual - needoh": 1797697394.8200243,
@@ -3218,8 +3219,12 @@
    "url": "https://www.funkytoystore.com/products/needoh-nice-ice-baby-super-solid-squish-pack-of-4"
   },
   "Funkytoystore|needoh-nice-ice-cube-super-solid-squish": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.funkytoystore.com/cart/57932715196747:1",
+   "options": {
+    "57932715196747": "Purple",
+    "57932715262283": "Blue"
+   },
    "price": "£15.50",
    "title": "NeeDoh Nice Ice Cube Super Solid Squish",
    "url": "https://www.funkytoystore.com/products/needoh-nice-ice-cube-super-solid-squish"
