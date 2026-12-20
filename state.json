@@ -581,6 +581,7 @@
   "The Fidget Works|needoh-dream-drop": 1797701648.3859105,
   "The Fidget Works|needoh-glitter-glow-nice-cube": 1797701648.3859038,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
+  "The Fidget Works|needoh-nice-cube": 1797761188.2151937,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1797367461.4325705,
   "The Fidget Works|teenie-needoh-cool-cats-fidget-toys-3": 1797701272.6594055,
   "The Kid Collective|needoh-cool-cats-teenie-multi-pack": 1797511293.371133,
@@ -980,7 +981,8 @@
   },
   "The Fidget Works|needoh-nice-cube": {
    "55560069841281": 1797281976.1239321,
-   "55560069874049": 1797760228.7297773
+   "55560069874049": 1797760228.7297773,
+   "55560069906817": 1797761188.2151937
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
    "55797200355713": 1797367461.4325705
@@ -7993,11 +7995,8 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget"
   },
   "The Fidget Works|needoh-nice-cube": {
-   "available": true,
-   "checkout": "https://thefidgetworks.co.uk/cart/55560069906817:1",
-   "options": {
-    "55560069906817": "Pink"
-   },
+   "available": false,
+   "options": {},
    "price": "£10.99",
    "title": "NeeDoh Nice Cube",
    "url": "https://thefidgetworks.co.uk/products/needoh-nice-cube"
