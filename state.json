@@ -3,6 +3,7 @@
   "listing|Chocoloons|needoh sploot splat squishy fidget toy - assortment": 1797705923.2410715,
   "listing|Funhouse Toys|needoh nice cream cone 3 pack - one of each colour": 1797665655.0903754,
   "listing|Funhouse Toys|needoh sploot splat - 3 pack": 1797693167.3706305,
+  "listing|Funhouse Toys|needoh teenie single nice ice baby mini cube - (one supplied)": 1797799097.463134,
   "listing|Giftology|stress ball: fuzz ball wonder waves fidget toy - assorted colours - needoh": 1797695617.195845,
   "listing|Giftology|stress ball: jelly squish fidget toy individual - needoh": 1797695617.1504683,
   "listing|Giftology|stress ball: needoh teenie singles groovy glob! mini fidget toy individual - needoh": 1797697394.854219,
@@ -47,6 +48,7 @@
   "stock|Jukupop|needoh teenie fuzz ball (3 pack)- mini fuzzy sensory toy": 1797797230.0232255,
   "stock|Rainbow Nation|needoh teenie nice ice baby": 1797767769.5024402,
   "stock|Rainbow Nation|needoh teenies - random singles": 1797767310.1151104,
+  "stock|Roskai|roskai sensory squishy fidgets bundle including 1 random needoh": 1797799097.3415575,
   "stock|The Fidget Works|needoh dream drop": 1797701272.659428,
   "stock|The Fidget Works|needoh glitter & glow nice cube": 1797701148.8548882,
   "stock|The Fidget Works|needoh nice cube": 1797759609.9573166,
@@ -201,7 +203,8 @@
    "needoh-swirl-cube-set-of-4",
    "needoh-teenie-needoh-fuzz-ball-3-pack",
    "scrunchems-marshmallow-foam-squishy",
-   "super-needoh-fuzzball"
+   "super-needoh-fuzzball",
+   "needoh-teenie-single-nice-ice-baby-mini-cube-one-supplied"
   ],
   "Funky Fidgets": [
    "colour-change-needoh-1",
@@ -461,11 +464,11 @@
  },
  "full_scan_slot": 998777,
  "last_checked": {
-  "Austins": 1797798600.8100283,
-  "Hobbycraft": 1797798600.8096814,
-  "John Lewis": 1797798600.8096704,
-  "Toytown": 1797798600.8079686,
-  "Urban Outfitters": 1797798600.8091688
+  "Austins": 1797799097.510416,
+  "Hobbycraft": 1797799097.5101175,
+  "John Lewis": 1797799097.5101044,
+  "Toytown": 1797799097.341465,
+  "Urban Outfitters": 1797799097.5096512
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -564,7 +567,6 @@
   "Roskai|christmas-mixed-squishy-bundle-including-needoh-christmas-themed-5-items-in-total": 1797459994.6759527,
   "Roskai|needoh-nice-cream-cone-sensory-fidget": 1797459523.3104208,
   "Roskai|needoh-peace-o-cake-sensory-fidget": 1797459523.3104224,
-  "Roskai|sensory-fidgets-bundle-including-1-random-needoh": 1797477640.406508,
   "Science Museum Shop|needoh-niceberg": 1796905876.6355236,
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": 1797522147.1008239,
   "Scribbler|needoh-nice-cube-stress-ball": 1797533456.7907894,
@@ -933,12 +935,6 @@
    "68241248092475": 1797459523.3104224
   },
   "Roskai|sensory-fidgets-bundle-including-1-random-needoh": {
-   "68106524623163": 1797282500.7411325,
-   "68106524655931": 1797200425.495409,
-   "68106524688699": 1797374486.5734105,
-   "68106524721467": 1797375831.8930194,
-   "68106529767739": 1797413798.9891233,
-   "68106529800507": 1797477640.406508,
    "68197371740475": 1797235503.675586,
    "68197371806011": 1797121394.8222437,
    "68203745444155": 1797466594.0360847,
@@ -2939,6 +2935,13 @@
    "price": "£8.99",
    "title": "NeeDoh Teenie Needoh Fuzz Ball - 3 Pack",
    "url": "https://funhousetoys.co.uk/products/needoh-teenie-needoh-fuzz-ball-3-pack"
+  },
+  "Funhouse Toys|needoh-teenie-single-nice-ice-baby-mini-cube-one-supplied": {
+   "available": false,
+   "options": {},
+   "price": "£3.99",
+   "title": "NeeDoh Teenie Single Nice Ice Baby Mini Cube - (One Supplied)",
+   "url": "https://funhousetoys.co.uk/products/needoh-teenie-single-nice-ice-baby-mini-cube-one-supplied"
   },
   "Funhouse Toys|scrunchems-marshmallow-foam-squishy": {
    "available": false,
@@ -7007,8 +7010,16 @@
    "url": "https://roskai.com/products/scrunchems-marshmallow-squishy"
   },
   "Roskai|sensory-fidgets-bundle-including-1-random-needoh": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://roskai.com/cart/68106524655931:1",
+   "options": {
+    "68106524623163": "5 piece bundle girls (ice cream sundae orange)",
+    "68106524655931": "5 piece bundle girls (peace o cake)",
+    "68106524688699": "5 piece bundle boys (peace o cake)",
+    "68106524721467": "5 piece bundle girls (ice cream sundae pink)",
+    "68106529767739": "5 piece bundle boys (ice cream sundae orange)",
+    "68106529800507": "5 piece bundle boys (ice cream sundae blue)"
+   },
    "price": "£19.99",
    "title": "Roskai Sensory Squishy Fidgets Bundle including 1 Random Needoh",
    "url": "https://roskai.com/products/sensory-fidgets-bundle-including-1-random-needoh"
