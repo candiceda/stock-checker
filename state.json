@@ -26,7 +26,7 @@
   "stock|Funhouse Toys|1 x needoh nice cream cone squishy fidget toy - one colour picked at random": 1797691767.1973553,
   "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797688917.4616785,
   "stock|Funhouse Toys|needoh nice cream cone 3 pack - one of each colour": 1797722955.6621978,
-  "stock|Funhouse Toys|needoh sploot splat - 3 pack": 1797781303.8439167,
+  "stock|Funhouse Toys|needoh sploot splat - 3 pack": 1797785863.1826026,
   "stock|Funky Fidgets|needoh nice cream cone": 1797629586.2156637,
   "stock|Funky Fidgets|needoh nice cube": 1797700821.740361,
   "stock|Funkytoystore|needoh color change": 1797766028.896941,
@@ -497,7 +497,6 @@
   "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": 1797696912.9030228,
   "Funhouse Toys|needoh-nice-cream-cone-3-pack-one-of-each-colour": 1797723106.9588282,
   "Funhouse Toys|needoh-nice-cream-squishy-fidget-toy-one-colour-picked-at-random": 1797691889.426613,
-  "Funhouse Toys|needoh-sploot-splat-3-pack": 1797782018.5666103,
   "Funhouse Toys|needoh-swirl-cube-set-of-4": 1796925367.4475884,
   "Funky Fidgets|colour-change-needoh-1": 1797271299.8400183,
   "Funky Fidgets|needoh-cake": 1797447750.176254,
@@ -670,9 +669,6 @@
   },
   "Funhouse Toys|needoh-nice-cream-squishy-fidget-toy-one-colour-picked-at-random": {
    "61058977956185": 1797691889.426613
-  },
-  "Funhouse Toys|needoh-sploot-splat-3-pack": {
-   "61202476106073": 1797782018.5666103
   },
   "Funhouse Toys|needoh-swirl-cube-set-of-4": {
    "60571884912985": 1796925367.4475884
@@ -2919,8 +2915,11 @@
    "url": "https://funhousetoys.co.uk/products/needoh-piece-o-cake-new-for-2026-launching-august"
   },
   "Funhouse Toys|needoh-sploot-splat-3-pack": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funhousetoys.co.uk/cart/61202476106073:1",
+   "options": {
+    "61202476106073": "Default Title"
+   },
    "price": "£27.99",
    "title": "NeeDoh Sploot Splat - 3 Pack",
    "url": "https://funhousetoys.co.uk/products/needoh-sploot-splat-3-pack"
