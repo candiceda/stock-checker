@@ -43,7 +43,6 @@
   "stock|JKDIRECT|needoh peace o’cake": 1797591065.8139412,
   "stock|JKDIRECT|needoh squisher the reindoh w/ sticker pack": 1797586232.5542204,
   "stock|JKDIRECT|needoh stack pack pink - us exclusive": 1797588189.0368848,
-  "stock|JKDIRECT|needoh teenie cool kittens 4 pack": 1797553300.7075205,
   "stock|JKDIRECT|rare mystery needoh! - coal, gingerbread man + more": 1797682664.2715929,
   "stock|Jadlam Toys|needoh niceberg swirl large ice cube - sensory fidget toy": 1797699581.414163,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1797673336.3237936,
@@ -470,11 +469,11 @@
  },
  "full_scan_slot": 998736,
  "last_checked": {
-  "Austins": 1797725671.3544433,
-  "Hobbycraft": 1797725671.354141,
-  "John Lewis": 1797725671.3541327,
-  "Toytown": 1797725671.3528337,
-  "Urban Outfitters": 1797725671.3537395
+  "Austins": 1797726150.9755783,
+  "Hobbycraft": 1797726150.9753911,
+  "John Lewis": 1797726150.9753845,
+  "Toytown": 1797726150.9742558,
+  "Urban Outfitters": 1797726150.9750764
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
