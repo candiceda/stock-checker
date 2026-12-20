@@ -980,7 +980,8 @@
    "55588184326529": 1797263556.7184467
   },
   "The Fidget Works|needoh-nice-cube": {
-   "55560069841281": 1797281976.1239321
+   "55560069841281": 1797281976.1239321,
+   "55560069874049": 1797760228.7297773
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
    "55797200355713": 1797367461.4325705
@@ -7991,9 +7992,8 @@
   },
   "The Fidget Works|needoh-nice-cube": {
    "available": true,
-   "checkout": "https://thefidgetworks.co.uk/cart/55560069874049:1",
+   "checkout": "https://thefidgetworks.co.uk/cart/55560069906817:1",
    "options": {
-    "55560069874049": "Blue",
     "55560069906817": "Pink"
    },
    "price": "£10.99",
