@@ -23,7 +23,7 @@
   "stock|Cloud Nine Boutique|needoh teenie hot shots sports ball fidget toy 4 pack (pre-order)": 1797639943.6828816,
   "stock|Cloud Nine Boutique|teenie needoh nice ice baby inc 1 cube (colour choosen at random)": 1797778548.8178766,
   "stock|Funhouse Toys|1 x needoh nice cream cone squishy fidget toy - one colour picked at random": 1797691767.1973553,
-  "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797795416.3205633,
+  "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797799218.6229403,
   "stock|Funhouse Toys|needoh nice cream cone 3 pack - one of each colour": 1797722955.6621978,
   "stock|Funhouse Toys|needoh sploot splat - 3 pack": 1797785863.1826026,
   "stock|Funky Fidgets|needoh nice cream cone": 1797629586.2156637,
@@ -494,7 +494,6 @@
   "Fidget Fables|needoh-teenie-cool-cats-3-pack": 1797333442.9293578,
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
   "Funhouse Toys|needoh-cool-cats-teenie-velvet-squeeze-mini-cat-fidget-toy-4-pack": 1797437672.9484777,
-  "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": 1797798140.311403,
   "Funhouse Toys|needoh-nice-cream-cone-3-pack-one-of-each-colour": 1797723106.9588282,
   "Funhouse Toys|needoh-nice-cream-squishy-fidget-toy-one-colour-picked-at-random": 1797691889.426613,
   "Funhouse Toys|needoh-sploot-splat-3-pack": 1797786825.0502017,
@@ -659,11 +658,6 @@
   },
   "Funhouse Toys|needoh-cool-cats-teenie-velvet-squeeze-mini-cat-fidget-toy-4-pack": {
    "61053662986585": 1797437672.9484777
-  },
-  "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": {
-   "61170979963225": 1797798140.311403,
-   "61170979995993": 1797788125.8264556,
-   "61170980028761": 1797787639.3526518
   },
   "Funhouse Toys|needoh-nice-cream-cone-3-pack-one-of-each-colour": {
    "61195523916121": 1797723106.9588282
@@ -935,6 +929,7 @@
    "68241248092475": 1797459523.3104224
   },
   "Roskai|sensory-fidgets-bundle-including-1-random-needoh": {
+   "68106524721467": 1797799218.6220932,
    "68197371740475": 1797235503.675586,
    "68197371806011": 1797121394.8222437,
    "68203745444155": 1797466594.0360847,
@@ -2839,8 +2834,13 @@
    "url": "https://funhousetoys.co.uk/products/needoh-mello-mallo-classic-groovy-soft-pastel-marshmellow-squishy"
   },
   "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funhousetoys.co.uk/cart/61170979963225:1",
+   "options": {
+    "61170979963225": "Orange",
+    "61170979995993": "Purple/Pinks",
+    "61170980028761": "Blue/Pinks"
+   },
    "price": "£18.99",
    "title": "NeeDoh Nice Berg Swirl Fidget Toy Squish",
    "url": "https://funhousetoys.co.uk/products/needoh-nice-berg-swirl-fidget-toy-squish"
@@ -7016,7 +7016,6 @@
     "68106524623163": "5 piece bundle girls (ice cream sundae orange)",
     "68106524655931": "5 piece bundle girls (peace o cake)",
     "68106524688699": "5 piece bundle boys (peace o cake)",
-    "68106524721467": "5 piece bundle girls (ice cream sundae pink)",
     "68106529767739": "5 piece bundle boys (ice cream sundae orange)",
     "68106529800507": "5 piece bundle boys (ice cream sundae blue)"
    },
