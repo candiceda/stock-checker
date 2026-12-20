@@ -464,11 +464,11 @@
  },
  "full_scan_slot": 998768,
  "last_checked": {
-  "Austins": 1797783707.8068216,
-  "Hobbycraft": 1797783707.8065178,
-  "John Lewis": 1797783707.8065095,
-  "Toytown": 1797783707.8051717,
-  "Urban Outfitters": 1797783707.8060875
+  "Austins": 1797784173.9759393,
+  "Hobbycraft": 1797784173.9757395,
+  "John Lewis": 1797784173.9757328,
+  "Toytown": 1797784173.9746432,
+  "Urban Outfitters": 1797784173.9754255
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -487,6 +487,7 @@
   "Cloud Nine Boutique|needoh-polar-glow-penguin-crunchy-snow-groovy-squishy-fidget-toy": 1797639599.7620263,
   "Cloud Nine Boutique|needoh-sploot-splat-super-solid-squish-fidget-toy": 1797781893.0604606,
   "Cloud Nine Boutique|needoh-teenie-cool-cats-squishy-fidget-toy-3-pack": 1797640198.6160173,
+  "Cloud Nine Boutique|needoh-teenie-fuzzball-velvet-squeeze-groovy-squishy-fidget-toy-3-pack": 1797784173.9748096,
   "Cloud Nine Boutique|needoh-teenie-hot-shots-sports-ball-fidget-toy-4-pack": 1797640070.75823,
   "Fidget Fables|needoh-colour-changing-squish-ball": 1797335407.3177378,
   "Fidget Fables|needoh-peace-o-cake": 1797418862.7183015,
@@ -635,6 +636,9 @@
   },
   "Cloud Nine Boutique|needoh-teenie-cool-cats-squishy-fidget-toy-3-pack": {
    "54693701845325": 1797640198.6160173
+  },
+  "Cloud Nine Boutique|needoh-teenie-fuzzball-velvet-squeeze-groovy-squishy-fidget-toy-3-pack": {
+   "54693722849613": 1797784173.9748096
   },
   "Cloud Nine Boutique|needoh-teenie-hot-shots-sports-ball-fidget-toy-4-pack": {
    "54693685920077": 1797640070.75823
@@ -2306,11 +2310,8 @@
    "url": "https://cloudnineboutique.net/products/needoh-teenie-fuzzball-stress-ball-4-pack-assorted"
   },
   "Cloud Nine Boutique|needoh-teenie-fuzzball-velvet-squeeze-groovy-squishy-fidget-toy-3-pack": {
-   "available": true,
-   "checkout": "https://cloudnineboutique.net/cart/54693722849613:1",
-   "options": {
-    "54693722849613": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£8.00",
    "title": "NeeDoh Teenie Fuzzball Velvet Squeeze Groovy Squishy Fidget Toy 3 Pack",
    "url": "https://cloudnineboutique.net/products/needoh-teenie-fuzzball-velvet-squeeze-groovy-squishy-fidget-toy-3-pack"
