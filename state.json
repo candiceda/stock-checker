@@ -26,7 +26,6 @@
   "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797799218.6229403,
   "stock|Funhouse Toys|needoh nice cream cone 3 pack - one of each colour": 1797722955.6621978,
   "stock|Funhouse Toys|needoh sploot splat - 3 pack": 1797785863.1826026,
-  "stock|Funky Fidgets|needoh nice cream cone": 1797629586.2156637,
   "stock|Funky Fidgets|needoh nice cube": 1797700821.740361,
   "stock|Funkytoystore|needoh color change": 1797766028.896941,
   "stock|Funkytoystore|needoh nice ice cube super solid squish": 1797770591.4004107,
@@ -462,13 +461,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998778,
+ "full_scan_slot": 998779,
  "last_checked": {
-  "Austins": 1797801940.897248,
-  "Hobbycraft": 1797801940.8968241,
-  "John Lewis": 1797801940.8968098,
-  "Toytown": 1797801940.894588,
-  "Urban Outfitters": 1797801940.8962154
+  "Austins": 1797802432.930312,
+  "Hobbycraft": 1797802432.929839,
+  "John Lewis": 1797802432.9298232,
+  "Toytown": 1797802432.927498,
+  "Urban Outfitters": 1797802432.929183
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
