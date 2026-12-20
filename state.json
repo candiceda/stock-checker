@@ -33,6 +33,7 @@
   "stock|Funkytoystore|needoh nice ice cube super solid squish": 1797770591.4004107,
   "stock|Giftology|stress ball: fuzz ball wonder waves fidget toy - assorted colours - needoh": 1797705315.726062,
   "stock|Giftology|stress ball: jelly squish fidget toy individual - needoh": 1797699247.2486067,
+  "stock|Giftology|stress ball: nice berg glitter & glow large fidget toy - needoh": 1797775378.6382031,
   "stock|Giftology|stress ball: nice ice baby mini cube fidget toy individual - needoh": 1797697394.8200243,
   "stock|Giftology|stress ball: nice-icle ice lolly individual - multi - needoh": 1797701148.6208954,
   "stock|JKDIRECT|needoh nice berg swirl - random colour": 1797680200.75168,
@@ -460,7 +461,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998763,
+ "full_scan_slot": 998764,
  "last_checked": {
   "Austins": 1797775211.757882,
   "Hobbycraft": 1797775211.7576602,
@@ -3311,6 +3312,18 @@
    "price": "£21.00",
    "title": "Stress Ball: Jelly Squish Fidget Toy Individual - Needoh",
    "url": "https://giftology-uk.com/products/stress-ball-jelly-squish-fidget-toy-individual-needoh"
+  },
+  "Giftology|stress-ball-nice-berg-glitter-glow-large-fidget-toy-needoh": {
+   "available": true,
+   "checkout": "https://giftology-uk.com/cart/52568052105544:1",
+   "options": {
+    "52568052105544": "Pink",
+    "52568052138312": "Purple",
+    "52568052171080": "Blue"
+   },
+   "price": "£33.00",
+   "title": "Stress Ball: Nice Berg Glitter & Glow Large Fidget Toy - Needoh",
+   "url": "https://giftology-uk.com/products/stress-ball-nice-berg-glitter-glow-large-fidget-toy-needoh"
   },
   "Giftology|stress-ball-nice-berg-large-fidget-toy-blue-needoh": {
    "available": false,
