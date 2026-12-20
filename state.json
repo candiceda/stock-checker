@@ -11,6 +11,7 @@
   "listing|JKDIRECT|needoh glow in the dark orange - rare full size!": 1797592294.8035676,
   "listing|Jadlam Toys|needoh nice-sicle squishy sensory toy": 1797621308.2895663,
   "listing|Jadlam Toys|needoh teenie nice ice baby cube bundle": 1797621307.83277,
+  "listing|The Fidget Works|needoh fuzz ball": 1797759760.3096757,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797604184.6477056,
   "stock|Chocoloons|needoh sploot splat squishy fidget toy - assortment": 1797706262.2989657,
   "stock|Cloud Nine Boutique|needoh classic groovy squishy fidget toy": 1797629980.6945255,
@@ -383,7 +384,8 @@
    "needoh-sploot-splat",
    "needoh-teenie-swirl-fidget-toy-4-pack",
    "scrunchems-marshmallow-squishy",
-   "teenie-needoh-cool-cats-fidget-toys-3"
+   "teenie-needoh-cool-cats-fidget-toys-3",
+   "needoh-fuzz-ball"
   ],
   "The Kid Collective": [],
   "Tinker & Tot": [],
@@ -7965,6 +7967,13 @@
    "price": "£12.99",
    "title": "NeeDoh Dream Drop",
    "url": "https://thefidgetworks.co.uk/products/needoh-dream-drop"
+  },
+  "The Fidget Works|needoh-fuzz-ball": {
+   "available": false,
+   "options": {},
+   "price": "£11.99",
+   "title": "NeeDoh Fuzz Ball",
+   "url": "https://thefidgetworks.co.uk/products/needoh-fuzz-ball"
   },
   "The Fidget Works|needoh-glitter-glow-nice-cube": {
    "available": false,
