@@ -44,6 +44,7 @@
   "stock|Jukupop|needoh nice berg 3.5\" - swirl - glitter & glow - jumbo nice cube blue - sensory squishy fidget toy for stress relief": 1797601277.6720471,
   "stock|Jukupop|needoh rainboh teenie fidget toy - stress relief toy for kids & adults - rainbow set of 6 sensory balls": 1797601296.2075899,
   "stock|Jukupop|needoh® nice cream cone – sensory squishy fidget toy": 1797601277.8890686,
+  "stock|Rainbow Nation|needoh teenie nice ice baby": 1797767769.5024402,
   "stock|Rainbow Nation|needoh teenies - random singles": 1797767310.1151104,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1797600712.075405,
   "stock|The Dyslexia Shop|needoh": 1797610652.6060436,
@@ -6705,8 +6706,11 @@
    "url": "https://rainbownationclothing.com/products/needoh-nice-cream-cone"
   },
   "Rainbow Nation|needoh-nice-cube": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://rainbownationclothing.com/cart/56179496649077:1",
+   "options": {
+    "56179496649077": "Purple"
+   },
    "price": "£4.00",
    "title": "NeeDoh Teenie Nice Ice Baby",
    "url": "https://rainbownationclothing.com/products/needoh-nice-cube"
