@@ -462,7 +462,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998765,
+ "full_scan_slot": 998766,
  "last_checked": {
   "Austins": 1797778897.127526,
   "Hobbycraft": 1797778897.1271727,
@@ -524,6 +524,8 @@
   "JKDIRECT|needoh-gummy-bear": 1797245000.5738056,
   "JKDIRECT|needoh-knittens": 1797588920.5208297,
   "JKDIRECT|needoh-mellow-mallow": 1797591192.8446596,
+  "JKDIRECT|needoh-nice-berg": 1797779047.9897933,
+  "JKDIRECT|needoh-nice-cube-blue": 1797779047.9898224,
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
   "JKDIRECT|needoh-nice-ice-baby-4-pack": 1797552074.1735651,
   "JKDIRECT|needoh-nice-lump-of-coal-us-exclusive": 1797604528.3184006,
@@ -776,8 +778,12 @@
    "55506064802119": 1797591192.8446596,
    "55526767755591": 1797591192.8446596
   },
+  "JKDIRECT|needoh-nice-berg": {
+   "55436028576071": 1797779047.9897933
+  },
   "JKDIRECT|needoh-nice-cube-blue": {
    "55700378386759": 1796870438.796852,
+   "55700378419527": 1797779047.9898224,
    "55700378452295": 1796870438.796852
   },
   "JKDIRECT|needoh-nice-cube-glow-random-colours": {
@@ -5014,11 +5020,8 @@
    "url": "https://jkdirectstore.com/products/needoh-mellow-mallow"
   },
   "JKDIRECT|needoh-nice-berg": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55436028576071:1",
-   "options": {
-    "55436028576071": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£27.00",
    "title": "NeeDoh Nice Berg Blue",
    "url": "https://jkdirectstore.com/products/needoh-nice-berg"
@@ -5047,11 +5050,8 @@
    "url": "https://jkdirectstore.com/products/needoh-nice-cream-cone"
   },
   "JKDIRECT|needoh-nice-cube-blue": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55700378419527:1",
-   "options": {
-    "55700378419527": "Pink"
-   },
+   "available": false,
+   "options": {},
    "price": "£20.00",
    "title": "NeeDoh Nice Cube",
    "url": "https://jkdirectstore.com/products/needoh-nice-cube-blue"
