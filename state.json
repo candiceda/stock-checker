@@ -29,6 +29,7 @@
   "stock|Funhouse Toys|needoh sploot splat - 3 pack": 1797700804.0740094,
   "stock|Funky Fidgets|needoh nice cream cone": 1797629586.2156637,
   "stock|Funky Fidgets|needoh nice cube": 1797700821.740361,
+  "stock|Funkytoystore|needoh color change": 1797766028.896941,
   "stock|Giftology|stress ball: fuzz ball wonder waves fidget toy - assorted colours - needoh": 1797705315.726062,
   "stock|Giftology|stress ball: jelly squish fidget toy individual - needoh": 1797699247.2486067,
   "stock|Giftology|stress ball: nice ice baby mini cube fidget toy individual - needoh": 1797697394.8200243,
@@ -225,7 +226,9 @@
    "needoh-teenie-swirls",
    "needoh-tiny-fuzz"
   ],
-  "Funkytoystore": [],
+  "Funkytoystore": [
+   "needoh-color-change"
+  ],
   "Giftology": [],
   "Infinity Collectables": [],
   "JKDIRECT": [
@@ -3141,6 +3144,17 @@
    "price": "£20.00",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.funkytoystore.com/products/needoh-candy-swirl-nice-cube"
+  },
+  "Funkytoystore|needoh-color-change": {
+   "available": true,
+   "checkout": "https://www.funkytoystore.com/cart/68653101777227:1",
+   "options": {
+    "68653101777227": "Yellow/Orange",
+    "68653101809995": "Pink/Purple"
+   },
+   "price": "£15.50",
+   "title": "NeeDoh Color Change",
+   "url": "https://www.funkytoystore.com/products/needoh-color-change"
   },
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": {
    "available": false,
