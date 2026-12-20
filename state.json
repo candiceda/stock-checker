@@ -553,6 +553,7 @@
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
   "Jadlam Toys|needoh-niceberg-swirl-large-ice-cube-sensory-fidget-toy": 1797730197.5866013,
   "Jadlam Toys|needoh-snow-ball-crunch-fidget-stress-toy": 1797712544.750713,
+  "Jadlam Toys|needoh-teenie-nice-ice-baby-cube-bundle": 1797753173.1398654,
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": 1796984708.6565976,
   "Jukupop|needoh-colour-change-stress-ball-fidget-sensory-toy": 1797516135.6536684,
   "Jukupop|needoh-glow-in-the-dark-sensory-fidget-toy-for-stress-relief": 1797616514.9062753,
@@ -724,7 +725,8 @@
    "68339434422603": 1797358931.3091714
   },
   "Giftology|stress-ball-jelly-squish-fidget-toy-individual-needoh": {
-   "52568052203848": 1797719057.2186837
+   "52568052203848": 1797719057.2186837,
+   "52568052269384": 1797753173.1402462
   },
   "Giftology|stress-ball-sploot-splat-fidget-toy-individual-blob-like-extensions-assorted-colours": {
    "51901361652040": 1797713002.498255
@@ -853,6 +855,9 @@
   },
   "Jadlam Toys|needoh-snow-ball-crunch-fidget-stress-toy": {
    "52340200636753": 1797712544.750713
+  },
+  "Jadlam Toys|needoh-teenie-nice-ice-baby-cube-bundle": {
+   "56415632294225": 1797753173.1398654
   },
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": {
    "57655225418052": 1796984708.6565976
@@ -3274,8 +3279,7 @@
    "available": true,
    "checkout": "https://giftology-uk.com/cart/52568052236616:1",
    "options": {
-    "52568052236616": "Pink",
-    "52568052269384": "Purple"
+    "52568052236616": "Pink"
    },
    "price": "£21.00",
    "title": "Stress Ball: Jelly Squish Fidget Toy Individual - Needoh",
@@ -5701,11 +5705,8 @@
    "url": "https://www.jadlamracingmodels.com/products/needoh-teenie-needoh-3-pack-fidget-stress-toy-assorted-colours"
   },
   "Jadlam Toys|needoh-teenie-nice-ice-baby-cube-bundle": {
-   "available": true,
-   "checkout": "https://www.jadlamracingmodels.com/cart/56415632294225:1",
-   "options": {
-    "56415632294225": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£9.99",
    "title": "NeeDoh Teenie Nice Ice Baby Cube Bundle",
    "url": "https://www.jadlamracingmodels.com/products/needoh-teenie-nice-ice-baby-cube-bundle"
