@@ -460,7 +460,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998780,
+ "full_scan_slot": 998781,
  "last_checked": {
   "Austins": 1797805724.7347438,
   "Hobbycraft": 1797805724.7344444,
@@ -934,10 +934,7 @@
   },
   "Roskai|sensory-fidgets-bundle-including-1-random-needoh": {
    "68106524721467": 1797799218.6220932,
-   "68197371740475": 1797235503.675586,
-   "68197371806011": 1797121394.8222437,
-   "68203745444155": 1797466594.0360847,
-   "68203745476923": 1797200425.495409
+   "68197371740475": 1797235503.675586
   },
   "Science Museum Shop|needoh-niceberg": {
    "55310193951104": 1796905876.6355236
@@ -7010,13 +7007,17 @@
   },
   "Roskai|sensory-fidgets-bundle-including-1-random-needoh": {
    "available": true,
-   "checkout": "https://roskai.com/cart/68106524655931:1",
+   "checkout": "https://roskai.com/cart/68197371773243:1",
    "options": {
     "68106524623163": "5 piece bundle girls (ice cream sundae orange)",
     "68106524655931": "5 piece bundle girls (peace o cake)",
     "68106524688699": "5 piece bundle boys (peace o cake)",
     "68106529767739": "5 piece bundle boys (ice cream sundae orange)",
-    "68106529800507": "5 piece bundle boys (ice cream sundae blue)"
+    "68106529800507": "5 piece bundle boys (ice cream sundae blue)",
+    "68197371773243": "5 piece bundle boys (cool cats)",
+    "68197371806011": "5 piece bundle girls (cool cats)",
+    "68203745444155": "5 piece bundle girls (snowball)",
+    "68203745476923": "5 piece bundle boys (snowball)"
    },
    "price": "£19.99",
    "title": "Roskai Sensory Squishy Fidgets Bundle including 1 Random Needoh",
