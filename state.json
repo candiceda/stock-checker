@@ -39,7 +39,6 @@
   "stock|JKDIRECT|needoh nice berg swirl - random colour": 1797680200.75168,
   "stock|JKDIRECT|needoh nice cream cone - random colour": 1797681741.4309347,
   "stock|JKDIRECT|needoh peace o’cake": 1797591065.8139412,
-  "stock|JKDIRECT|needoh stack pack pink - us exclusive": 1797588189.0368848,
   "stock|JKDIRECT|rare mystery needoh! - coal, gingerbread man + more": 1797682664.2715929,
   "stock|Jadlam Toys|needoh niceberg swirl large ice cube - sensory fidget toy": 1797699581.414163,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1797673336.3237936,
@@ -376,6 +375,7 @@
   ],
   "The Fidget Works": [
    "needoh-dream-drop",
+   "needoh-fuzz-ball",
    "needoh-glitter-glow-nice-cube",
    "needoh-nice-cube",
    "needoh-nice-ice-baby",
@@ -383,8 +383,7 @@
    "needoh-sploot-splat",
    "needoh-teenie-swirl-fidget-toy-4-pack",
    "scrunchems-marshmallow-squishy",
-   "teenie-needoh-cool-cats-fidget-toys-3",
-   "needoh-fuzz-ball"
+   "teenie-needoh-cool-cats-fidget-toys-3"
   ],
   "The Kid Collective": [],
   "Tinker & Tot": [],
@@ -465,13 +464,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998755,
+ "full_scan_slot": 998756,
  "last_checked": {
-  "Austins": 1797760570.7161925,
-  "Hobbycraft": 1797760570.7160177,
-  "John Lewis": 1797760570.7160122,
-  "Toytown": 1797760570.715143,
-  "Urban Outfitters": 1797760570.715755
+  "Austins": 1797761062.2163997,
+  "Hobbycraft": 1797761062.2161927,
+  "John Lewis": 1797761062.2161865,
+  "Toytown": 1797761062.215084,
+  "Urban Outfitters": 1797761062.2158947
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
