@@ -52,6 +52,7 @@
   "stock|The Dyslexia Shop|needoh": 1797610652.6060436,
   "stock|The Fidget Works|needoh dream drop": 1797701272.659428,
   "stock|The Fidget Works|needoh glitter & glow nice cube": 1797701148.8548882,
+  "stock|The Fidget Works|needoh nice cube": 1797759609.9573166,
   "stock|The Fidget Works|teenie needoh cool cats fidget toys 3": 1797701148.732541,
   "stock|Toys4you|needoh fidget toy bundle – pack of 5 sensory stress toys | perfect christmas gift for kids": 1797688917.197469,
   "stock|Toys4you|needoh nice berg swirl giant marbled fidget cube (random colour supplied)": 1797695157.6434734,
@@ -465,11 +466,11 @@
  },
  "full_scan_slot": 998755,
  "last_checked": {
-  "Austins": 1797759119.5226367,
-  "Hobbycraft": 1797759119.5222487,
-  "John Lewis": 1797759119.522234,
-  "Toytown": 1797759119.520165,
-  "Urban Outfitters": 1797759119.521634
+  "Austins": 1797759610.0410993,
+  "Hobbycraft": 1797759610.0408113,
+  "John Lewis": 1797759610.040795,
+  "Toytown": 1797759609.955987,
+  "Urban Outfitters": 1797759609.9571831
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -580,7 +581,6 @@
   "The Fidget Works|needoh-dream-drop": 1797701648.3859105,
   "The Fidget Works|needoh-glitter-glow-nice-cube": 1797701648.3859038,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
-  "The Fidget Works|needoh-nice-cube": 1797285491.4617698,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1797367461.4325705,
   "The Fidget Works|teenie-needoh-cool-cats-fidget-toys-3": 1797701272.6594055,
   "The Kid Collective|needoh-cool-cats-teenie-multi-pack": 1797511293.371133,
@@ -978,9 +978,7 @@
    "55588184326529": 1797263556.7184467
   },
   "The Fidget Works|needoh-nice-cube": {
-   "55560069841281": 1797281976.1239321,
-   "55560069874049": 1797285491.4617698,
-   "55560069906817": 1797285491.4617698
+   "55560069841281": 1797281976.1239321
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
    "55797200355713": 1797367461.4325705
@@ -7983,8 +7981,12 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget"
   },
   "The Fidget Works|needoh-nice-cube": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thefidgetworks.co.uk/cart/55560069874049:1",
+   "options": {
+    "55560069874049": "Blue",
+    "55560069906817": "Pink"
+   },
    "price": "£10.99",
    "title": "NeeDoh Nice Cube",
    "url": "https://thefidgetworks.co.uk/products/needoh-nice-cube"
