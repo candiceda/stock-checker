@@ -7,6 +7,7 @@
   "listing|Giftology|stress ball: jelly squish fidget toy individual - needoh": 1797695617.1504683,
   "listing|Giftology|stress ball: needoh teenie singles groovy glob! mini fidget toy individual - needoh": 1797697394.854219,
   "listing|Giftology|stress ball: nice ice baby mini cube fidget toy individual - needoh": 1797695617.0952933,
+  "listing|The Dyslexia Shop|needoh nice-icle": 1797850615.9767392,
   "listing|The Fidget Works|needoh fuzz ball": 1797759760.3096757,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797843295.6649826,
   "stock|Chocoloons|needoh sploot splat squishy fidget toy - assortment": 1797706262.2989657,
@@ -454,11 +455,11 @@
  },
  "full_scan_slot": 998805,
  "last_checked": {
-  "Austins": 1797850159.4392352,
-  "Hobbycraft": 1797850159.4389703,
-  "John Lewis": 1797850159.4389615,
-  "Toytown": 1797850159.4368632,
-  "Urban Outfitters": 1797850159.4385738
+  "Austins": 1797850616.1016107,
+  "Hobbycraft": 1797850616.1012115,
+  "John Lewis": 1797850616.1011903,
+  "Toytown": 1797850616.0992599,
+  "Urban Outfitters": 1797850616.1005478
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -7798,6 +7799,13 @@
    "price": "£9.98",
    "title": "NeeDoh Nice Cream Cone",
    "url": "https://www.thedyslexiashop.co.uk/products/needoh-nice-cream-cone"
+  },
+  "The Dyslexia Shop|needoh-nice-icle": {
+   "available": false,
+   "options": {},
+   "price": "£9.49",
+   "title": "NeeDoh Nice-icle",
+   "url": "https://www.thedyslexiashop.co.uk/products/needoh-nice-icle"
   },
   "The Dyslexia Shop|needoh-panic-pete": {
    "available": false,
