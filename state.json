@@ -43,7 +43,7 @@
   "stock|Roskai|roskai sensory squishy fidgets bundle including 1 random needoh": 1797799097.3415575,
   "stock|The Dyslexia Shop|needoh": 1797851623.1753252,
   "stock|The Fidget Works|needoh dream drop": 1797701272.659428,
-  "stock|The Fidget Works|needoh glitter & glow nice cube": 1797701148.8548882,
+  "stock|The Fidget Works|needoh glitter & glow nice cube": 1797862206.6021905,
   "stock|The Fidget Works|needoh nice cube": 1797861006.699015,
   "stock|The Fidget Works|teenie needoh cool cats fidget toys 3": 1797701148.732541,
   "stock|The Kid Collective|needoh fuzz ball wonder waves": 1797851404.2053185,
@@ -461,11 +461,11 @@
  },
  "full_scan_slot": 998812,
  "last_checked": {
-  "Austins": 1797861688.3694296,
-  "Hobbycraft": 1797861688.369228,
-  "John Lewis": 1797861688.3692217,
-  "Toytown": 1797861688.3681917,
-  "Urban Outfitters": 1797861688.368892
+  "Austins": 1797862206.71357,
+  "Hobbycraft": 1797862206.7132137,
+  "John Lewis": 1797862206.7132037,
+  "Toytown": 1797862206.6008768,
+  "Urban Outfitters": 1797862206.6021128
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -574,7 +574,6 @@
   "The Dyslexia Shop|needoh-gumdrop": 1797527633.903166,
   "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": 1797515462.2148194,
   "The Fidget Works|needoh-dream-drop": 1797701648.3859105,
-  "The Fidget Works|needoh-glitter-glow-nice-cube": 1797701648.3859038,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1797367461.4325705,
   "The Fidget Works|teenie-needoh-cool-cats-fidget-toys-3": 1797701272.6594055,
@@ -7128,7 +7127,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£7.81",
+   "price": "£7.82",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -7156,7 +7155,7 @@
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£10.42",
+   "price": "£10.43",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
@@ -7177,7 +7176,7 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.55",
+   "price": "£19.56",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
@@ -7191,7 +7190,7 @@
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£10.42",
+   "price": "£10.43",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
@@ -8052,8 +8051,12 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-fuzz-ball"
   },
   "The Fidget Works|needoh-glitter-glow-nice-cube": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thefidgetworks.co.uk/cart/55653193580929:1",
+   "options": {
+    "55653193580929": "Pink",
+    "55653193646465": "Purple"
+   },
    "price": "£9.99",
    "title": "NeeDoh Glitter & Glow Nice Cube",
    "url": "https://thefidgetworks.co.uk/products/needoh-glitter-glow-nice-cube"
