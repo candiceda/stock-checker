@@ -17,7 +17,7 @@
   "stock|Cloud Nine Boutique|needoh sploot splat super solid squish fidget toy": 1797781768.495805,
   "stock|Cloud Nine Boutique|needoh teenie fuzzball velvet squeeze groovy squishy fidget toy 3 pack": 1797782740.007018,
   "stock|Cloud Nine Boutique|teenie needoh nice ice baby inc 1 cube (colour choosen at random)": 1797778548.8178766,
-  "stock|Fidget Fables|needoh nice cube candy swirl": 1797858863.7160149,
+  "stock|Fidget Fables|needoh nice cube candy swirl": 1797862698.1769712,
   "stock|Funhouse Toys|1 x needoh nice cream cone squishy fidget toy - one colour picked at random": 1797691767.1973553,
   "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797799218.6229403,
   "stock|Funhouse Toys|needoh nice cream cone 3 pack - one of each colour": 1797722955.6621978,
@@ -486,7 +486,6 @@
   "Cloud Nine Boutique|needoh-teenie-fuzzball-velvet-squeeze-groovy-squishy-fidget-toy-3-pack": 1797784173.9748096,
   "Cloud Nine Boutique|needoh-teenie-hot-shots-sports-ball-fidget-toy-4-pack": 1797640070.75823,
   "Fidget Fables|needoh-colour-changing-squish-ball": 1797335407.3177378,
-  "Fidget Fables|needoh-nice-cube-candy-swirl": 1797860898.8371704,
   "Fidget Fables|needoh-peace-o-cake": 1797418862.7183015,
   "Fidget Fables|needoh-teenie-cool-cats-3-pack": 1797333442.9293578,
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
@@ -645,9 +644,6 @@
    "55516960194900": 1797332985.4340317,
    "55516960227668": 1797333003.577821,
    "55517053845844": 1797335407.3177378
-  },
-  "Fidget Fables|needoh-nice-cube-candy-swirl": {
-   "55549570482516": 1797860898.8371704
   },
   "Fidget Fables|needoh-peace-o-cake": {
    "55549016473940": 1797418862.7183015
@@ -2649,8 +2645,11 @@
    "url": "https://fidgetfables.com/products/needoh-nice-cube"
   },
   "Fidget Fables|needoh-nice-cube-candy-swirl": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://fidgetfables.com/cart/55549570482516:1",
+   "options": {
+    "55549570482516": "Default Title"
+   },
    "price": "£10.00",
    "title": "NeeDoh Nice Cube Candy Swirl",
    "url": "https://fidgetfables.com/products/needoh-nice-cube-candy-swirl"
