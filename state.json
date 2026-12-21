@@ -221,6 +221,7 @@
    "needoh-mello-mallo-colour-changing",
    "needoh-nice-cream-cone",
    "needoh-nice-cube",
+   "needoh-nice-cube-baby",
    "needoh-nice-cube-glitter-glow",
    "needoh-nice-cube-swirl",
    "needoh-snowball-crunch",
@@ -228,8 +229,7 @@
    "needoh-squisher-the-reindoh",
    "needoh-super-fuzz",
    "needoh-teenie-swirls",
-   "needoh-tiny-fuzz",
-   "needoh-nice-cube-baby"
+   "needoh-tiny-fuzz"
   ],
   "Funkytoystore": [],
   "Giftology": [],
@@ -464,7 +464,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998813,
+ "full_scan_slot": 998814,
  "last_checked": {
   "Austins": 1797865040.0354264,
   "Hobbycraft": 1797865040.0351298,
@@ -988,6 +988,9 @@
   },
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
    "55588184326529": 1797263556.7184467
+  },
+  "The Fidget Works|needoh-nice-cube": {
+   "55560069874049": 1797865319.350395
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
    "55797200355713": 1797367461.4325705
@@ -8096,7 +8099,6 @@
    "checkout": "https://thefidgetworks.co.uk/cart/55560069841281:1",
    "options": {
     "55560069841281": "Purple",
-    "55560069874049": "Blue",
     "55560069906817": "Pink"
    },
    "price": "£9.99",
