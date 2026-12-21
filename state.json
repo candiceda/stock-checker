@@ -44,6 +44,11 @@
   "stock|The Fidget Works|needoh glitter & glow nice cube": 1797701148.8548882,
   "stock|The Fidget Works|needoh nice cube": 1797759609.9573166,
   "stock|The Fidget Works|teenie needoh cool cats fidget toys 3": 1797701148.732541,
+  "stock|The Kid Collective|needoh fuzz ball wonder waves": 1797850924.5084727,
+  "stock|The Kid Collective|needoh jelly squish": 1797850923.788171,
+  "stock|The Kid Collective|needoh nice-sicle": 1797850924.6991289,
+  "stock|The Kid Collective|needoh niceberg glitter & glow": 1797850924.3296242,
+  "stock|The Kid Collective|needoh teenie nice ice baby": 1797850923.5645914,
   "stock|Toys4you|needoh fidget toy bundle – pack of 5 sensory stress toys | perfect christmas gift for kids": 1797688917.197469,
   "stock|Toys4you|needoh nice berg swirl giant marbled fidget cube (random colour supplied)": 1797695157.6434734,
   "stock|Toys4you|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797695157.703887,
@@ -453,7 +458,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998805,
+ "full_scan_slot": 998806,
  "last_checked": {
   "Austins": 1797850616.1016107,
   "Hobbycraft": 1797850616.1012115,
@@ -8136,8 +8141,11 @@
    "url": "https://thekidcollective.co.uk/products/needoh-fuzz-ball-teenie-multipack"
   },
   "The Kid Collective|needoh-fuzz-ball-wonder-waves": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thekidcollective.co.uk/cart/55094171238735:1",
+   "options": {
+    "55094171238735": "Default Title"
+   },
    "price": "£4.95",
    "title": "NeeDoh Fuzz Ball Wonder Waves",
    "url": "https://thekidcollective.co.uk/products/needoh-fuzz-ball-wonder-waves"
@@ -8171,8 +8179,11 @@
    "url": "https://thekidcollective.co.uk/products/needoh-hot-shots-teenie-multi-pack"
   },
   "The Kid Collective|needoh-jelly-squish": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thekidcollective.co.uk/cart/56853220688207:1",
+   "options": {
+    "56853220688207": "Default Title"
+   },
    "price": "£6.95",
    "title": "NeeDoh Jelly Squish",
    "url": "https://thekidcollective.co.uk/products/needoh-jelly-squish"
@@ -8227,15 +8238,21 @@
    "url": "https://thekidcollective.co.uk/products/needoh-nice-ice-baby-teenie-multi-pack"
   },
   "The Kid Collective|needoh-nice-icle": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thekidcollective.co.uk/cart/57784492720463:1",
+   "options": {
+    "57784492720463": "Default Title"
+   },
    "price": "£6.95",
    "title": "NeeDoh Nice-sicle",
    "url": "https://thekidcollective.co.uk/products/needoh-nice-icle"
   },
   "The Kid Collective|needoh-niceberg-glitter-glow": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thekidcollective.co.uk/cart/56853088862543:1",
+   "options": {
+    "56853088862543": "Default Title"
+   },
    "price": "£12.95",
    "title": "NeeDoh Niceberg Glitter & Glow",
    "url": "https://thekidcollective.co.uk/products/needoh-niceberg-glitter-glow"
@@ -8304,8 +8321,11 @@
    "url": "https://thekidcollective.co.uk/products/needoh-teenie"
   },
   "The Kid Collective|needoh-teenie-nice-ice-baby": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thekidcollective.co.uk/cart/55094170321231:1",
+   "options": {
+    "55094170321231": "Default Title"
+   },
    "price": "£2.95",
    "title": "NeeDoh Teenie Nice Ice Baby",
    "url": "https://thekidcollective.co.uk/products/needoh-teenie-nice-ice-baby"
