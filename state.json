@@ -453,7 +453,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998786,
+ "full_scan_slot": 998787,
  "last_checked": {
   "Austins": 1797816569.6854672,
   "Hobbycraft": 1797816569.685267,
@@ -928,7 +928,8 @@
   "Roskai|sensory-fidgets-bundle-including-1-random-needoh": {
    "68106524721467": 1797799218.6220932,
    "68197371740475": 1797235503.675586,
-   "68203745444155": 1797806811.7123005
+   "68203745444155": 1797806811.7123005,
+   "68203745476923": 1797816731.2284372
   },
   "Science Museum Shop|needoh-niceberg": {
    "55310193951104": 1796905876.6355236
@@ -7009,8 +7010,7 @@
     "68106529767739": "5 piece bundle boys (ice cream sundae orange)",
     "68106529800507": "5 piece bundle boys (ice cream sundae blue)",
     "68197371773243": "5 piece bundle boys (cool cats)",
-    "68197371806011": "5 piece bundle girls (cool cats)",
-    "68203745476923": "5 piece bundle boys (snowball)"
+    "68197371806011": "5 piece bundle girls (cool cats)"
    },
    "price": "£19.99",
    "title": "Roskai Sensory Squishy Fidgets Bundle including 1 Random Needoh",
@@ -8934,5 +8934,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1797815473.3573382
+ "saved_at": 1797816731.229946
 }
