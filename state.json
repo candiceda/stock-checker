@@ -11,6 +11,7 @@
   "listing|The Fidget Works|needoh fuzz ball": 1797759760.3096757,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797843295.6649826,
   "stock|Bigjigs Toys|needoh polar glow penguin super-solid squishy toy, kids' christmas fidget toys": 1797857436.547005,
+  "stock|Chocoloons|needoh sploot splat squishy fidget toy - 3 pack": 1797861346.0948656,
   "stock|Chocoloons|needoh sploot splat squishy fidget toy - assortment": 1797706262.2989657,
   "stock|Cloud Nine Boutique|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797781768.3784573,
   "stock|Cloud Nine Boutique|needoh sploot splat super solid squish fidget toy": 1797781768.495805,
@@ -474,7 +475,6 @@
   "Bigjigs Toys|needoh-squisher-the-reindoh-sysqmsrnd26": 1797520574.2227435,
   "Bigjigs Toys|swirl-teenie-needoh-multipack-symptswnd": 1797415424.1200254,
   "Chocoloons|needoh-nice-berg-swirl-giant-marbled-fidget-cube": 1797551732.8246112,
-  "Chocoloons|needoh-sploot-splat-squishy-fidget-toy": 1797707001.4664936,
   "Chocoloons|nice-cube-swirl-needoh": 1797076054.504146,
   "Cloud Nine Boutique|needoh-classic-groovy-squishy-fidget-toy": 1797666362.2313585,
   "Cloud Nine Boutique|needoh-dream-drop-raindrop-squishy-fidget-toy": 1797538258.1308167,
@@ -608,9 +608,6 @@
   },
   "Chocoloons|needoh-nice-berg-swirl-giant-marbled-fidget-cube": {
    "57506657501568": 1797551732.8246112
-  },
-  "Chocoloons|needoh-sploot-splat-squishy-fidget-toy": {
-   "57385136914816": 1797707001.4664936
   },
   "Chocoloons|nice-cube-swirl-needoh": {
    "56270510260608": 1797076054.504146
@@ -1828,10 +1825,13 @@
    "url": "https://chocoloonstoys.com/products/needoh-snow-ball-crunch"
   },
   "Chocoloons|needoh-sploot-splat-squishy-fidget-toy": {
-   "available": false,
-   "options": {},
-   "price": "£8.00",
-   "title": "NeeDoh Sploot Splat Squishy Fidget Toy - Assortment",
+   "available": true,
+   "checkout": "https://chocoloonstoys.com/cart/57385136914816:1",
+   "options": {
+    "57385136914816": "Default Title"
+   },
+   "price": "£24.00",
+   "title": "NeeDoh Sploot Splat Squishy Fidget Toy - 3 pack",
    "url": "https://chocoloonstoys.com/products/needoh-sploot-splat-squishy-fidget-toy"
   },
   "Chocoloons|nice-cube-swirl-needoh": {
