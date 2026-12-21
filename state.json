@@ -45,6 +45,7 @@
   "stock|Rainbow Nation|needoh teenies - random singles": 1797767310.1151104,
   "stock|Roskai|roskai sensory squishy fidgets bundle including 1 random needoh": 1797799097.3415575,
   "stock|The Dyslexia Shop|needoh": 1797851623.1753252,
+  "stock|The Dyslexia Shop|needoh teenie singles nice ice baby": 1797865162.3555593,
   "stock|The Fidget Works|needoh dream drop": 1797701272.659428,
   "stock|The Fidget Works|needoh glitter & glow nice cube": 1797862206.6021905,
   "stock|The Fidget Works|needoh nice cube": 1797861006.699015,
@@ -577,7 +578,6 @@
   "Teddy's Trove|schylling-gum-ball-squeeze-ball": 1797857403.208439,
   "The Dyslexia Shop|needoh": 1797851753.5998323,
   "The Dyslexia Shop|needoh-gumdrop": 1797527633.903166,
-  "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": 1797515462.2148194,
   "The Fidget Works|needoh-dream-drop": 1797701648.3859105,
   "The Fidget Works|needoh-glitter-glow-nice-cube": 1797862680.7402704,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
@@ -976,9 +976,6 @@
   },
   "The Dyslexia Shop|needoh-gumdrop": {
    "45314258665721": 1797527633.903166
-  },
-  "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": {
-   "55709793157502": 1797515462.2148194
   },
   "The Fidget Works|needoh-dream-drop": {
    "55636031701377": 1797701648.3859105,
@@ -8047,8 +8044,11 @@
    "url": "https://www.thedyslexiashop.co.uk/products/teenie-nice-ice-baby-needoh-4-pack"
   },
   "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.thedyslexiashop.co.uk/cart/55709793157502:1",
+   "options": {
+    "55709793157502": "Default Title"
+   },
    "price": "£7.00",
    "title": "Needoh Teenie Singles Nice Ice Baby",
    "url": "https://www.thedyslexiashop.co.uk/products/teenie-singles-nice-ice-baby-needoh"
