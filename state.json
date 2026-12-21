@@ -23,6 +23,7 @@
   "stock|Funhouse Toys|needoh nice cream cone 3 pack - one of each colour": 1797722955.6621978,
   "stock|Funhouse Toys|needoh sploot splat - 3 pack": 1797785863.1826026,
   "stock|Funky Fidgets|needoh nice cube": 1797700821.740361,
+  "stock|Funky Fidgets|needoh nice cube baby": 1797864355.4588134,
   "stock|Funkytoystore|needoh color change": 1797766028.896941,
   "stock|Funkytoystore|needoh nice ice cube super solid squish": 1797770591.4004107,
   "stock|Giftology|stress ball: fuzz ball wonder waves fidget toy - assorted colours - needoh": 1797705315.726062,
@@ -224,7 +225,8 @@
    "needoh-squisher-the-reindoh",
    "needoh-super-fuzz",
    "needoh-teenie-swirls",
-   "needoh-tiny-fuzz"
+   "needoh-tiny-fuzz",
+   "needoh-nice-cube-baby"
   ],
   "Funkytoystore": [],
   "Giftology": [],
@@ -3094,6 +3096,16 @@
    "price": "£11.00",
    "title": "NeeDoh Nice Cube",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cube"
+  },
+  "Funky Fidgets|needoh-nice-cube-baby": {
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/55059768213883:1",
+   "options": {
+    "55059768213883": "Default Title"
+   },
+   "price": "£7.00",
+   "title": "NeeDoh Nice Cube Baby",
+   "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cube-baby"
   },
   "Funky Fidgets|needoh-nice-cube-glitter-glow": {
    "available": false,
@@ -8974,5 +8986,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1797863145.2132447
+ "saved_at": 1797864355.5914924
 }
