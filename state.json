@@ -17,7 +17,6 @@
   "stock|Funhouse Toys|needoh nice cream cone 3 pack - one of each colour": 1797722955.6621978,
   "stock|Funhouse Toys|needoh sploot splat - 3 pack": 1797785863.1826026,
   "stock|Funhouse Toys|needoh swirl cube - set of 4": 1797869953.3121383,
-  "stock|Funky Fidgets|needoh nice cube": 1797700821.740361,
   "stock|Funky Fidgets|needoh nice cube baby": 1797864355.4588134,
   "stock|Funkytoystore|needoh color change": 1797766028.896941,
   "stock|Funkytoystore|needoh nice berg swirl": 1797864697.380101,
@@ -457,11 +456,11 @@
  },
  "full_scan_slot": 998818,
  "last_checked": {
-  "Austins": 1797873180.3956964,
-  "Hobbycraft": 1797873180.3954368,
-  "John Lewis": 1797873180.395422,
-  "Toytown": 1797873180.3940516,
-  "Urban Outfitters": 1797873180.3950324
+  "Austins": 1797873680.8763344,
+  "Hobbycraft": 1797873680.8760831,
+  "John Lewis": 1797873680.876075,
+  "Toytown": 1797873680.874818,
+  "Urban Outfitters": 1797873680.8756855
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
