@@ -459,7 +459,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998806,
+ "full_scan_slot": 998807,
  "last_checked": {
   "Austins": 1797852577.93822,
   "Hobbycraft": 1797852577.9379666,
@@ -583,6 +583,7 @@
   "The Kid Collective|needoh-jelly-squish": 1797851274.830521,
   "The Kid Collective|needoh-nice-icle": 1797851144.5237982,
   "The Kid Collective|needoh-niceberg-glitter-glow": 1797851753.5997353,
+  "The Kid Collective|needoh-teenie-nice-ice-baby": 1797852733.8966143,
   "Toys4you|needoh-nice-berg-swirl-giant-marbled-fidget-cube": 1797760570.715581,
   "Toys4you|needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy": 1797729730.928571,
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": 1796989816.053669,
@@ -1003,6 +1004,9 @@
   },
   "The Kid Collective|needoh-niceberg-glitter-glow": {
    "56853088862543": 1797851753.5997353
+  },
+  "The Kid Collective|needoh-teenie-nice-ice-baby": {
+   "55094170321231": 1797852733.8966143
   },
   "Toys4you|needoh-nice-berg-swirl-giant-marbled-fidget-cube": {
    "61238324134218": 1797760570.715581
@@ -8327,11 +8331,8 @@
    "url": "https://thekidcollective.co.uk/products/needoh-teenie"
   },
   "The Kid Collective|needoh-teenie-nice-ice-baby": {
-   "available": true,
-   "checkout": "https://thekidcollective.co.uk/cart/55094170321231:1",
-   "options": {
-    "55094170321231": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£2.95",
    "title": "NeeDoh Teenie Nice Ice Baby",
    "url": "https://thekidcollective.co.uk/products/needoh-teenie-nice-ice-baby"
