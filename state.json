@@ -43,7 +43,7 @@
   "stock|The Dyslexia Shop|needoh": 1797851623.1753252,
   "stock|The Fidget Works|needoh dream drop": 1797701272.659428,
   "stock|The Fidget Works|needoh glitter & glow nice cube": 1797701148.8548882,
-  "stock|The Fidget Works|needoh nice cube": 1797759609.9573166,
+  "stock|The Fidget Works|needoh nice cube": 1797861006.699015,
   "stock|The Fidget Works|teenie needoh cool cats fidget toys 3": 1797701148.732541,
   "stock|The Kid Collective|needoh fuzz ball wonder waves": 1797851404.2053185,
   "stock|The Kid Collective|needoh jelly squish": 1797850923.788171,
@@ -577,7 +577,6 @@
   "The Fidget Works|needoh-dream-drop": 1797701648.3859105,
   "The Fidget Works|needoh-glitter-glow-nice-cube": 1797701648.3859038,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
-  "The Fidget Works|needoh-nice-cube": 1797761188.2151937,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1797367461.4325705,
   "The Fidget Works|teenie-needoh-cool-cats-fidget-toys-3": 1797701272.6594055,
   "The Kid Collective|needoh-cool-cats-teenie-multi-pack": 1797511293.371133,
@@ -986,11 +985,6 @@
   },
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
    "55588184326529": 1797263556.7184467
-  },
-  "The Fidget Works|needoh-nice-cube": {
-   "55560069841281": 1797281976.1239321,
-   "55560069874049": 1797760228.7297773,
-   "55560069906817": 1797761188.2151937
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
    "55797200355713": 1797367461.4325705
@@ -8073,8 +8067,13 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget"
   },
   "The Fidget Works|needoh-nice-cube": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thefidgetworks.co.uk/cart/55560069841281:1",
+   "options": {
+    "55560069841281": "Purple",
+    "55560069874049": "Blue",
+    "55560069906817": "Pink"
+   },
    "price": "£10.99",
    "title": "NeeDoh Nice Cube",
    "url": "https://thefidgetworks.co.uk/products/needoh-nice-cube"
