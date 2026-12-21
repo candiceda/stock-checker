@@ -466,11 +466,11 @@
  },
  "full_scan_slot": 998814,
  "last_checked": {
-  "Austins": 1797865040.0354264,
-  "Hobbycraft": 1797865040.0351298,
-  "John Lewis": 1797865040.0351198,
-  "Toytown": 1797865039.9858904,
-  "Urban Outfitters": 1797865040.0346565
+  "Austins": 1797865538.990086,
+  "Hobbycraft": 1797865538.9898317,
+  "John Lewis": 1797865538.9898212,
+  "Toytown": 1797865538.9884617,
+  "Urban Outfitters": 1797865538.9894137
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -990,6 +990,7 @@
    "55588184326529": 1797263556.7184467
   },
   "The Fidget Works|needoh-nice-cube": {
+   "55560069841281": 1797865538.9895165,
    "55560069874049": 1797865319.350395
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
@@ -8096,9 +8097,8 @@
   },
   "The Fidget Works|needoh-nice-cube": {
    "available": true,
-   "checkout": "https://thefidgetworks.co.uk/cart/55560069841281:1",
+   "checkout": "https://thefidgetworks.co.uk/cart/55560069906817:1",
    "options": {
-    "55560069841281": "Purple",
     "55560069906817": "Pink"
    },
    "price": "£9.99",
