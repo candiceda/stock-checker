@@ -461,11 +461,11 @@
  },
  "full_scan_slot": 998812,
  "last_checked": {
-  "Austins": 1797862206.71357,
-  "Hobbycraft": 1797862206.7132137,
-  "John Lewis": 1797862206.7132037,
-  "Toytown": 1797862206.6008768,
-  "Urban Outfitters": 1797862206.6021128
+  "Austins": 1797862680.7408376,
+  "Hobbycraft": 1797862680.7405863,
+  "John Lewis": 1797862680.7405775,
+  "Toytown": 1797862680.739277,
+  "Urban Outfitters": 1797862680.7401955
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -574,6 +574,7 @@
   "The Dyslexia Shop|needoh-gumdrop": 1797527633.903166,
   "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": 1797515462.2148194,
   "The Fidget Works|needoh-dream-drop": 1797701648.3859105,
+  "The Fidget Works|needoh-glitter-glow-nice-cube": 1797862680.7402704,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1797367461.4325705,
   "The Fidget Works|teenie-needoh-cool-cats-fidget-toys-3": 1797701272.6594055,
@@ -977,6 +978,7 @@
   },
   "The Fidget Works|needoh-glitter-glow-nice-cube": {
    "55653193580929": 1797862337.4555426,
+   "55653193613697": 1797862680.7402704,
    "55653193646465": 1797862460.2955978
   },
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
@@ -8052,11 +8054,8 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-fuzz-ball"
   },
   "The Fidget Works|needoh-glitter-glow-nice-cube": {
-   "available": true,
-   "checkout": "https://thefidgetworks.co.uk/cart/55653193613697:1",
-   "options": {
-    "55653193613697": "Blue"
-   },
+   "available": false,
+   "options": {},
    "price": "£9.99",
    "title": "NeeDoh Glitter & Glow Nice Cube",
    "url": "https://thefidgetworks.co.uk/products/needoh-glitter-glow-nice-cube"
