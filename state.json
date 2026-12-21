@@ -8,6 +8,7 @@
   "listing|Giftology|stress ball: needoh teenie singles groovy glob! mini fidget toy individual - needoh": 1797697394.854219,
   "listing|Giftology|stress ball: nice ice baby mini cube fidget toy individual - needoh": 1797695617.0952933,
   "listing|The Fidget Works|needoh fuzz ball": 1797759760.3096757,
+  "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797843295.6649826,
   "stock|Chocoloons|needoh sploot splat squishy fidget toy - assortment": 1797706262.2989657,
   "stock|Cloud Nine Boutique|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797781768.3784573,
   "stock|Cloud Nine Boutique|needoh sploot splat super solid squish fidget toy": 1797781768.495805,
@@ -463,7 +464,6 @@
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
-  "Bigjigs Toys|needoh-nice-cube-swirl": 1797604323.4437704,
   "Bigjigs Toys|needoh-squisher-the-reindoh-sysqmsrnd26": 1797520574.2227435,
   "Bigjigs Toys|swirl-teenie-needoh-multipack-symptswnd": 1797415424.1200254,
   "Chocoloons|needoh-nice-berg-swirl-giant-marbled-fidget-cube": 1797551732.8246112,
@@ -584,9 +584,6 @@
   },
   "Bigjigs Toys|needoh-nice-cube": {
    "44312078090543": 1797002506.5086248
-  },
-  "Bigjigs Toys|needoh-nice-cube-swirl": {
-   "54970522599797": 1797604323.4437704
   },
   "Bigjigs Toys|needoh-squisher-the-reindoh-sysqmsrnd26": {
    "57542961496437": 1797520574.2227435
@@ -1576,8 +1573,11 @@
    "url": "https://www.bigjigstoys.co.uk/products/needoh-nice-cube-glow-in-the-dark"
   },
   "Bigjigs Toys|needoh-nice-cube-swirl": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.bigjigstoys.co.uk/cart/54970522599797:1",
+   "options": {
+    "54970522599797": "Default Title"
+   },
    "price": "£6.99",
    "title": "NeeDoh Nice Cube Swirl Super Solid Squish Stress Relieving Fidget Toy",
    "url": "https://www.bigjigstoys.co.uk/products/needoh-nice-cube-swirl"
