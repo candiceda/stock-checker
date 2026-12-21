@@ -442,6 +442,10 @@
    "since": 1793206714.6797817,
    "warned": true
   },
+  "Maple Gifts": {
+   "since": 1797894184.5564253,
+   "warned": false
+  },
   "Plush Paradise": {
    "since": 1797608366.501476,
    "warned": true
@@ -456,7 +460,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998829,
+ "full_scan_slot": 998830,
  "last_checked": {
   "Austins": 1797894031.1606495,
   "Hobbycraft": 1797894031.1603818,
