@@ -27,6 +27,7 @@
   "stock|Funkytoystore|needoh nice berg swirl": 1797864697.380101,
   "stock|Funkytoystore|needoh nice ice cube super solid squish": 1797770591.4004107,
   "stock|Funkytoystore|needoh teenie fuzzball velvet squeeze mini soft-cloud fidget toy 3 pack": 1797864559.516961,
+  "stock|Funkytoystore|nice cube swirl needoh random colour": 1797865039.9865818,
   "stock|Giftology|stress ball: fuzz ball wonder waves fidget toy - assorted colours - needoh": 1797705315.726062,
   "stock|Giftology|stress ball: jelly squish fidget toy individual - needoh": 1797699247.2486067,
   "stock|Giftology|stress ball: nice berg glitter & glow large fidget toy - needoh": 1797775378.6382031,
@@ -464,11 +465,11 @@
  },
  "full_scan_slot": 998813,
  "last_checked": {
-  "Austins": 1797864559.5580685,
-  "Hobbycraft": 1797864559.557702,
-  "John Lewis": 1797864559.5576832,
-  "Toytown": 1797864559.5160277,
-  "Urban Outfitters": 1797864559.5570922
+  "Austins": 1797865040.0354264,
+  "Hobbycraft": 1797865040.0351298,
+  "John Lewis": 1797865040.0351198,
+  "Toytown": 1797865039.9858904,
+  "Urban Outfitters": 1797865040.0346565
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -3302,9 +3303,12 @@
    "url": "https://www.funkytoystore.com/products/needoh-teenie-swirl-fidget-toy-4-pack"
   },
   "Funkytoystore|nice-cube-swirl-needoh-pre-orders": {
-   "available": false,
-   "options": {},
-   "price": "£18.50",
+   "available": true,
+   "checkout": "https://www.funkytoystore.com/cart/57976256921931:1",
+   "options": {
+    "57976256921931": "Default Title"
+   },
+   "price": "£15.50",
    "title": "Nice Cube Swirl NeeDoh Random Colour",
    "url": "https://www.funkytoystore.com/products/nice-cube-swirl-needoh-pre-orders"
   },
