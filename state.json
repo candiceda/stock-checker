@@ -408,6 +408,7 @@
   "Austins": 1793217833.3393562,
   "City Beach UK": 1794357257.4755497,
   "Cloud Nine Boutique": 1793504295.8748732,
+  "Funhouse Toys": 1797887989.6147969,
   "Hobbycraft": 1793217833.2333064,
   "Isaac's Treasures": 1797600711.8326614,
   "John Lewis": 1793217833.1281118,
@@ -426,7 +427,7 @@
   },
   "Funhouse Toys": {
    "since": 1797877160.7903786,
-   "warned": false
+   "warned": true
   },
   "Hamleys": 2,
   "Hobbycraft": {
