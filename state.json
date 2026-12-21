@@ -459,11 +459,11 @@
  },
  "full_scan_slot": 998784,
  "last_checked": {
-  "Austins": 1797811411.385417,
-  "Hobbycraft": 1797811411.3850884,
-  "John Lewis": 1797811411.3850782,
-  "Toytown": 1797811411.3837132,
-  "Urban Outfitters": 1797811411.3846538
+  "Austins": 1797811896.2608159,
+  "Hobbycraft": 1797811896.2606137,
+  "John Lewis": 1797811896.2606065,
+  "Toytown": 1797811896.2594995,
+  "Urban Outfitters": 1797811896.2602696
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -3135,7 +3135,7 @@
   "Funkytoystore|needoh-2026-advent-calendar": {
    "available": false,
    "options": {},
-   "price": "£78.00",
+   "price": "£77.00",
    "title": "NeeDoh 2026 Advent Calendar",
    "url": "https://www.funkytoystore.com/products/needoh-2026-advent-calendar"
   },
@@ -3205,7 +3205,7 @@
   "Funkytoystore|needoh-nice-ice-baby": {
    "available": false,
    "options": {},
-   "price": "£7.75",
+   "price": "£7.50",
    "title": "Needoh Nice Ice Baby",
    "url": "https://www.funkytoystore.com/products/needoh-nice-ice-baby"
   },
@@ -3272,7 +3272,7 @@
   "Funkytoystore|teenie-needoh-singles": {
    "available": false,
    "options": {},
-   "price": "£9.50",
+   "price": "£9.00",
    "title": "Teenie NeeDoh Singles",
    "url": "https://www.funkytoystore.com/products/teenie-needoh-singles"
   },
