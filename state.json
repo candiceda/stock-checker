@@ -44,7 +44,7 @@
   "stock|The Fidget Works|needoh glitter & glow nice cube": 1797701148.8548882,
   "stock|The Fidget Works|needoh nice cube": 1797759609.9573166,
   "stock|The Fidget Works|teenie needoh cool cats fidget toys 3": 1797701148.732541,
-  "stock|The Kid Collective|needoh fuzz ball wonder waves": 1797850924.5084727,
+  "stock|The Kid Collective|needoh fuzz ball wonder waves": 1797851404.2053185,
   "stock|The Kid Collective|needoh jelly squish": 1797850923.788171,
   "stock|The Kid Collective|needoh nice-sicle": 1797850924.6991289,
   "stock|The Kid Collective|needoh niceberg glitter & glow": 1797850924.3296242,
@@ -577,7 +577,6 @@
   "The Fidget Works|scrunchems-marshmallow-squishy": 1797367461.4325705,
   "The Fidget Works|teenie-needoh-cool-cats-fidget-toys-3": 1797701272.6594055,
   "The Kid Collective|needoh-cool-cats-teenie-multi-pack": 1797511293.371133,
-  "The Kid Collective|needoh-fuzz-ball-wonder-waves": 1797851144.5237954,
   "The Kid Collective|needoh-jelly-squish": 1797851274.830521,
   "The Kid Collective|needoh-nice-icle": 1797851144.5237982,
   "The Kid Collective|needoh-niceberg-glitter-glow": 1797851274.8305244,
@@ -986,9 +985,6 @@
   },
   "The Kid Collective|needoh-cool-cats-teenie-multi-pack": {
    "56853252407631": 1797511293.371133
-  },
-  "The Kid Collective|needoh-fuzz-ball-wonder-waves": {
-   "55094171238735": 1797851144.5237954
   },
   "The Kid Collective|needoh-jelly-squish": {
    "56853220688207": 1797851274.830521
@@ -8157,8 +8153,11 @@
    "url": "https://thekidcollective.co.uk/products/needoh-fuzz-ball-teenie-multipack"
   },
   "The Kid Collective|needoh-fuzz-ball-wonder-waves": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thekidcollective.co.uk/cart/55094171238735:1",
+   "options": {
+    "55094171238735": "Default Title"
+   },
    "price": "£4.95",
    "title": "NeeDoh Fuzz Ball Wonder Waves",
    "url": "https://thekidcollective.co.uk/products/needoh-fuzz-ball-wonder-waves"
