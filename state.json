@@ -40,6 +40,7 @@
   "stock|Rainbow Nation|needoh teenie nice ice baby": 1797767769.5024402,
   "stock|Rainbow Nation|needoh teenies - random singles": 1797767310.1151104,
   "stock|Roskai|roskai sensory squishy fidgets bundle including 1 random needoh": 1797799097.3415575,
+  "stock|The Dyslexia Shop|needoh": 1797851623.1753252,
   "stock|The Fidget Works|needoh dream drop": 1797701272.659428,
   "stock|The Fidget Works|needoh glitter & glow nice cube": 1797701148.8548882,
   "stock|The Fidget Works|needoh nice cube": 1797759609.9573166,
@@ -47,7 +48,7 @@
   "stock|The Kid Collective|needoh fuzz ball wonder waves": 1797851404.2053185,
   "stock|The Kid Collective|needoh jelly squish": 1797850923.788171,
   "stock|The Kid Collective|needoh nice-sicle": 1797850924.6991289,
-  "stock|The Kid Collective|needoh niceberg glitter & glow": 1797850924.3296242,
+  "stock|The Kid Collective|needoh niceberg glitter & glow": 1797851622.9609683,
   "stock|The Kid Collective|needoh teenie nice ice baby": 1797850923.5645914,
   "stock|Toys4you|needoh fidget toy bundle – pack of 5 sensory stress toys | perfect christmas gift for kids": 1797688917.197469,
   "stock|Toys4you|needoh nice berg swirl giant marbled fidget cube (random colour supplied)": 1797695157.6434734,
@@ -460,11 +461,11 @@
  },
  "full_scan_slot": 998806,
  "last_checked": {
-  "Austins": 1797851144.5255501,
-  "Hobbycraft": 1797851144.5252657,
-  "John Lewis": 1797851144.5252578,
-  "Toytown": 1797851144.5240397,
-  "Urban Outfitters": 1797851144.5248857
+  "Austins": 1797851623.3670855,
+  "Hobbycraft": 1797851623.3668637,
+  "John Lewis": 1797851623.3668563,
+  "Toytown": 1797851623.3657253,
+  "Urban Outfitters": 1797851623.3665226
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -543,6 +544,7 @@
   "Jadlam Toys|needoh-niceberg-swirl-large-ice-cube-sensory-fidget-toy": 1797730197.5866013,
   "Jadlam Toys|needoh-polar-glow-penguins-squishy-sensory-toy": 1797753294.804324,
   "Jadlam Toys|needoh-snow-ball-crunch-fidget-stress-toy": 1797712544.750713,
+  "Jadlam Toys|needoh-teenie-nice-ice-baby-cube-bundle": 1797851622.9609177,
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": 1796984708.6565976,
   "Jukupop|needoh-colour-change-stress-ball-fidget-sensory-toy": 1797516135.6536684,
   "Jukupop|needoh-glow-in-the-dark-sensory-fidget-toy-for-stress-relief": 1797797281.482527,
@@ -567,7 +569,6 @@
   "Scribbler|needoh-nice-cube-swirl-rt9817": 1797529782.8269658,
   "Scribbler|sploot-splat-needoh": 1796983943.6203384,
   "Scribbler|teenie-needoh-fuzz-ball": 1797522147.1008122,
-  "The Dyslexia Shop|needoh": 1797619383.3308148,
   "The Dyslexia Shop|needoh-gumdrop": 1797527633.903166,
   "The Dyslexia Shop|teenie-singles-nice-ice-baby-needoh": 1797515462.2148194,
   "The Fidget Works|needoh-dream-drop": 1797701648.3859105,
@@ -577,9 +578,9 @@
   "The Fidget Works|scrunchems-marshmallow-squishy": 1797367461.4325705,
   "The Fidget Works|teenie-needoh-cool-cats-fidget-toys-3": 1797701272.6594055,
   "The Kid Collective|needoh-cool-cats-teenie-multi-pack": 1797511293.371133,
+  "The Kid Collective|needoh-fuzz-ball-wonder-waves": 1797851623.1752548,
   "The Kid Collective|needoh-jelly-squish": 1797851274.830521,
   "The Kid Collective|needoh-nice-icle": 1797851144.5237982,
-  "The Kid Collective|needoh-niceberg-glitter-glow": 1797851274.8305244,
   "Toys4you|needoh-nice-berg-swirl-giant-marbled-fidget-cube": 1797760570.715581,
   "Toys4you|needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy": 1797729730.928571,
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": 1796989816.053669,
@@ -855,6 +856,9 @@
   "Jadlam Toys|needoh-snow-ball-crunch-fidget-stress-toy": {
    "52340200636753": 1797712544.750713
   },
+  "Jadlam Toys|needoh-teenie-nice-ice-baby-cube-bundle": {
+   "56415632294225": 1797851622.9609177
+  },
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": {
    "57655225418052": 1796984708.6565976
   },
@@ -953,9 +957,6 @@
   "TDMM Family|needoh-nice-cube": {
    "57953141358936": 1797505639.9773486
   },
-  "The Dyslexia Shop|needoh": {
-   "45314322366713": 1797619383.3308148
-  },
   "The Dyslexia Shop|needoh-gumdrop": {
    "45314258665721": 1797527633.903166
   },
@@ -986,14 +987,14 @@
   "The Kid Collective|needoh-cool-cats-teenie-multi-pack": {
    "56853252407631": 1797511293.371133
   },
+  "The Kid Collective|needoh-fuzz-ball-wonder-waves": {
+   "55094171238735": 1797851623.1752548
+  },
   "The Kid Collective|needoh-jelly-squish": {
    "56853220688207": 1797851274.830521
   },
   "The Kid Collective|needoh-nice-icle": {
    "57784492720463": 1797851144.5237982
-  },
-  "The Kid Collective|needoh-niceberg-glitter-glow": {
-   "56853088862543": 1797851274.8305244
   },
   "Toys4you|needoh-nice-berg-swirl-giant-marbled-fidget-cube": {
    "61238324134218": 1797760570.715581
@@ -5749,11 +5750,8 @@
    "url": "https://www.jadlamracingmodels.com/products/needoh-teenie-needoh-3-pack-fidget-stress-toy-assorted-colours"
   },
   "Jadlam Toys|needoh-teenie-nice-ice-baby-cube-bundle": {
-   "available": true,
-   "checkout": "https://www.jadlamracingmodels.com/cart/56415632294225:1",
-   "options": {
-    "56415632294225": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£9.99",
    "title": "NeeDoh Teenie Nice Ice Baby Cube Bundle",
    "url": "https://www.jadlamracingmodels.com/products/needoh-teenie-nice-ice-baby-cube-bundle"
@@ -7664,8 +7662,11 @@
    "url": "https://www.thedyslexiashop.co.uk/products/mello-mallo-needoh"
   },
   "The Dyslexia Shop|needoh": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.thedyslexiashop.co.uk/cart/45314322366713:1",
+   "options": {
+    "45314322366713": "Default Title"
+   },
    "price": "£8.99",
    "title": "Needoh",
    "url": "https://www.thedyslexiashop.co.uk/products/needoh"
@@ -8153,11 +8154,8 @@
    "url": "https://thekidcollective.co.uk/products/needoh-fuzz-ball-teenie-multipack"
   },
   "The Kid Collective|needoh-fuzz-ball-wonder-waves": {
-   "available": true,
-   "checkout": "https://thekidcollective.co.uk/cart/55094171238735:1",
-   "options": {
-    "55094171238735": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£4.95",
    "title": "NeeDoh Fuzz Ball Wonder Waves",
    "url": "https://thekidcollective.co.uk/products/needoh-fuzz-ball-wonder-waves"
@@ -8254,8 +8252,11 @@
    "url": "https://thekidcollective.co.uk/products/needoh-nice-icle"
   },
   "The Kid Collective|needoh-niceberg-glitter-glow": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thekidcollective.co.uk/cart/56853088862543:1",
+   "options": {
+    "56853088862543": "Default Title"
+   },
    "price": "£12.95",
    "title": "NeeDoh Niceberg Glitter & Glow",
    "url": "https://thekidcollective.co.uk/products/needoh-niceberg-glitter-glow"
