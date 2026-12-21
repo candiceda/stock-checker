@@ -24,6 +24,7 @@
   "stock|Funky Fidgets|needoh nice cube": 1797700821.740361,
   "stock|Funky Fidgets|needoh nice cube baby": 1797864355.4588134,
   "stock|Funkytoystore|needoh color change": 1797766028.896941,
+  "stock|Funkytoystore|needoh nice berg swirl": 1797864697.380101,
   "stock|Funkytoystore|needoh nice ice cube super solid squish": 1797770591.4004107,
   "stock|Funkytoystore|needoh teenie fuzzball velvet squeeze mini soft-cloud fidget toy 3 pack": 1797864559.516961,
   "stock|Giftology|stress ball: fuzz ball wonder waves fidget toy - assorted colours - needoh": 1797705315.726062,
@@ -511,6 +512,7 @@
   "Funkytoystore|needoh-color-change": 1797766395.5741963,
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": 1797074615.4305253,
   "Funkytoystore|needoh-nice-berg-blue": 1797358931.3091714,
+  "Funkytoystore|needoh-teenie-fuzzball-velvet-squeeze-mini-soft-cloud-fidget-toy-3-pack-pre-orders": 1797864697.3800962,
   "Isaac's Treasures|89716": 1797091086.9404345,
   "Isaac's Treasures|94123": 1797091086.9404302,
   "JKDIRECT|needoh-candy-swirl-bundle": 1797135654.047195,
@@ -722,6 +724,9 @@
   },
   "Funkytoystore|needoh-nice-berg-blue": {
    "68339434422603": 1797358931.3091714
+  },
+  "Funkytoystore|needoh-teenie-fuzzball-velvet-squeeze-mini-soft-cloud-fidget-toy-3-pack-pre-orders": {
+   "57978529874251": 1797864697.3800962
   },
   "Giftology|stress-ball-jelly-squish-fidget-toy-individual-needoh": {
    "52568052203848": 1797719057.2186837,
@@ -3227,10 +3232,13 @@
    "url": "https://www.funkytoystore.com/products/needoh-knittens"
   },
   "Funkytoystore|needoh-nice-berg-3-5-swirl-pre-order": {
-   "available": false,
-   "options": {},
-   "price": "£39.00",
-   "title": "NeeDoh Nice Berg 3.5\" - Swirl (PRE-ORDER)",
+   "available": true,
+   "checkout": "https://www.funkytoystore.com/cart/57969264230731:1",
+   "options": {
+    "57969264230731": "Purple"
+   },
+   "price": "£35.00",
+   "title": "NeeDoh Nice Berg Swirl",
    "url": "https://www.funkytoystore.com/products/needoh-nice-berg-3-5-swirl-pre-order"
   },
   "Funkytoystore|needoh-nice-berg-blue": {
@@ -3280,11 +3288,8 @@
    "url": "https://www.funkytoystore.com/products/needoh-super-fuzzball-velvet-squeeze-large-soft-cloud-squishy-stress-ball"
   },
   "Funkytoystore|needoh-teenie-fuzzball-velvet-squeeze-mini-soft-cloud-fidget-toy-3-pack-pre-orders": {
-   "available": true,
-   "checkout": "https://www.funkytoystore.com/cart/57978529874251:1",
-   "options": {
-    "57978529874251": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£20.00",
    "title": "NeeDoh Teenie Fuzzball Velvet Squeeze Mini Soft-Cloud Fidget Toy 3 Pack",
    "url": "https://www.funkytoystore.com/products/needoh-teenie-fuzzball-velvet-squeeze-mini-soft-cloud-fidget-toy-3-pack-pre-orders"
@@ -3299,8 +3304,8 @@
   "Funkytoystore|nice-cube-swirl-needoh-pre-orders": {
    "available": false,
    "options": {},
-   "price": "£20.00",
-   "title": "Nice Cube Swirl NeeDoh",
+   "price": "£18.50",
+   "title": "Nice Cube Swirl NeeDoh Random Colour",
    "url": "https://www.funkytoystore.com/products/nice-cube-swirl-needoh-pre-orders"
   },
   "Funkytoystore|schylling-needoh-jelly-squish": {
