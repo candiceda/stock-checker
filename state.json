@@ -581,6 +581,7 @@
   "The Fidget Works|needoh-dream-drop": 1797701648.3859105,
   "The Fidget Works|needoh-glitter-glow-nice-cube": 1797862680.7402704,
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": 1797263556.7184467,
+  "The Fidget Works|needoh-nice-cube": 1797865669.384046,
   "The Fidget Works|scrunchems-marshmallow-squishy": 1797367461.4325705,
   "The Fidget Works|teenie-needoh-cool-cats-fidget-toys-3": 1797701272.6594055,
   "The Kid Collective|needoh-cool-cats-teenie-multi-pack": 1797511293.371133,
@@ -991,7 +992,8 @@
   },
   "The Fidget Works|needoh-nice-cube": {
    "55560069841281": 1797865538.9895165,
-   "55560069874049": 1797865319.350395
+   "55560069874049": 1797865319.350395,
+   "55560069906817": 1797865669.384046
   },
   "The Fidget Works|scrunchems-marshmallow-squishy": {
    "55797200355713": 1797367461.4325705
@@ -3235,11 +3237,12 @@
   },
   "Funkytoystore|needoh-nice-berg-3-5-swirl-pre-order": {
    "available": true,
-   "checkout": "https://www.funkytoystore.com/cart/57969264230731:1",
+   "checkout": "https://www.funkytoystore.com/cart/57969264197963:1",
    "options": {
+    "57969264197963": "Blue",
     "57969264230731": "Purple"
    },
-   "price": "£35.00",
+   "price": "£32.00",
    "title": "NeeDoh Nice Berg Swirl",
    "url": "https://www.funkytoystore.com/products/needoh-nice-berg-3-5-swirl-pre-order"
   },
@@ -5328,7 +5331,7 @@
   "JKDIRECT|needoh-teenie-funky-pup-3-pack": {
    "available": false,
    "options": {},
-   "price": "£30.00",
+   "price": "£31.00",
    "title": "NeeDoh Teenie Funky Pup 3 Pack",
    "url": "https://jkdirectstore.com/products/needoh-teenie-funky-pup-3-pack"
   },
@@ -5349,7 +5352,7 @@
   "JKDIRECT|needoh-teenie-fuzzball-4-pack": {
    "available": false,
    "options": {},
-   "price": "£30.00",
+   "price": "£31.00",
    "title": "NeeDoh Teenie Fuzzball 4 Pack",
    "url": "https://jkdirectstore.com/products/needoh-teenie-fuzzball-4-pack"
   },
@@ -5462,7 +5465,7 @@
    "options": {
     "55645745512775": "Default Title"
    },
-   "price": "£30.00",
+   "price": "£31.00",
    "title": "NeeDoh Mini Groovy Jewel - Random Colour",
    "url": "https://jkdirectstore.com/products/untitled-30-oct-at-20-33"
   },
@@ -7204,7 +7207,7 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.56",
+   "price": "£19.57",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
@@ -8096,11 +8099,8 @@
    "url": "https://thefidgetworks.co.uk/products/needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget"
   },
   "The Fidget Works|needoh-nice-cube": {
-   "available": true,
-   "checkout": "https://thefidgetworks.co.uk/cart/55560069906817:1",
-   "options": {
-    "55560069906817": "Pink"
-   },
+   "available": false,
+   "options": {},
    "price": "£9.99",
    "title": "NeeDoh Nice Cube",
    "url": "https://thefidgetworks.co.uk/products/needoh-nice-cube"
