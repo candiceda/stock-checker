@@ -459,11 +459,11 @@
  },
  "full_scan_slot": 998863,
  "last_checked": {
-  "Austins": 1797953261.1024766,
-  "Hobbycraft": 1797953261.102034,
-  "John Lewis": 1797953261.1020184,
-  "Toytown": 1797953261.0998852,
-  "Urban Outfitters": 1797953261.1014206
+  "Austins": 1797953763.2568753,
+  "Hobbycraft": 1797953763.256337,
+  "John Lewis": 1797953763.2563117,
+  "Toytown": 1797953763.2540846,
+  "Urban Outfitters": 1797953763.255667
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -961,6 +961,7 @@
    "68106524655931": 1797866136.9945288,
    "68106524721467": 1797799218.6220932,
    "68197371740475": 1797235503.675586,
+   "68197371773243": 1797953763.254189,
    "68197371806011": 1797835891.3941689,
    "68203745444155": 1797806811.7123005,
    "68203745476923": 1797816731.2284372
@@ -7103,13 +7104,12 @@
   },
   "Roskai|sensory-fidgets-bundle-including-1-random-needoh": {
    "available": true,
-   "checkout": "https://roskai.com/cart/68197371773243:1",
+   "checkout": "https://roskai.com/cart/68106524688699:1",
    "options": {
     "68106524623163": "5 piece bundle girls (ice cream sundae orange)",
     "68106524688699": "5 piece bundle boys (peace o cake)",
     "68106529767739": "5 piece bundle boys (ice cream sundae orange)",
-    "68106529800507": "5 piece bundle boys (ice cream sundae blue)",
-    "68197371773243": "5 piece bundle boys (cool cats)"
+    "68106529800507": "5 piece bundle boys (ice cream sundae blue)"
    },
    "price": "£19.99",
    "title": "Roskai Sensory Squishy Fidgets Bundle including 1 Random Needoh",
