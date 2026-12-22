@@ -24,6 +24,7 @@
   "stock|JKDIRECT|needoh nice berg blue": 1797778896.683223,
   "stock|JKDIRECT|needoh nice cube": 1797778896.909081,
   "stock|JKDIRECT|needoh peace o’cake": 1797855609.302711,
+  "stock|JKDIRECT|needoh super groovy glob - random colour": 1797934172.8309288,
   "stock|Jadlam Toys|needoh teenie nice ice baby cube bundle": 1797843614.1970747,
   "stock|Jukupop|needoh glow in the dark sensory fidget toy for stress relief": 1797872738.3443952,
   "stock|Jukupop|needoh nice berg 3.5\" - swirl - glitter & glow - jumbo nice cube blue - sensory squishy fidget toy for stress relief": 1797797230.0704944,
@@ -528,7 +529,6 @@
   "JKDIRECT|needoh-squisher-the-reindoh-bundle-w-sticker-pack-blue": 1797628497.6251087,
   "JKDIRECT|needoh-stack-pack-pink-us-exclusive": 1797609671.2803245,
   "JKDIRECT|needoh-sugar-skull-cats": 1797552074.1735299,
-  "JKDIRECT|needoh-super-groovy-glob-random-colour": 1797594073.198213,
   "JKDIRECT|needoh-swirl-4-pack": 1797242640.4658148,
   "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
   "JKDIRECT|needoh-teenie-cool-cats-3-pack": 1797267983.6038742,
@@ -821,9 +821,6 @@
   "JKDIRECT|needoh-super-fuzzball": {
    "55500721291591": 1797428364.028126,
    "55500721324359": 1797723324.2439747
-  },
-  "JKDIRECT|needoh-super-groovy-glob-random-colour": {
-   "56050194579783": 1797594073.198213
   },
   "JKDIRECT|needoh-swirl-4-pack": {
    "55286519267655": 1797242640.4658148
@@ -5287,8 +5284,11 @@
    "url": "https://jkdirectstore.com/products/needoh-super-fuzzball"
   },
   "JKDIRECT|needoh-super-groovy-glob-random-colour": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56050194579783:1",
+   "options": {
+    "56050194579783": "Default Title"
+   },
    "price": "£46.00",
    "title": "NeeDoh Super Groovy Glob - Random Colour",
    "url": "https://jkdirectstore.com/products/needoh-super-groovy-glob-random-colour"
@@ -8874,7 +8874,7 @@
   "Toys4you|needoh-nice-berg-swirl-giant-marbled-fidget-cube": {
    "available": false,
    "options": {},
-   "price": "£43.00",
+   "price": "£44.00",
    "title": "NeeDoh Nice Berg Swirl Giant Marbled Fidget Cube (Random Colour Supplied)",
    "url": "https://www.toys4you.co.uk/products/needoh-nice-berg-swirl-giant-marbled-fidget-cube"
   },
