@@ -32,6 +32,7 @@
   "stock|Roskai|roskai sensory squishy fidgets bundle including 1 random needoh": 1797799097.3415575,
   "stock|The Dyslexia Shop|needoh": 1797851623.1753252,
   "stock|The Dyslexia Shop|needoh color change cube": 1797950504.4618247,
+  "stock|The Dyslexia Shop|needoh jelly squish": 1797952439.0028157,
   "stock|The Dyslexia Shop|needoh teenie singles nice ice baby": 1797865162.3555593,
   "stock|The Fidget Works|needoh glitter & glow nice cube": 1797862206.6021905,
   "stock|The Fidget Works|needoh nice cube": 1797861006.699015,
@@ -7857,8 +7858,11 @@
    "url": "https://www.thedyslexiashop.co.uk/products/needoh-jelly-hops"
   },
   "The Dyslexia Shop|needoh-jelly-squish": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.thedyslexiashop.co.uk/cart/57001653043582:1",
+   "options": {
+    "57001653043582": "Default Title"
+   },
    "price": "£10.99",
    "title": "NeeDoh Jelly Squish",
    "url": "https://www.thedyslexiashop.co.uk/products/needoh-jelly-squish"
