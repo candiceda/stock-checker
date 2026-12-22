@@ -490,6 +490,7 @@
   "Fidget Fables|needoh-colour-changing-squish-ball": 1797335407.3177378,
   "Fidget Fables|needoh-knittens": 1797946643.6355584,
   "Fidget Fables|needoh-nice-cube-candy-swirl": 1797862975.2210562,
+  "Fidget Fables|needoh-nice-sicle": 1797947627.8837342,
   "Fidget Fables|needoh-peace-o-cake": 1797418862.7183015,
   "Fidget Fables|needoh-teenie-cool-cats-3-pack": 1797333442.9293578,
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
@@ -671,6 +672,8 @@
    "55549570482516": 1797862975.2210562
   },
   "Fidget Fables|needoh-nice-sicle": {
+   "55549566288212": 1797947627.8837342,
+   "55549566320980": 1797947627.8837342,
    "55549566353748": 1797947610.121859
   },
   "Fidget Fables|needoh-peace-o-cake": {
@@ -2725,12 +2728,8 @@
    "url": "https://fidgetfables.com/products/needoh-nice-ice-baby"
   },
   "Fidget Fables|needoh-nice-sicle": {
-   "available": true,
-   "checkout": "https://fidgetfables.com/cart/55549566288212:1",
-   "options": {
-    "55549566288212": "Orange",
-    "55549566320980": "Purple"
-   },
+   "available": false,
+   "options": {},
    "price": "£10.00",
    "title": "NeeDoh Nice-Sicle",
    "url": "https://fidgetfables.com/products/needoh-nice-sicle"
