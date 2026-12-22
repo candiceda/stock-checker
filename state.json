@@ -29,6 +29,7 @@
   "stock|Jukupop|needoh® nice-sicle": 1797883628.1823795,
   "stock|Jukupop|teenie needoh pack of 3 squishy fidget sensory balls for stress relief": 1797954403.3651032,
   "stock|Roskai|roskai sensory squishy fidgets bundle including 1 random needoh": 1797799097.3415575,
+  "stock|The Dyslexia Shop|color changing needoh": 1797954850.8042574,
   "stock|The Dyslexia Shop|needoh": 1797851623.1753252,
   "stock|The Dyslexia Shop|needoh color change cube": 1797950504.4618247,
   "stock|The Dyslexia Shop|needoh jelly squish": 1797952439.0028157,
@@ -7677,8 +7678,11 @@
    "url": "https://teddystrove.co.uk/products/schylling-swirl-nee-doh"
   },
   "The Dyslexia Shop|color-changing-needoh": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.thedyslexiashop.co.uk/cart/57024578716030:1",
+   "options": {
+    "57024578716030": "Default Title"
+   },
    "price": "£7.99",
    "title": "Color Changing Needoh",
    "url": "https://www.thedyslexiashop.co.uk/products/color-changing-needoh"
