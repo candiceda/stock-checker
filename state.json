@@ -10,7 +10,7 @@
   "stock|Cloud Nine Boutique|needoh sploot splat super solid squish fidget toy": 1797781768.495805,
   "stock|Cloud Nine Boutique|needoh teenie fuzzball velvet squeeze groovy squishy fidget toy 3 pack": 1797782740.007018,
   "stock|Cloud Nine Boutique|teenie needoh nice ice baby inc 1 cube (colour choosen at random)": 1797778548.8178766,
-  "stock|Fidget Fables|needoh knittens": 1797946343.670398,
+  "stock|Fidget Fables|needoh knittens": 1797946570.287697,
   "stock|Fidget Fables|needoh nice cube candy swirl": 1797862698.1769712,
   "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797799218.6229403,
   "stock|Funhouse Toys|needoh sploot splat - 3 pack": 1797785863.1826026,
@@ -487,7 +487,6 @@
   "Cloud Nine Boutique|needoh-teenie-fuzzball-velvet-squeeze-groovy-squishy-fidget-toy-3-pack": 1797784173.9748096,
   "Cloud Nine Boutique|needoh-teenie-hot-shots-sports-ball-fidget-toy-4-pack": 1797640070.75823,
   "Fidget Fables|needoh-colour-changing-squish-ball": 1797335407.3177378,
-  "Fidget Fables|needoh-knittens": 1797946518.218361,
   "Fidget Fables|needoh-nice-cube-candy-swirl": 1797862975.2210562,
   "Fidget Fables|needoh-peace-o-cake": 1797418862.7183015,
   "Fidget Fables|needoh-teenie-cool-cats-3-pack": 1797333442.9293578,
@@ -663,8 +662,7 @@
    "55517053845844": 1797335407.3177378
   },
   "Fidget Fables|needoh-knittens": {
-   "55549201088852": 1797946518.218361,
-   "57049682084180": 1797946518.218361
+   "55549201088852": 1797946518.218361
   },
   "Fidget Fables|needoh-nice-cube-candy-swirl": {
    "55549570482516": 1797862975.2210562
@@ -2637,8 +2635,11 @@
    "url": "https://fidgetfables.com/products/needoh-jelly-squish"
   },
   "Fidget Fables|needoh-knittens": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://fidgetfables.com/cart/57049682084180:1",
+   "options": {
+    "57049682084180": "Green"
+   },
    "price": "£11.00",
    "title": "NeeDoh Knittens",
    "url": "https://fidgetfables.com/products/needoh-knittens"
