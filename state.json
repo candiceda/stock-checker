@@ -14,6 +14,7 @@
   "stock|Funky Fidgets|needoh nice cream cone": 1797936877.9214976,
   "stock|Funky Fidgets|needoh nice cube baby": 1797864355.4588134,
   "stock|Funkytoystore|needoh nice berg swirl": 1797864697.380101,
+  "stock|Funkytoystore|needoh nice ice baby (arrives after christmas) - random colour": 1797965776.0328164,
   "stock|Funkytoystore|needoh teenie fuzzball velvet squeeze mini soft-cloud fidget toy 3 pack": 1797864559.516961,
   "stock|Funkytoystore|nice cube swirl needoh random colour": 1797865039.9865818,
   "stock|JKDIRECT|needoh peace o’cake": 1797855609.302711,
@@ -456,11 +457,11 @@
  },
  "full_scan_slot": 998869,
  "last_checked": {
-  "Austins": 1797965304.3625305,
-  "Hobbycraft": 1797965304.3621619,
-  "John Lewis": 1797965304.3621416,
-  "Toytown": 1797965304.3602037,
-  "Urban Outfitters": 1797965304.361555
+  "Austins": 1797965776.1150577,
+  "Hobbycraft": 1797965776.1146593,
+  "John Lewis": 1797965776.1146438,
+  "Toytown": 1797965776.0319035,
+  "Urban Outfitters": 1797965776.114046
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -3295,10 +3296,13 @@
    "url": "https://www.funkytoystore.com/products/needoh-nice-berg-blue"
   },
   "Funkytoystore|needoh-nice-ice-baby": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.funkytoystore.com/cart/58027741118795:1",
+   "options": {
+    "58027741118795": "Default Title"
+   },
    "price": "£7.50",
-   "title": "Needoh Nice Ice Baby",
+   "title": "Needoh Nice Ice Baby (Arrives After Christmas) - Random Colour",
    "url": "https://www.funkytoystore.com/products/needoh-nice-ice-baby"
   },
   "Funkytoystore|needoh-nice-ice-baby-super-solid-squish-pack-of-4": {
