@@ -20,8 +20,6 @@
   "stock|Funkytoystore|needoh nice berg swirl": 1797864697.380101,
   "stock|Funkytoystore|needoh teenie fuzzball velvet squeeze mini soft-cloud fidget toy 3 pack": 1797864559.516961,
   "stock|Funkytoystore|nice cube swirl needoh random colour": 1797865039.9865818,
-  "stock|JKDIRECT|needoh nice berg blue": 1797778896.683223,
-  "stock|JKDIRECT|needoh nice cube": 1797778896.909081,
   "stock|JKDIRECT|needoh peace o’cake": 1797855609.302711,
   "stock|JKDIRECT|needoh super groovy glob - random colour": 1797934172.8309288,
   "stock|Jadlam Toys|needoh teenie nice ice baby cube bundle": 1797843614.1970747,
@@ -457,13 +455,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998861,
+ "full_scan_slot": 998862,
  "last_checked": {
-  "Austins": 1797951323.7189837,
-  "Hobbycraft": 1797951323.7187243,
-  "John Lewis": 1797951323.7187154,
-  "Toytown": 1797951323.7175329,
-  "Urban Outfitters": 1797951323.718345
+  "Austins": 1797951816.108261,
+  "Hobbycraft": 1797951816.1080365,
+  "John Lewis": 1797951816.1080294,
+  "Toytown": 1797951816.107104,
+  "Urban Outfitters": 1797951816.1077533
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
