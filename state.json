@@ -585,6 +585,7 @@
   "The Kid Collective|needoh-cool-cats-teenie-multi-pack": 1797511293.371133,
   "The Kid Collective|needoh-fuzz-ball-wonder-waves": 1797851623.1752548,
   "The Kid Collective|needoh-hot-shots-teenie-multi-pack": 1797935860.9380658,
+  "The Kid Collective|needoh-jelly-squish": 1797936453.7920048,
   "The Kid Collective|needoh-mello-mallo": 1797936107.5038707,
   "The Kid Collective|needoh-nice-icle": 1797851144.5237982,
   "The Kid Collective|needoh-niceberg-glitter-glow": 1797936107.5038788,
@@ -1026,6 +1027,9 @@
   },
   "The Kid Collective|needoh-hot-shots-teenie-multi-pack": {
    "56853137686863": 1797935860.9380658
+  },
+  "The Kid Collective|needoh-jelly-squish": {
+   "56853220688207": 1797936453.7920048
   },
   "The Kid Collective|needoh-mello-mallo": {
    "55094170845519": 1797936107.5038707
@@ -8254,11 +8258,8 @@
    "url": "https://thekidcollective.co.uk/products/needoh-hot-shots-teenie-multi-pack"
   },
   "The Kid Collective|needoh-jelly-squish": {
-   "available": true,
-   "checkout": "https://thekidcollective.co.uk/cart/56853220688207:1",
-   "options": {
-    "56853220688207": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£6.95",
    "title": "NeeDoh Jelly Squish",
    "url": "https://thekidcollective.co.uk/products/needoh-jelly-squish"
