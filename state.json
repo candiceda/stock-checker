@@ -460,11 +460,11 @@
  },
  "full_scan_slot": 998853,
  "last_checked": {
-  "Austins": 1797935335.2890797,
-  "Hobbycraft": 1797935335.288806,
-  "John Lewis": 1797935335.2887943,
-  "Toytown": 1797935335.287478,
-  "Urban Outfitters": 1797935335.2883883
+  "Austins": 1797935860.939776,
+  "Hobbycraft": 1797935860.939585,
+  "John Lewis": 1797935860.9395795,
+  "Toytown": 1797935860.938403,
+  "Urban Outfitters": 1797935860.9393268
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -584,6 +584,7 @@
   "The Fidget Works|teenie-needoh-cool-cats-fidget-toys-3": 1797701272.6594055,
   "The Kid Collective|needoh-cool-cats-teenie-multi-pack": 1797511293.371133,
   "The Kid Collective|needoh-fuzz-ball-wonder-waves": 1797851623.1752548,
+  "The Kid Collective|needoh-hot-shots-teenie-multi-pack": 1797935860.9380658,
   "The Kid Collective|needoh-nice-icle": 1797851144.5237982,
   "The Kid Collective|needoh-teenie-nice-ice-baby": 1797852733.8966143,
   "Toys4you|needoh-nice-berg-swirl-giant-marbled-fidget-cube": 1797760570.715581,
@@ -1020,6 +1021,9 @@
   },
   "The Kid Collective|needoh-fuzz-ball-wonder-waves": {
    "55094171238735": 1797851623.1752548
+  },
+  "The Kid Collective|needoh-hot-shots-teenie-multi-pack": {
+   "56853137686863": 1797935860.9380658
   },
   "The Kid Collective|needoh-nice-icle": {
    "57784492720463": 1797851144.5237982
@@ -8235,11 +8239,8 @@
    "url": "https://thekidcollective.co.uk/products/needoh-gumdrop"
   },
   "The Kid Collective|needoh-hot-shots-teenie-multi-pack": {
-   "available": true,
-   "checkout": "https://thekidcollective.co.uk/cart/56853137686863:1",
-   "options": {
-    "56853137686863": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£8.95",
    "title": "NeeDoh Hot Shots Teenie Multi-Pack",
    "url": "https://thekidcollective.co.uk/products/needoh-hot-shots-teenie-multi-pack"
