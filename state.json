@@ -14,6 +14,7 @@
   "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797799218.6229403,
   "stock|Funhouse Toys|needoh sploot splat - 3 pack": 1797785863.1826026,
   "stock|Funhouse Toys|needoh swirl cube - set of 4": 1797869953.3121383,
+  "stock|Funky Fidgets|needoh nice cream cone": 1797936877.9214976,
   "stock|Funky Fidgets|needoh nice cube baby": 1797864355.4588134,
   "stock|Funkytoystore|needoh color change": 1797766028.896941,
   "stock|Funkytoystore|needoh nice berg swirl": 1797864697.380101,
@@ -502,7 +503,6 @@
   "Funky Fidgets|needoh-cool-cats-4pack": 1797447750.1762626,
   "Funky Fidgets|needoh-dream-drop": 1797257828.7384126,
   "Funky Fidgets|needoh-mello-mallo-colour-changing": 1797159731.6910553,
-  "Funky Fidgets|needoh-nice-cream-cone": 1797629650.640059,
   "Funky Fidgets|needoh-nice-cube": 1797703693.6299388,
   "Funky Fidgets|needoh-nice-cube-glitter-glow": 1797159951.623594,
   "Funky Fidgets|needoh-nice-cube-swirl": 1797159951.623598,
@@ -705,9 +705,6 @@
   },
   "Funky Fidgets|needoh-mello-mallo-colour-changing": {
    "55592061665659": 1797159731.6910553
-  },
-  "Funky Fidgets|needoh-nice-cream-cone": {
-   "56633829392763": 1797629650.640059
   },
   "Funky Fidgets|needoh-nice-cube": {
    "44893236363497": 1797703693.6299388
@@ -3118,8 +3115,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-mello-mallo-colour-changing"
   },
   "Funky Fidgets|needoh-nice-cream-cone": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/56633829392763:1",
+   "options": {
+    "56633829392763": "Default Title"
+   },
    "price": "£11.00",
    "title": "Needoh Nice Cream cone",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cream-cone"
