@@ -44,7 +44,8 @@
   "stock|The Kid Collective|needoh mello mallo": 1797935510.137538,
   "stock|The Kid Collective|needoh nice-sicle": 1797850924.6991289,
   "stock|The Kid Collective|needoh niceberg glitter & glow": 1797935510.5166135,
-  "stock|The Kid Collective|needoh teenie nice ice baby": 1797850923.5645914
+  "stock|The Kid Collective|needoh teenie nice ice baby": 1797850923.5645914,
+  "stock|Toy Barnhaus|needoh - nice ice cube baby (random colour) 2 per customer - orders over 2 will be cancelled!": 1797941306.0219133
  },
  "baselined": [
   "Bigjigs Toys",
@@ -372,7 +373,9 @@
   ],
   "The Kid Collective": [],
   "Tinker & Tot": [],
-  "Toy Barnhaus": [],
+  "Toy Barnhaus": [
+   "nee-doh-nice-ice-cube-baby"
+  ],
   "Toy-Box Hampshire": [
    "copy-new-doh-gumdrop",
    "nee-doh-dream-drop",
@@ -5033,7 +5036,7 @@
    "options": {
     "55505951162695": "Default Title"
    },
-   "price": "£163.00",
+   "price": "£164.00",
    "title": "NeeDoh Hot Shots Football - RARE DISCONTINUED",
    "url": "https://jkdirectstore.com/products/needoh-hot-shots-football-rare-discontinued"
   },
@@ -7184,7 +7187,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£7.81",
+   "price": "£7.82",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -7198,7 +7201,7 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£9.11",
+   "price": "£9.12",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
@@ -7212,14 +7215,14 @@
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£10.42",
+   "price": "£10.43",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£11.72",
+   "price": "£11.73",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
@@ -7233,21 +7236,21 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.54",
+   "price": "£19.56",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£9.11",
+   "price": "£9.12",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£10.42",
+   "price": "£10.43",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
@@ -8686,6 +8689,16 @@
    "title": "Teenie Nice Ice Baby NeeDoh",
    "url": "https://tinkerandtot.co.uk/products/teenie-nice-ice-baby-needoh-1"
   },
+  "Toy Barnhaus|nee-doh-nice-ice-cube-baby": {
+   "available": true,
+   "checkout": "https://www.toybarnhaus.co.uk/cart/54168678957382:1",
+   "options": {
+    "54168678957382": "Default Title"
+   },
+   "price": "£2.75",
+   "title": "NeeDoh - Nice Ice Cube Baby (Random Colour) 2 Per Customer - Orders over 2 Will Be Cancelled!",
+   "url": "https://www.toybarnhaus.co.uk/products/nee-doh-nice-ice-cube-baby"
+  },
   "Toy Barnhaus|worlds-smallest-needoh-groovy-glob-needoh": {
    "available": false,
    "options": {},
@@ -8887,7 +8900,7 @@
   "Toys4you|needoh-nice-berg-swirl-giant-marbled-fidget-cube": {
    "available": false,
    "options": {},
-   "price": "£43.00",
+   "price": "£44.00",
    "title": "NeeDoh Nice Berg Swirl Giant Marbled Fidget Cube (Random Colour Supplied)",
    "url": "https://www.toys4you.co.uk/products/needoh-nice-berg-swirl-giant-marbled-fidget-cube"
   },
