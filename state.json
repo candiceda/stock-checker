@@ -34,6 +34,7 @@
   "stock|Jukupop|teenie needoh pack of 3 squishy fidget sensory balls for stress relief": 1797933562.462772,
   "stock|Roskai|roskai sensory squishy fidgets bundle including 1 random needoh": 1797799097.3415575,
   "stock|The Dyslexia Shop|needoh": 1797851623.1753252,
+  "stock|The Dyslexia Shop|needoh color change cube": 1797950504.4618247,
   "stock|The Dyslexia Shop|needoh teenie singles nice ice baby": 1797865162.3555593,
   "stock|The Fidget Works|needoh glitter & glow nice cube": 1797862206.6021905,
   "stock|The Fidget Works|needoh nice cube": 1797861006.699015,
@@ -7780,8 +7781,11 @@
    "url": "https://www.thedyslexiashop.co.uk/products/needoh-candy-swirl-nice-cube"
   },
   "The Dyslexia Shop|needoh-color-change-cube": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.thedyslexiashop.co.uk/cart/57014101967230:1",
+   "options": {
+    "57014101967230": "Default Title"
+   },
    "price": "£7.99",
    "title": "NeeDoh Color Change Cube",
    "url": "https://www.thedyslexiashop.co.uk/products/needoh-color-change-cube"
