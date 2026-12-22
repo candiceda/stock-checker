@@ -457,11 +457,11 @@
  },
  "full_scan_slot": 998834,
  "last_checked": {
-  "Austins": 1797901224.620718,
-  "Hobbycraft": 1797901224.6204433,
-  "John Lewis": 1797901224.6204343,
-  "Toytown": 1797901224.619103,
-  "Urban Outfitters": 1797901224.6200535
+  "Austins": 1797901740.796916,
+  "Hobbycraft": 1797901740.7965903,
+  "John Lewis": 1797901740.796583,
+  "Toytown": 1797901740.7954223,
+  "Urban Outfitters": 1797901740.7962866
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -7215,7 +7215,7 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.54",
+   "price": "£19.53",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
