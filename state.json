@@ -457,11 +457,11 @@
  },
  "full_scan_slot": 998844,
  "last_checked": {
-  "Austins": 1797919238.515719,
-  "Hobbycraft": 1797919238.5155098,
-  "John Lewis": 1797919238.5155015,
-  "Toytown": 1797919238.5145266,
-  "Urban Outfitters": 1797919238.5151522
+  "Austins": 1797919724.195813,
+  "Hobbycraft": 1797919724.1956375,
+  "John Lewis": 1797919724.1956313,
+  "Toytown": 1797919724.1947122,
+  "Urban Outfitters": 1797919724.1953566
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -2815,7 +2815,7 @@
   "Fidget Fables|worlds-smallest-needoh": {
    "available": false,
    "options": {},
-   "price": "£13.00",
+   "price": "£14.00",
    "title": "World's Smallest NeeDoh",
    "url": "https://fidgetfables.com/products/worlds-smallest-needoh"
   },
@@ -5138,7 +5138,7 @@
     "55478227239239": "Pink",
     "55478227272007": "Purple"
    },
-   "price": "£13.00",
+   "price": "£14.00",
    "title": "NeeDoh Nice Ice Baby",
    "url": "https://jkdirectstore.com/products/needoh-nice-ice-baby"
   },
@@ -5375,14 +5375,14 @@
   "JKDIRECT|needoh-teenie-glow-in-the-dark": {
    "available": false,
    "options": {},
-   "price": "£13.00",
+   "price": "£14.00",
    "title": "NeeDoh Teenie Glow In The Dark",
    "url": "https://jkdirectstore.com/products/needoh-teenie-glow-in-the-dark"
   },
   "JKDIRECT|needoh-teenie-groovy-glob": {
    "available": false,
    "options": {},
-   "price": "£13.00",
+   "price": "£14.00",
    "title": "NeeDoh Teenie Groovy Glob",
    "url": "https://jkdirectstore.com/products/needoh-teenie-groovy-glob"
   },
