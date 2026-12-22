@@ -449,13 +449,17 @@
    "since": 1796484082.755796,
    "warned": true
   },
+  "Toys4you": {
+   "since": 1797957281.5255096,
+   "warned": false
+  },
   "Urban Outfitters": {
    "since": 1797671175.0482457,
    "warned": true
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998864,
+ "full_scan_slot": 998865,
  "last_checked": {
   "Austins": 1797957126.9240234,
   "Hobbycraft": 1797957126.9237673,
