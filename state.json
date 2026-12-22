@@ -26,6 +26,7 @@
   "stock|Jukupop|needoh® nice-sicle": 1797970867.6659968,
   "stock|Jukupop|teenie needoh pack of 3 squishy fidget sensory balls for stress relief": 1797954403.3651032,
   "stock|Roskai|teenie singles nice ice baby needoh": 1797967323.9470465,
+  "stock|Science Museum Shop|needoh nice ice baby cube": 1797973477.0203793,
   "stock|The Dyslexia Shop|color changing needoh": 1797954850.8042574,
   "stock|The Dyslexia Shop|needoh": 1797851623.1753252,
   "stock|The Dyslexia Shop|needoh color change cube": 1797950504.4618247,
@@ -327,7 +328,9 @@
   "Roskai": [
    "scrunchems-marshmallow-squishy"
   ],
-  "Science Museum Shop": [],
+  "Science Museum Shop": [
+   "needoh-nice-ice-baby"
+  ],
   "Scribbler": [
    "nee-doh-snow-crunch-stress-ball-rt6245",
    "needoh-candy-swirl-nice-cube",
@@ -454,13 +457,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998873,
+ "full_scan_slot": 998874,
  "last_checked": {
-  "Austins": 1797972984.7869322,
-  "Hobbycraft": 1797972984.7864578,
-  "John Lewis": 1797972984.7864397,
-  "Toytown": 1797972984.7841365,
-  "Urban Outfitters": 1797972984.7857795
+  "Austins": 1797973477.1219473,
+  "Hobbycraft": 1797973477.1216464,
+  "John Lewis": 1797973477.1216366,
+  "Toytown": 1797973477.0186079,
+  "Urban Outfitters": 1797973477.0200827
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -7192,6 +7195,16 @@
    "price": "£3.99",
    "title": "Teenie Singles Nice Ice Baby Needoh",
    "url": "https://roskai.com/products/teenie-singles-nice-ice-baby-needoh-assorted-colours"
+  },
+  "Science Museum Shop|needoh-nice-ice-baby": {
+   "available": true,
+   "checkout": "https://shop.sciencemuseum.org.uk/cart/55310193918336:1",
+   "options": {
+    "55310193918336": "NA / NA"
+   },
+   "price": "£4.00",
+   "title": "NeeDoh Nice Ice Baby Cube",
+   "url": "https://shop.sciencemuseum.org.uk/products/needoh-nice-ice-baby"
   },
   "Science Museum Shop|needoh-niceberg": {
    "available": false,
