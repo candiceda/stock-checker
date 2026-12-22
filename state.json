@@ -670,6 +670,9 @@
   "Fidget Fables|needoh-nice-cube-candy-swirl": {
    "55549570482516": 1797862975.2210562
   },
+  "Fidget Fables|needoh-nice-sicle": {
+   "55549566353748": 1797947610.121859
+  },
   "Fidget Fables|needoh-peace-o-cake": {
    "55549016473940": 1797418862.7183015
   },
@@ -2726,8 +2729,7 @@
    "checkout": "https://fidgetfables.com/cart/55549566288212:1",
    "options": {
     "55549566288212": "Orange",
-    "55549566320980": "Purple",
-    "55549566353748": "Tri-Colour"
+    "55549566320980": "Purple"
    },
    "price": "£10.00",
    "title": "NeeDoh Nice-Sicle",
