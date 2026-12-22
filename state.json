@@ -573,6 +573,7 @@
   "Scribbler|teenie-needoh-fuzz-ball": 1797522147.1008122,
   "Teddy's Trove|schylling-gum-ball-squeeze-ball": 1797857403.208439,
   "The Dyslexia Shop|needoh": 1797851753.5998323,
+  "The Dyslexia Shop|needoh-color-change-cube": 1797953893.2728832,
   "The Dyslexia Shop|needoh-gumdrop": 1797527633.903166,
   "The Fidget Works|needoh-dream-drop": 1797701648.3859105,
   "The Fidget Works|needoh-glitter-glow-nice-cube": 1797862680.7402704,
@@ -959,6 +960,7 @@
    "68241248092475": 1797459523.3104224
   },
   "Roskai|sensory-fidgets-bundle-including-1-random-needoh": {
+   "68106524623163": 1797953893.273236,
    "68106524655931": 1797866136.9945288,
    "68106524721467": 1797799218.6220932,
    "68197371740475": 1797235503.675586,
@@ -993,6 +995,9 @@
   },
   "The Dyslexia Shop|needoh": {
    "45314322366713": 1797851753.5998323
+  },
+  "The Dyslexia Shop|needoh-color-change-cube": {
+   "57014101967230": 1797953893.2728832
   },
   "The Dyslexia Shop|needoh-gumdrop": {
    "45314258665721": 1797527633.903166
@@ -7106,7 +7111,6 @@
    "available": true,
    "checkout": "https://roskai.com/cart/68106524688699:1",
    "options": {
-    "68106524623163": "5 piece bundle girls (ice cream sundae orange)",
     "68106524688699": "5 piece bundle boys (peace o cake)",
     "68106529767739": "5 piece bundle boys (ice cream sundae orange)",
     "68106529800507": "5 piece bundle boys (ice cream sundae blue)"
@@ -7780,11 +7784,8 @@
    "url": "https://www.thedyslexiashop.co.uk/products/needoh-candy-swirl-nice-cube"
   },
   "The Dyslexia Shop|needoh-color-change-cube": {
-   "available": true,
-   "checkout": "https://www.thedyslexiashop.co.uk/cart/57014101967230:1",
-   "options": {
-    "57014101967230": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£7.99",
    "title": "NeeDoh Color Change Cube",
    "url": "https://www.thedyslexiashop.co.uk/products/needoh-color-change-cube"
