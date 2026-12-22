@@ -458,11 +458,11 @@
  },
  "full_scan_slot": 998858,
  "last_checked": {
-  "Austins": 1797944531.5105307,
-  "Hobbycraft": 1797944531.5103164,
-  "John Lewis": 1797944531.510309,
-  "Toytown": 1797944531.5090084,
-  "Urban Outfitters": 1797944531.510014
+  "Austins": 1797945039.9285505,
+  "Hobbycraft": 1797945039.92821,
+  "John Lewis": 1797945039.9281917,
+  "Toytown": 1797945039.9263217,
+  "Urban Outfitters": 1797945039.9276357
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -7186,7 +7186,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£7.82",
+   "price": "£7.81",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -7214,14 +7214,14 @@
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£10.43",
+   "price": "£10.42",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£11.73",
+   "price": "£11.72",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
@@ -7235,7 +7235,7 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.56",
+   "price": "£19.55",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
@@ -7249,7 +7249,7 @@
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£10.43",
+   "price": "£10.42",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
@@ -9035,5 +9035,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1797943830.8475819
+ "saved_at": 1797945039.9285643
 }
