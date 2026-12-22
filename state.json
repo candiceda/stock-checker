@@ -10,6 +10,7 @@
   "stock|Cloud Nine Boutique|needoh sploot splat super solid squish fidget toy": 1797781768.495805,
   "stock|Cloud Nine Boutique|needoh teenie fuzzball velvet squeeze groovy squishy fidget toy 3 pack": 1797782740.007018,
   "stock|Cloud Nine Boutique|teenie needoh nice ice baby inc 1 cube (colour choosen at random)": 1797778548.8178766,
+  "stock|Fidget Fables|needoh knittens": 1797946343.670398,
   "stock|Fidget Fables|needoh nice cube candy swirl": 1797862698.1769712,
   "stock|Funhouse Toys|needoh nice berg swirl fidget toy squish": 1797799218.6229403,
   "stock|Funhouse Toys|needoh sploot splat - 3 pack": 1797785863.1826026,
@@ -2631,8 +2632,12 @@
    "url": "https://fidgetfables.com/products/needoh-jelly-squish"
   },
   "Fidget Fables|needoh-knittens": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://fidgetfables.com/cart/57049682084180:1",
+   "options": {
+    "55549201088852": "Pink",
+    "57049682084180": "Green"
+   },
    "price": "£11.00",
    "title": "NeeDoh Knittens",
    "url": "https://fidgetfables.com/products/needoh-knittens"
