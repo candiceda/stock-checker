@@ -42,7 +42,7 @@
   "stock|The Kid Collective|needoh fuzz ball wonder waves": 1797851404.2053185,
   "stock|The Kid Collective|needoh gumdrop": 1797935509.9754834,
   "stock|The Kid Collective|needoh hot shots teenie multi-pack": 1797935510.2484295,
-  "stock|The Kid Collective|needoh jelly squish": 1797935510.3902113,
+  "stock|The Kid Collective|needoh jelly squish": 1797936327.7501154,
   "stock|The Kid Collective|needoh mello mallo": 1797935510.137538,
   "stock|The Kid Collective|needoh nice-sicle": 1797850924.6991289,
   "stock|The Kid Collective|needoh niceberg glitter & glow": 1797935510.5166135,
@@ -460,11 +460,11 @@
  },
  "full_scan_slot": 998853,
  "last_checked": {
-  "Austins": 1797935860.939776,
-  "Hobbycraft": 1797935860.939585,
-  "John Lewis": 1797935860.9395795,
-  "Toytown": 1797935860.938403,
-  "Urban Outfitters": 1797935860.9393268
+  "Austins": 1797936328.0268126,
+  "Hobbycraft": 1797936328.0266423,
+  "John Lewis": 1797936328.026635,
+  "Toytown": 1797936327.9064677,
+  "Urban Outfitters": 1797936328.026367
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -585,7 +585,6 @@
   "The Kid Collective|needoh-cool-cats-teenie-multi-pack": 1797511293.371133,
   "The Kid Collective|needoh-fuzz-ball-wonder-waves": 1797851623.1752548,
   "The Kid Collective|needoh-hot-shots-teenie-multi-pack": 1797935860.9380658,
-  "The Kid Collective|needoh-jelly-squish": 1797936107.503877,
   "The Kid Collective|needoh-mello-mallo": 1797936107.5038707,
   "The Kid Collective|needoh-nice-icle": 1797851144.5237982,
   "The Kid Collective|needoh-niceberg-glitter-glow": 1797936107.5038788,
@@ -745,7 +744,7 @@
    "52568052138312": 1797775860.4761631
   },
   "Giftology|stress-ball-nice-icle-ice-lolly-individual-multi-needoh": {
-   "53922536685896": 1797871056.552133
+   "53922536718664": 1797936327.9065738
   },
   "Giftology|stress-ball-sploot-splat-fidget-toy-individual-blob-like-extensions-assorted-colours": {
    "51901361652040": 1797713002.498255
@@ -1027,9 +1026,6 @@
   },
   "The Kid Collective|needoh-hot-shots-teenie-multi-pack": {
    "56853137686863": 1797935860.9380658
-  },
-  "The Kid Collective|needoh-jelly-squish": {
-   "56853220688207": 1797936107.503877
   },
   "The Kid Collective|needoh-mello-mallo": {
    "55094170845519": 1797936107.5038707
@@ -3444,9 +3440,9 @@
   },
   "Giftology|stress-ball-nice-icle-ice-lolly-individual-multi-needoh": {
    "available": true,
-   "checkout": "https://giftology-uk.com/cart/53922536718664:1",
+   "checkout": "https://giftology-uk.com/cart/53922536685896:1",
    "options": {
-    "53922536718664": "Purple"
+    "53922536685896": "Green"
    },
    "price": "£21.00",
    "title": "Stress Ball: Nice-icle Ice Lolly Individual - Multi - Needoh",
@@ -8258,8 +8254,11 @@
    "url": "https://thekidcollective.co.uk/products/needoh-hot-shots-teenie-multi-pack"
   },
   "The Kid Collective|needoh-jelly-squish": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thekidcollective.co.uk/cart/56853220688207:1",
+   "options": {
+    "56853220688207": "Default Title"
+   },
    "price": "£6.95",
    "title": "NeeDoh Jelly Squish",
    "url": "https://thekidcollective.co.uk/products/needoh-jelly-squish"
