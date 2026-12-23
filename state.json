@@ -9,6 +9,7 @@
   "stock|Fidget Fables|needoh nice cube candy swirl": 1797862698.1769712,
   "stock|Fidget Fables|needoh nice-sicle": 1797947592.4224877,
   "stock|Funhouse Toys|1 x needoh nice cream cone squishy fidget toy - one colour picked at random": 1797980124.389994,
+  "stock|Funhouse Toys|needoh jelly squish - pink, blue or purple not for christmas delivery": 1798032826.3616102,
   "stock|Funhouse Toys|needoh nice-sicle squish - one picked at random (colours vary)": 1798022276.9017231,
   "stock|Funhouse Toys|needoh nice-sicle squish - one picked at random (colours vary) not for christmas delivery": 1798031374.4209406,
   "stock|Funhouse Toys|needoh swirl cube - set of 4": 1797869953.3121383,
@@ -455,7 +456,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998906,
+ "full_scan_slot": 998907,
  "last_checked": {
   "Austins": 1798032662.69774,
   "Hobbycraft": 1798032662.6975281,
@@ -2892,10 +2893,13 @@
    "url": "https://funhousetoys.co.uk/products/needoh-donut-colour-picked-at-random"
   },
   "Funhouse Toys|needoh-jelly-squish-pink-blue-or-purple": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funhousetoys.co.uk/cart/58533302567257:1",
+   "options": {
+    "58533302567257": "Pink"
+   },
    "price": "£8.99",
-   "title": "Needoh Jelly Squish - Pink, Blue or Purple",
+   "title": "Needoh Jelly Squish - Pink, Blue or Purple NOT FOR CHRISTMAS DELIVERY",
    "url": "https://funhousetoys.co.uk/products/needoh-jelly-squish-pink-blue-or-purple"
   },
   "Funhouse Toys|needoh-mello-mallo-classic-groovy-soft-pastel-marshmellow-squishy": {
