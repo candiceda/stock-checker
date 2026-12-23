@@ -3,9 +3,12 @@
   "listing|Bigjigs Toys|needoh teenie sparkle hearts - damaged box": 1798045641.630914,
   "listing|Bigjigs Toys|niceberg needoh - damaged box": 1798050920.4405153,
   "listing|Bigjigs Toys|retail nice cube needoh - damaged box": 1798050273.6496124,
+  "listing|Chocoloons|needoh peace o' cake squishy": 1798065788.3089225,
   "stock|Bigjigs Toys|needoh nice cream squishy fidget toy for kids": 1797928194.7408738,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1798023222.7428586,
   "stock|Bigjigs Toys|needoh nice-sicle squishy fidget toy for kids": 1798014911.7263644,
+  "stock|Chocoloons|needoh nice cream cone": 1798065788.3408606,
+  "stock|Chocoloons|needoh nice-icle squishy": 1798065788.251605,
   "stock|Chocoloons|needoh sploot splat squishy fidget toy - 2 pack": 1798065329.9390562,
   "stock|Chocoloons|needoh teenie nice ice baby 3 pack": 1798028849.782393,
   "stock|Fidget Fables|needoh knittens": 1797946570.287697,
@@ -1914,6 +1917,33 @@
    "price": "£16.00",
    "title": "NeeDoh Niceberg Swirl Assortment",
    "url": "https://chocoloonstoys.com/products/needoh-nice-berg-swirl-giant-marbled-fidget-cube"
+  },
+  "Chocoloons|needoh-nice-cream-cone": {
+   "available": true,
+   "checkout": "https://chocoloonstoys.com/cart/60965070176640:1",
+   "options": {
+    "60965070176640": "Default Title"
+   },
+   "price": "£9.00",
+   "title": "NeeDoh Nice Cream Cone",
+   "url": "https://chocoloonstoys.com/products/needoh-nice-cream-cone"
+  },
+  "Chocoloons|needoh-nice-icle-squishy": {
+   "available": true,
+   "checkout": "https://chocoloonstoys.com/cart/60965083840896:1",
+   "options": {
+    "60965083840896": "Default Title"
+   },
+   "price": "£8.00",
+   "title": "NeeDoh Nice-icle Squishy",
+   "url": "https://chocoloonstoys.com/products/needoh-nice-icle-squishy"
+  },
+  "Chocoloons|needoh-peace-o-cake-squishy": {
+   "available": false,
+   "options": {},
+   "price": "£9.00",
+   "title": "NeeDoh Peace O' Cake Squishy",
+   "url": "https://chocoloonstoys.com/products/needoh-peace-o-cake-squishy"
   },
   "Chocoloons|needoh-snow-ball-crunch": {
    "available": false,
