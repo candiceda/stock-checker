@@ -504,6 +504,7 @@
   "Funky Fidgets|colour-change-needoh-1": 1797271299.8400183,
   "Funky Fidgets|needoh-cake": 1798043990.1986618,
   "Funky Fidgets|needoh-cool-cats-4pack": 1797447750.1762626,
+  "Funky Fidgets|needoh-fuzz-ball-wonder-waves": 1798053601.6393964,
   "Funky Fidgets|needoh-mello-mallo-colour-changing": 1797159731.6910553,
   "Funky Fidgets|needoh-nice-cube": 1797703693.6299388,
   "Funky Fidgets|needoh-nice-cube-glitter-glow": 1797159951.623594,
@@ -727,6 +728,9 @@
   },
   "Funky Fidgets|needoh-cool-cats-4pack": {
    "56110184300923": 1797447750.1762626
+  },
+  "Funky Fidgets|needoh-fuzz-ball-wonder-waves": {
+   "55591471153531": 1798053601.6393964
   },
   "Funky Fidgets|needoh-mello-mallo-colour-changing": {
    "55592061665659": 1797159731.6910553
@@ -3160,11 +3164,8 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-dream-drop"
   },
   "Funky Fidgets|needoh-fuzz-ball-wonder-waves": {
-   "available": true,
-   "checkout": "https://funkyfidgetsshop.co.uk/cart/55591471153531:1",
-   "options": {
-    "55591471153531": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£11.00",
    "title": "NeeDoh Fuzz Ball - Wonder Waves (random colour)",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-fuzz-ball-wonder-waves"
