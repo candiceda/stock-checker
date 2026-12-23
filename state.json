@@ -447,11 +447,11 @@
  },
  "full_scan_slot": 998912,
  "last_checked": {
-  "Austins": 1798041817.6260092,
-  "Hobbycraft": 1798041817.6256673,
-  "John Lewis": 1798041817.6256566,
-  "Toytown": 1798041817.6239626,
-  "Urban Outfitters": 1798041817.6251688
+  "Austins": 1798042280.0885007,
+  "Hobbycraft": 1798042280.0882468,
+  "John Lewis": 1798042280.088232,
+  "Toytown": 1798042280.0868316,
+  "Urban Outfitters": 1798042280.0878217
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -7236,7 +7236,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£11.21",
+   "price": "£11.20",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -7250,7 +7250,7 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£13.08",
+   "price": "£13.07",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
@@ -7264,7 +7264,7 @@
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£14.95",
+   "price": "£14.94",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
@@ -7285,21 +7285,21 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£28.05",
+   "price": "£28.04",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£13.08",
+   "price": "£13.07",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£14.95",
+   "price": "£14.94",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
