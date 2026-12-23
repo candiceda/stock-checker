@@ -35,7 +35,6 @@
   "stock|The Dyslexia Shop|needoh color change cube": 1797950504.4618247,
   "stock|The Dyslexia Shop|needoh jelly squish": 1797952439.0028157,
   "stock|The Dyslexia Shop|needoh teenie singles nice ice baby": 1797865162.3555593,
-  "stock|The Fidget Works|needoh glitter & glow nice cube": 1797862206.6021905,
   "stock|The Kid Collective|needoh gumdrop": 1797935509.9754834,
   "stock|The Kid Collective|needoh hot shots teenie multi-pack": 1797935510.2484295,
   "stock|The Kid Collective|needoh jelly squish": 1797936327.7501154,
@@ -456,11 +455,11 @@
  },
  "full_scan_slot": 998908,
  "last_checked": {
-  "Austins": 1798034597.3248098,
-  "Hobbycraft": 1798034597.3245296,
-  "John Lewis": 1798034597.3245187,
-  "Toytown": 1798034597.3230937,
-  "Urban Outfitters": 1798034597.3240955
+  "Austins": 1798035087.0372374,
+  "Hobbycraft": 1798035087.0369856,
+  "John Lewis": 1798035087.0369759,
+  "Toytown": 1798035087.0353937,
+  "Urban Outfitters": 1798035087.0364804
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -690,7 +689,8 @@
    "61053662986585": 1797437672.9484777
   },
   "Funhouse Toys|needoh-jelly-squish-pink-blue-or-purple": {
-   "58533302534489": 1798034597.3239586
+   "58533302534489": 1798034597.3239586,
+   "58533302567257": 1798035087.0363622
   },
   "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": {
    "61170979963225": 1797801475.415383,
@@ -2895,9 +2895,8 @@
   },
   "Funhouse Toys|needoh-jelly-squish-pink-blue-or-purple": {
    "available": true,
-   "checkout": "https://funhousetoys.co.uk/cart/58533302567257:1",
+   "checkout": "https://funhousetoys.co.uk/cart/58533302600025:1",
    "options": {
-    "58533302567257": "Pink",
     "58533302600025": "Blue"
    },
    "price": "£8.99",
