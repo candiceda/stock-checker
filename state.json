@@ -6,6 +6,7 @@
   "stock|Bigjigs Toys|needoh nice cream squishy fidget toy for kids": 1797928194.7408738,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1798023222.7428586,
   "stock|Bigjigs Toys|needoh nice-sicle squishy fidget toy for kids": 1798014911.7263644,
+  "stock|Chocoloons|needoh sploot splat squishy fidget toy - 2 pack": 1798065329.9390562,
   "stock|Chocoloons|needoh teenie nice ice baby 3 pack": 1798028849.782393,
   "stock|Fidget Fables|needoh knittens": 1797946570.287697,
   "stock|Fidget Fables|needoh nice-sicle": 1797947592.4224877,
@@ -472,7 +473,6 @@
   "Bigjigs Toys|nice-icle-needoh-synind": 1798016181.3725939,
   "Bigjigs Toys|swirl-teenie-needoh-multipack-symptswnd": 1797415424.1200254,
   "Chocoloons|needoh-nice-berg-swirl-giant-marbled-fidget-cube": 1797551732.8246112,
-  "Chocoloons|needoh-sploot-splat-squishy-fidget-toy": 1798037957.2647102,
   "Chocoloons|nice-cube-swirl-needoh": 1797076054.504146,
   "Cloud Nine Boutique|needoh-classic-groovy-squishy-fidget-toy": 1797666362.2313585,
   "Cloud Nine Boutique|needoh-dream-drop-raindrop-squishy-fidget-toy": 1797538258.1308167,
@@ -628,9 +628,6 @@
   },
   "Chocoloons|needoh-nice-berg-swirl-giant-marbled-fidget-cube": {
    "57506657501568": 1797551732.8246112
-  },
-  "Chocoloons|needoh-sploot-splat-squishy-fidget-toy": {
-   "57385136914816": 1798037957.2647102
   },
   "Chocoloons|nice-cube-swirl-needoh": {
    "56270510260608": 1797076054.504146
@@ -1926,8 +1923,11 @@
    "url": "https://chocoloonstoys.com/products/needoh-snow-ball-crunch"
   },
   "Chocoloons|needoh-sploot-splat-squishy-fidget-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://chocoloonstoys.com/cart/57385136914816:1",
+   "options": {
+    "57385136914816": "Default Title"
+   },
    "price": "£16.00",
    "title": "NeeDoh Sploot Splat Squishy Fidget Toy - 2 pack",
    "url": "https://chocoloonstoys.com/products/needoh-sploot-splat-squishy-fidget-toy"
