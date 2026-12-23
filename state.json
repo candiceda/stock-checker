@@ -31,7 +31,6 @@
   "stock|Science Museum Shop|needoh nice ice baby cube": 1797973477.0203793,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1798023330.6645067,
   "stock|The Dyslexia Shop|color changing needoh": 1797954850.8042574,
-  "stock|The Dyslexia Shop|needoh": 1797851623.1753252,
   "stock|The Dyslexia Shop|needoh color change cube": 1797950504.4618247,
   "stock|The Dyslexia Shop|needoh jelly squish": 1797952439.0028157,
   "stock|The Dyslexia Shop|needoh teenie singles nice ice baby": 1797865162.3555593,
@@ -455,11 +454,11 @@
  },
  "full_scan_slot": 998902,
  "last_checked": {
-  "Austins": 1798024071.1767995,
-  "Hobbycraft": 1798024071.1765716,
-  "John Lewis": 1798024071.176564,
-  "Toytown": 1798024071.174956,
-  "Urban Outfitters": 1798024071.1761575
+  "Austins": 1798024552.5952497,
+  "Hobbycraft": 1798024552.5949378,
+  "John Lewis": 1798024552.5949302,
+  "Toytown": 1798024552.5934937,
+  "Urban Outfitters": 1798024552.5945683
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
