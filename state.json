@@ -137,9 +137,9 @@
    "needoh-jelly-hops-damaged-box-x-rtsyjhnd26",
    "needoh-teenie-sparkle-hearts-damaged-box-x-rtsysphtnd26",
    "nice-cube-needoh-sold-individually-damaged-box",
+   "niceberg-needoh-damaged-box-x-rtsysncbnd",
    "super-needoh-fuzz-ball-damaged-box-x-rtsysfzbnd",
-   "teenie-needoh-fuzz-ball-damaged-box-x-rtsyfzbtnd",
-   "niceberg-needoh-damaged-box-x-rtsysncbnd"
+   "teenie-needoh-fuzz-ball-damaged-box-x-rtsyfzbtnd"
   ],
   "Chocoloons": [
    "scrunchems-marshmallow-squishy"
@@ -453,7 +453,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998917,
+ "full_scan_slot": 998918,
  "last_checked": {
   "Austins": 1798052322.5006206,
   "Hobbycraft": 1798052322.5003052,
