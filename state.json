@@ -191,7 +191,6 @@
   "Funky Fidgets": [
    "colour-change-needoh-1",
    "coming-soon-needoh-fuzzball-wild-cats",
-   "coming-soon-needoh-nice-sicle",
    "coming-soon-needoh-squeezza-pizza",
    "needoh-cake",
    "needoh-colour-change-cube",
@@ -296,7 +295,9 @@
    "speks-gump-christmas-tree"
   ],
   "Junior Edition": [],
-  "Learning Space": [],
+  "Learning Space": [
+   "snow-ball-crunch-stress-toy"
+  ],
   "Maple Gifts": [
    "bigjigs-fuzz-ball-needoh-copy",
    "bigjigs-toys-needoh-candy-swirl-nice-cube",
@@ -446,7 +447,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998912,
+ "full_scan_slot": 998913,
  "last_checked": {
   "Austins": 1798043204.8075755,
   "Hobbycraft": 1798043204.807274,
@@ -6367,7 +6368,7 @@
   "Learning Space|snow-ball-crunch-stress-toy": {
    "available": false,
    "options": {},
-   "price": "£7.78",
+   "price": "£4.99",
    "title": "NeeDoh Snow Ball Crunch Stress Toy",
    "url": "https://learningspace.co.uk/products/snow-ball-crunch-stress-toy"
   },
