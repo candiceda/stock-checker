@@ -15,7 +15,6 @@
   "stock|Funky Fidgets|needoh nice cream cone": 1797936877.9214976,
   "stock|Funky Fidgets|needoh nice cube swirl": 1798032044.480363,
   "stock|Funkytoystore|needoh nice ice baby (arrives after christmas) - random colour": 1797965776.0328164,
-  "stock|Funkytoystore|nice cube swirl needoh random colour": 1797865039.9865818,
   "stock|JKDIRECT|needoh super groovy glob - random colour": 1797934172.8309288,
   "stock|Jukupop|needoh colour change stress ball fidget sensory toy": 1797953312.1655397,
   "stock|Jukupop|needoh glow in the dark sensory fidget toy for stress relief": 1797872738.3443952,
@@ -451,11 +450,11 @@
  },
  "full_scan_slot": 998909,
  "last_checked": {
-  "Austins": 1798037461.5355258,
-  "Hobbycraft": 1798037461.5351932,
-  "John Lewis": 1798037461.5351663,
-  "Toytown": 1798037461.533202,
-  "Urban Outfitters": 1798037461.5345447
+  "Austins": 1798037957.2656446,
+  "Hobbycraft": 1798037957.2653642,
+  "John Lewis": 1798037957.265357,
+  "Toytown": 1798037957.263792,
+  "Urban Outfitters": 1798037957.26496
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -467,6 +466,7 @@
   "Bigjigs Toys|nice-icle-needoh-synind": 1798016181.3725939,
   "Bigjigs Toys|swirl-teenie-needoh-multipack-symptswnd": 1797415424.1200254,
   "Chocoloons|needoh-nice-berg-swirl-giant-marbled-fidget-cube": 1797551732.8246112,
+  "Chocoloons|needoh-sploot-splat-squishy-fidget-toy": 1798037957.2647102,
   "Chocoloons|nice-cube-swirl-needoh": 1797076054.504146,
   "Cloud Nine Boutique|needoh-classic-groovy-squishy-fidget-toy": 1797666362.2313585,
   "Cloud Nine Boutique|needoh-dream-drop-raindrop-squishy-fidget-toy": 1797538258.1308167,
@@ -616,6 +616,9 @@
   },
   "Chocoloons|needoh-nice-berg-swirl-giant-marbled-fidget-cube": {
    "57506657501568": 1797551732.8246112
+  },
+  "Chocoloons|needoh-sploot-splat-squishy-fidget-toy": {
+   "57385136914816": 1798037957.2647102
   },
   "Chocoloons|nice-cube-swirl-needoh": {
    "56270510260608": 1797076054.504146
@@ -1869,11 +1872,8 @@
    "url": "https://chocoloonstoys.com/products/needoh-snow-ball-crunch"
   },
   "Chocoloons|needoh-sploot-splat-squishy-fidget-toy": {
-   "available": true,
-   "checkout": "https://chocoloonstoys.com/cart/57385136914816:1",
-   "options": {
-    "57385136914816": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£16.00",
    "title": "NeeDoh Sploot Splat Squishy Fidget Toy - 2 pack",
    "url": "https://chocoloonstoys.com/products/needoh-sploot-splat-squishy-fidget-toy"
