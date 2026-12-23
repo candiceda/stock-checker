@@ -3,6 +3,7 @@
   "listing|The Dyslexia Shop|needoh nice-icle": 1797850615.9767392,
   "stock|Bigjigs Toys|needoh nice cream squishy fidget toy for kids": 1797928194.7408738,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1797929326.9228382,
+  "stock|Bigjigs Toys|needoh nice-sicle squishy fidget toy for kids": 1798014911.7263644,
   "stock|Bigjigs Toys|needoh polar glow penguin super-solid squishy toy, kids' christmas fidget toys": 1797857436.547005,
   "stock|Chocoloons|needoh sploot splat squishy fidget toy - 3 pack": 1797861346.0948656,
   "stock|Fidget Fables|needoh knittens": 1797946570.287697,
@@ -1762,8 +1763,11 @@
    "url": "https://www.bigjigstoys.co.uk/products/nice-ice-baby-teenie-needoh-multi-pack-symptncbnd"
   },
   "Bigjigs Toys|nice-icle-needoh-synind": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.bigjigstoys.co.uk/cart/56995721445749:1",
+   "options": {
+    "56995721445749": "Default Title"
+   },
    "price": "£6.99",
    "title": "NeeDoh Nice-sicle Squishy Fidget Toy for Kids",
    "url": "https://www.bigjigstoys.co.uk/products/nice-icle-needoh-synind"
