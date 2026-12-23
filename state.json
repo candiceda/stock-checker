@@ -8,6 +8,7 @@
   "stock|Fidget Fables|needoh knittens": 1797946570.287697,
   "stock|Fidget Fables|needoh nice-sicle": 1797947592.4224877,
   "stock|Funhouse Toys|1 x needoh nice cream cone squishy fidget toy - one colour picked at random": 1797980124.389994,
+  "stock|Funhouse Toys|needoh glitter and glow nice berg - choice of 3 colours": 1798049467.734226,
   "stock|Funhouse Toys|needoh jelly squish - pink, blue or purple not for christmas delivery": 1798034356.2124145,
   "stock|Funhouse Toys|needoh nice-sicle squish - one picked at random (colours vary)": 1798022276.9017231,
   "stock|Funhouse Toys|needoh nice-sicle squish - one picked at random (colours vary) not for christmas delivery": 1798031374.4209406,
@@ -188,7 +189,8 @@
    "needoh-teenie-needoh-fuzz-ball-3-pack",
    "needoh-teenie-single-nice-ice-baby-mini-cube-one-supplied",
    "scrunchems-marshmallow-foam-squishy",
-   "super-needoh-fuzzball"
+   "super-needoh-fuzzball",
+   "needoh-glitter-and-glow-nice-berg-choice-of-3-colours"
   ],
   "Funky Fidgets": [
    "colour-change-needoh-1",
@@ -449,11 +451,11 @@
  },
  "full_scan_slot": 998916,
  "last_checked": {
-  "Austins": 1798048980.2926202,
-  "Hobbycraft": 1798048980.2922955,
-  "John Lewis": 1798048980.2922826,
-  "Toytown": 1798048980.2906425,
-  "Urban Outfitters": 1798048980.2917485
+  "Austins": 1798049468.1074536,
+  "Hobbycraft": 1798049468.1072016,
+  "John Lewis": 1798049468.1071875,
+  "Toytown": 1798049467.7333996,
+  "Urban Outfitters": 1798049468.1067288
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -2900,6 +2902,18 @@
    "price": "£7.99",
    "title": "Needoh Donut - Colour Picked at Random",
    "url": "https://funhousetoys.co.uk/products/needoh-donut-colour-picked-at-random"
+  },
+  "Funhouse Toys|needoh-glitter-and-glow-nice-berg-choice-of-3-colours": {
+   "available": true,
+   "checkout": "https://funhousetoys.co.uk/cart/61330676679001:1",
+   "options": {
+    "61330676679001": "Pink",
+    "61330676711769": "Blue",
+    "61330676744537": "Purple"
+   },
+   "price": "£15.99",
+   "title": "NeeDoh Glitter and Glow Nice Berg - Choice of 3 Colours",
+   "url": "https://funhousetoys.co.uk/products/needoh-glitter-and-glow-nice-berg-choice-of-3-colours"
   },
   "Funhouse Toys|needoh-jelly-squish-pink-blue-or-purple": {
    "available": false,
