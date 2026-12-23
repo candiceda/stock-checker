@@ -5,6 +5,7 @@
   "stock|Bigjigs Toys|needoh nice-sicle squishy fidget toy for kids": 1798014911.7263644,
   "stock|Bigjigs Toys|needoh polar glow penguin super-solid squishy toy, kids' christmas fidget toys": 1797857436.547005,
   "stock|Chocoloons|needoh sploot splat squishy fidget toy - 3 pack": 1797861346.0948656,
+  "stock|Chocoloons|needoh teenie nice ice baby 3 pack": 1798028849.782393,
   "stock|Fidget Fables|needoh knittens": 1797946570.287697,
   "stock|Fidget Fables|needoh nice cube candy swirl": 1797862698.1769712,
   "stock|Fidget Fables|needoh nice-sicle": 1797947592.4224877,
@@ -454,11 +455,11 @@
  },
  "full_scan_slot": 998904,
  "last_checked": {
-  "Austins": 1798028387.3116689,
-  "Hobbycraft": 1798028387.311387,
-  "John Lewis": 1798028387.3113542,
-  "Toytown": 1798028387.3096125,
-  "Urban Outfitters": 1798028387.3108366
+  "Austins": 1798028849.916674,
+  "Hobbycraft": 1798028849.9164836,
+  "John Lewis": 1798028849.9164762,
+  "Toytown": 1798028849.7812665,
+  "Urban Outfitters": 1798028849.9159837
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -1882,6 +1883,16 @@
    "price": "£16.00",
    "title": "NeeDoh Sploot Splat Squishy Fidget Toy - 2 pack",
    "url": "https://chocoloonstoys.com/products/needoh-sploot-splat-squishy-fidget-toy"
+  },
+  "Chocoloons|needoh-teenie-singles-assortment": {
+   "available": true,
+   "checkout": "https://chocoloonstoys.com/cart/56757367996800:1",
+   "options": {
+    "56757367996800": "Default Title"
+   },
+   "price": "£12.00",
+   "title": "Needoh Teenie Nice Ice Baby 3 Pack",
+   "url": "https://chocoloonstoys.com/products/needoh-teenie-singles-assortment"
   },
   "Chocoloons|nice-cube-swirl-needoh": {
    "available": false,
