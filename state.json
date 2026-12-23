@@ -696,7 +696,8 @@
    "61330676744537": 1798049594.7284098
   },
   "Funhouse Toys|needoh-jelly-squish-pink-blue-or-purple": {
-   "58533302534489": 1798034597.3239586
+   "58533302534489": 1798034597.3239586,
+   "58533302600025": 1798049721.4208884
   },
   "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": {
    "61170979963225": 1797801475.415383,
@@ -2917,8 +2918,7 @@
    "available": true,
    "checkout": "https://funhousetoys.co.uk/cart/58533302567257:1",
    "options": {
-    "58533302567257": "Pink",
-    "58533302600025": "Blue"
+    "58533302567257": "Pink"
    },
    "price": "£8.99",
    "title": "Needoh Jelly Squish - Pink, Blue or Purple NOT FOR CHRISTMAS DELIVERY",
@@ -3043,7 +3043,7 @@
     "61247842943321": "Blue",
     "61247842976089": "Purple"
    },
-   "price": "£3.99",
+   "price": "£3.25",
    "title": "NeeDoh Teenie Single Nice Ice Baby Mini Cube - (One Supplied)",
    "url": "https://funhousetoys.co.uk/products/needoh-teenie-single-nice-ice-baby-mini-cube-one-supplied"
   },
