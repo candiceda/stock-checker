@@ -43,6 +43,7 @@
   "stock|The Kid Collective|needoh niceberg glitter & glow": 1797935510.5166135,
   "stock|Toy Barnhaus|needoh - nice ice cube baby (random colour) 2 per customer - orders over 2 will be cancelled!": 1797941306.0219133,
   "stock|Toys4you|needoh nice berg swirl giant marbled fidget cube (random colour supplied)": 1798027925.9499261,
+  "stock|Toys4you|needoh nice ice baby fidget cube": 1798029367.8914382,
   "stock|Toys4you|scrunchems squishy marshmallow": 1797972283.6360462
  },
  "baselined": [
@@ -455,11 +456,11 @@
  },
  "full_scan_slot": 998905,
  "last_checked": {
-  "Austins": 1798028849.916674,
-  "Hobbycraft": 1798028849.9164836,
-  "John Lewis": 1798028849.9164762,
-  "Toytown": 1798028849.7812665,
-  "Urban Outfitters": 1798028849.9159837
+  "Austins": 1798029368.006257,
+  "Hobbycraft": 1798029368.005977,
+  "John Lewis": 1798029368.0059664,
+  "Toytown": 1798029367.8899956,
+  "Urban Outfitters": 1798029368.0055254
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -592,8 +593,7 @@
   "The Kid Collective|needoh-niceberg-glitter-glow": 1797936107.5038788,
   "The Kid Collective|needoh-teenie-nice-ice-baby": 1797852733.8966143,
   "Toys4you|needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy": 1797729730.928571,
-  "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": 1796989816.053669,
-  "Toys4you|schylling-needoh-nice-ice-baby-sensory-squeeze-toy": 1797796227.0895572
+  "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": 1796989816.053669
  },
  "opt_gone": {
   "Ali's Sensory Boxes|peace-o-cake": {
@@ -1068,9 +1068,6 @@
   },
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": {
    "53233716134218": 1796989816.053669
-  },
-  "Toys4you|schylling-needoh-nice-ice-baby-sensory-squeeze-toy": {
-   "50292059799882": 1797796227.0895572
   }
  },
  "products": {
@@ -8963,7 +8960,7 @@
    "options": {
     "61238324134218": "Default Title"
    },
-   "price": "£51.00",
+   "price": "£43.00",
    "title": "NeeDoh Nice Berg Swirl Giant Marbled Fidget Cube (Random Colour Supplied)",
    "url": "https://www.toys4you.co.uk/products/needoh-nice-berg-swirl-giant-marbled-fidget-cube"
   },
@@ -8982,8 +8979,11 @@
    "url": "https://www.toys4you.co.uk/products/schylling-needoh-gumdrop-squishy-fidget-toy"
   },
   "Toys4you|schylling-needoh-nice-ice-baby-sensory-squeeze-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.toys4you.co.uk/cart/50292059799882:1",
+   "options": {
+    "50292059799882": "Default Title"
+   },
    "price": "£12.00",
    "title": "Needoh Nice Ice Baby Fidget Cube",
    "url": "https://www.toys4you.co.uk/products/schylling-needoh-nice-ice-baby-sensory-squeeze-toy"
