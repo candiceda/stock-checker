@@ -5,7 +5,6 @@
   "stock|Bigjigs Toys|needoh nice-sicle squishy fidget toy for kids": 1798014911.7263644,
   "stock|Chocoloons|needoh teenie nice ice baby 3 pack": 1798028849.782393,
   "stock|Fidget Fables|needoh knittens": 1797946570.287697,
-  "stock|Fidget Fables|needoh nice cube candy swirl": 1797862698.1769712,
   "stock|Fidget Fables|needoh nice-sicle": 1797947592.4224877,
   "stock|Funhouse Toys|1 x needoh nice cream cone squishy fidget toy - one colour picked at random": 1797980124.389994,
   "stock|Funhouse Toys|needoh jelly squish - pink, blue or purple not for christmas delivery": 1798034356.2124145,
@@ -455,11 +454,11 @@
  },
  "full_scan_slot": 998908,
  "last_checked": {
-  "Austins": 1798035087.0372374,
-  "Hobbycraft": 1798035087.0369856,
-  "John Lewis": 1798035087.0369759,
-  "Toytown": 1798035087.0353937,
-  "Urban Outfitters": 1798035087.0364804
+  "Austins": 1798035560.0873976,
+  "Hobbycraft": 1798035560.087147,
+  "John Lewis": 1798035560.087138,
+  "Toytown": 1798035560.085823,
+  "Urban Outfitters": 1798035560.086769
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
