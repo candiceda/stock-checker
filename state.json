@@ -453,7 +453,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998905,
+ "full_scan_slot": 998906,
  "last_checked": {
   "Austins": 1798030752.4947941,
   "Hobbycraft": 1798030752.4943705,
@@ -758,7 +758,8 @@
    "52568052138312": 1797775860.4761631
   },
   "Giftology|stress-ball-nice-icle-ice-lolly-individual-multi-needoh": {
-   "53922536653128": 1798029949.6045318
+   "53922536653128": 1798029949.6045318,
+   "53922536685896": 1798030911.1030676
   },
   "Giftology|stress-ball-sploot-splat-fidget-toy-individual-blob-like-extensions-assorted-colours": {
    "51901361652040": 1797713002.498255
@@ -3483,9 +3484,8 @@
   },
   "Giftology|stress-ball-nice-icle-ice-lolly-individual-multi-needoh": {
    "available": true,
-   "checkout": "https://giftology-uk.com/cart/53922536685896:1",
+   "checkout": "https://giftology-uk.com/cart/53922536718664:1",
    "options": {
-    "53922536685896": "Green",
     "53922536718664": "Purple"
    },
    "price": "£21.00",
