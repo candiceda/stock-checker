@@ -11,6 +11,7 @@
   "stock|Funhouse Toys|needoh nice-sicle squish - one picked at random (colours vary)": 1798022276.9017231,
   "stock|Funhouse Toys|needoh nice-sicle squish - one picked at random (colours vary) not for christmas delivery": 1798031374.4209406,
   "stock|Funhouse Toys|needoh teenie single nice ice baby mini cube - (one supplied)": 1797977519.7016325,
+  "stock|Funky Fidgets|needoh dream drop": 1798043222.7900832,
   "stock|Funky Fidgets|needoh fuzz ball - wonder waves (random colour)": 1798042298.1711574,
   "stock|Funky Fidgets|needoh nice cream cone": 1797936877.9214976,
   "stock|Funky Fidgets|needoh nice cube swirl": 1798032044.480363,
@@ -493,7 +494,6 @@
   "Funky Fidgets|colour-change-needoh-1": 1797271299.8400183,
   "Funky Fidgets|needoh-cake": 1797447750.176254,
   "Funky Fidgets|needoh-cool-cats-4pack": 1797447750.1762626,
-  "Funky Fidgets|needoh-dream-drop": 1797257828.7384126,
   "Funky Fidgets|needoh-fuzz-ball-wonder-waves": 1798042450.827313,
   "Funky Fidgets|needoh-mello-mallo-colour-changing": 1797159731.6910553,
   "Funky Fidgets|needoh-nice-cube": 1797703693.6299388,
@@ -713,9 +713,6 @@
   },
   "Funky Fidgets|needoh-cool-cats-4pack": {
    "56110184300923": 1797447750.1762626
-  },
-  "Funky Fidgets|needoh-dream-drop": {
-   "53480641954171": 1797257828.7384126
   },
   "Funky Fidgets|needoh-fuzz-ball-wonder-waves": {
    "55591471153531": 1798042450.827313
@@ -3113,8 +3110,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-cool-cats-4pack"
   },
   "Funky Fidgets|needoh-dream-drop": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/53480641954171:1",
+   "options": {
+    "53480641954171": "Default Title"
+   },
    "price": "£15.00",
    "title": "NeeDoh Dream Drop",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-dream-drop"
