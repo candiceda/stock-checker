@@ -15,6 +15,7 @@
   "stock|Funky Fidgets|needoh fuzz ball - wonder waves (random colour)": 1798042298.1711574,
   "stock|Funky Fidgets|needoh nice cream cone": 1797936877.9214976,
   "stock|Funky Fidgets|needoh nice cube swirl": 1798032044.480363,
+  "stock|Funky Fidgets|needoh peace o’cake": 1798043928.5184054,
   "stock|Funkytoystore|needoh nice ice baby (arrives after christmas) - random colour": 1797965776.0328164,
   "stock|JKDIRECT|needoh super groovy glob - random colour": 1797934172.8309288,
   "stock|Jukupop|needoh colour change stress ball fidget sensory toy": 1797953312.1655397,
@@ -493,7 +494,6 @@
   "Funhouse Toys|needoh-nice-cream-squishy-fidget-toy-one-colour-picked-at-random": 1797980251.0890803,
   "Funhouse Toys|needoh-sploot-splat-3-pack": 1797786825.0502017,
   "Funky Fidgets|colour-change-needoh-1": 1797271299.8400183,
-  "Funky Fidgets|needoh-cake": 1797447750.176254,
   "Funky Fidgets|needoh-cool-cats-4pack": 1797447750.1762626,
   "Funky Fidgets|needoh-fuzz-ball-wonder-waves": 1798042450.827313,
   "Funky Fidgets|needoh-mello-mallo-colour-changing": 1797159731.6910553,
@@ -708,9 +708,6 @@
   },
   "Funky Fidgets|colour-change-needoh-1": {
    "46160482599145": 1797271299.8400183
-  },
-  "Funky Fidgets|needoh-cake": {
-   "56633767002491": 1797447750.176254
   },
   "Funky Fidgets|needoh-cool-cats-4pack": {
    "56110184300923": 1797447750.1762626
@@ -3083,8 +3080,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/halloween-bundle"
   },
   "Funky Fidgets|needoh-cake": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/56633767002491:1",
+   "options": {
+    "56633767002491": "Default Title"
+   },
    "price": "£11.00",
    "title": "NeeDoh Peace O’cake",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-cake"
