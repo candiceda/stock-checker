@@ -456,11 +456,11 @@
  },
  "full_scan_slot": 998921,
  "last_checked": {
-  "Austins": 1798058490.1434581,
-  "Hobbycraft": 1798058490.143247,
-  "John Lewis": 1798058490.1432383,
-  "Toytown": 1798058490.141655,
-  "Urban Outfitters": 1798058490.1428502
+  "Austins": 1798058946.5531816,
+  "Hobbycraft": 1798058946.552838,
+  "John Lewis": 1798058946.5528271,
+  "Toytown": 1798058946.5511444,
+  "Urban Outfitters": 1798058946.5523543
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -596,6 +596,7 @@
   "The Kid Collective|needoh-nice-icle": 1797851144.5237982,
   "The Kid Collective|needoh-niceberg-glitter-glow": 1797936107.5038788,
   "The Kid Collective|needoh-teenie-nice-ice-baby": 1797852733.8966143,
+  "Toys4you|needoh-fidget-toy-bundle-pack-of-5-sensory-stress-toys-perfect-christmas-gift-for-kids": 1798058946.5520508,
   "Toys4you|needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy": 1797729730.928571,
   "Toys4you|schylling-needoh-gumdrop-squishy-fidget-toy": 1796989816.053669
  },
@@ -1087,6 +1088,9 @@
   },
   "The Kid Collective|needoh-teenie-nice-ice-baby": {
    "55094170321231": 1797852733.8966143
+  },
+  "Toys4you|needoh-fidget-toy-bundle-pack-of-5-sensory-stress-toys-perfect-christmas-gift-for-kids": {
+   "65236285948234": 1798058946.5520508
   },
   "Toys4you|needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy": {
    "65109694382410": 1797729730.928571
@@ -9005,11 +9009,8 @@
    "url": "https://www.toys4you.co.uk/products/needoh-2026-squishmas-knittens-stress-ball-1-random-color"
   },
   "Toys4you|needoh-fidget-toy-bundle-pack-of-5-sensory-stress-toys-perfect-christmas-gift-for-kids": {
-   "available": true,
-   "checkout": "https://www.toys4you.co.uk/cart/65236285948234:1",
-   "options": {
-    "65236285948234": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£101.00",
    "title": "NeeDoh Fidget Toy Bundle – Pack of 5 Sensory Stress Toys | Perfect Christmas Gift for Kids",
    "url": "https://www.toys4you.co.uk/products/needoh-fidget-toy-bundle-pack-of-5-sensory-stress-toys-perfect-christmas-gift-for-kids"
