@@ -30,6 +30,7 @@
   "stock|Jukupop|teenie needoh pack of 3 squishy fidget sensory balls for stress relief": 1797954403.3651032,
   "stock|Roskai|teenie singles nice ice baby needoh": 1797967323.9470465,
   "stock|Science Museum Shop|needoh nice ice baby cube": 1797973477.0203793,
+  "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1798023330.6645067,
   "stock|The Dyslexia Shop|color changing needoh": 1797954850.8042574,
   "stock|The Dyslexia Shop|needoh": 1797851623.1753252,
   "stock|The Dyslexia Shop|needoh color change cube": 1797950504.4618247,
@@ -575,7 +576,6 @@
   "Scribbler|needoh-nice-cube-swirl-rt9817": 1797529782.8269658,
   "Scribbler|sploot-splat-needoh": 1796983943.6203384,
   "Scribbler|teenie-needoh-fuzz-ball": 1797522147.1008122,
-  "Teddy's Trove|schylling-gum-ball-squeeze-ball": 1797857403.208439,
   "The Dyslexia Shop|needoh": 1797851753.5998323,
   "The Dyslexia Shop|needoh-color-change-cube": 1797953893.2728832,
   "The Dyslexia Shop|needoh-gumdrop": 1797527633.903166,
@@ -1012,9 +1012,6 @@
   },
   "TDMM Family|needoh-nice-cube": {
    "57953141358936": 1797505639.9773486
-  },
-  "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
-   "51111778386184": 1797857403.208439
   },
   "The Dyslexia Shop|needoh": {
    "45314322366713": 1797851753.5998323
@@ -7687,8 +7684,11 @@
    "url": "https://teddystrove.co.uk/products/schylling-glow-in-the-dark-nee-doh"
   },
   "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://teddystrove.co.uk/cart/51111778386184:1",
+   "options": {
+    "51111778386184": "Default Title"
+   },
    "price": "£9.99",
    "title": "Schylling Gum Ball Nee Doh Squeeze Ball",
    "url": "https://teddystrove.co.uk/products/schylling-gum-ball-squeeze-ball"
