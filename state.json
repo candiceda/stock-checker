@@ -514,6 +514,7 @@
   "Funky Fidgets|needoh-hotshot-4pack": 1798053636.7270498,
   "Funky Fidgets|needoh-mello-mallo-colour-changing": 1798105799.512335,
   "Funky Fidgets|needoh-nice-cube": 1797703693.6299388,
+  "Funky Fidgets|needoh-nice-cube-glitter-glow": 1798109744.9237723,
   "Funky Fidgets|needoh-nice-sicle": 1798054931.9705849,
   "Funky Fidgets|needoh-tiny-fuzz": 1798109443.9465613,
   "Funkytoystore|needoh-color-change": 1797766395.5741963,
@@ -751,6 +752,9 @@
   },
   "Funky Fidgets|needoh-nice-cube": {
    "44893236363497": 1797703693.6299388
+  },
+  "Funky Fidgets|needoh-nice-cube-glitter-glow": {
+   "55671534092667": 1798109744.9237723
   },
   "Funky Fidgets|needoh-nice-sicle": {
    "56642696053115": 1798054931.9705849
@@ -3278,11 +3282,8 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cube-baby"
   },
   "Funky Fidgets|needoh-nice-cube-glitter-glow": {
-   "available": true,
-   "checkout": "https://funkyfidgetsshop.co.uk/cart/55671534092667:1",
-   "options": {
-    "55671534092667": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£11.00",
    "title": "NeeDoh Nice Cube Glitter & Glow",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cube-glitter-glow"
