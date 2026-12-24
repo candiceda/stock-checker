@@ -764,6 +764,9 @@
   "Funky Fidgets|needoh-nice-sicle": {
    "56642696053115": 1798054931.9705849
   },
+  "Funky Fidgets|needoh-tiny-fuzz": {
+   "56240483205499": 1798141943.0518126
+  },
   "Funkytoystore|needoh-color-change": {
    "68653101777227": 1797766395.5741963,
    "68653101809995": 1797766395.5741963
@@ -3337,9 +3340,8 @@
   },
   "Funky Fidgets|needoh-tiny-fuzz": {
    "available": true,
-   "checkout": "https://funkyfidgetsshop.co.uk/cart/56240483205499:1",
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/56240483238267:1",
    "options": {
-    "56240483205499": "3 pack",
     "56240483238267": "4 pack"
    },
    "price": "£11.00",
