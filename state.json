@@ -33,6 +33,7 @@
   "stock|JKDIRECT|needoh cloud pleaser": 1798133543.486695,
   "stock|JKDIRECT|needoh hot shots teenie 4 pack": 1798108017.5345533,
   "stock|JKDIRECT|needoh nice lump of coal - us exclusive": 1798133386.2662497,
+  "stock|JKDIRECT|needoh sensory sampler - us exclusive": 1798133766.3809943,
   "stock|JKDIRECT|needoh wow flake - us exclusive": 1798133543.6672113,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798108840.608004,
   "stock|Jukupop|needoh nice ice baby teenie squishy nice cube 3.5cm - sensory squishy fidget toy for stress relief": 1797970867.9982874,
@@ -298,7 +299,8 @@
    "speks-gump-tree",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh"
+   "world-s-smallest-needoh",
+   "needoh-sensory-sampler-us-exclusive"
   ],
   "Jadlam Toys": [
    "needoh-teenie-nice-ice-baby-cube-bundle"
@@ -461,11 +463,11 @@
  },
  "full_scan_slot": 998963,
  "last_checked": {
-  "Austins": 1798133261.5276263,
-  "Hobbycraft": 1798133261.527319,
-  "John Lewis": 1798133261.5273118,
-  "Toytown": 1798133261.5261147,
-  "Urban Outfitters": 1798133261.5270267
+  "Austins": 1798133766.4990795,
+  "Hobbycraft": 1798133766.4988163,
+  "John Lewis": 1798133766.4988046,
+  "Toytown": 1798133766.3794386,
+  "Urban Outfitters": 1798133766.3806717
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -5416,6 +5418,16 @@
    "price": "£42.00",
    "title": "NeeDoh Purple Nice Cube Bundle - 7 Items Included",
    "url": "https://jkdirectstore.com/products/needoh-purple-nice-cube-bundle-7-items-included"
+  },
+  "JKDIRECT|needoh-sensory-sampler-us-exclusive": {
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56621500793159:1",
+   "options": {
+    "56621500793159": "Default Title"
+   },
+   "price": "£105.00",
+   "title": "NeeDoh Sensory Sampler - US Exclusive",
+   "url": "https://jkdirectstore.com/products/needoh-sensory-sampler-us-exclusive"
   },
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": {
    "available": false,
