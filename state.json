@@ -29,7 +29,7 @@
   "stock|Funky Fidgets|needoh nice cube swirl": 1798107518.3070703,
   "stock|Funky Fidgets|needoh nice-sicle": 1798053566.2385302,
   "stock|Funky Fidgets|needoh peace o’cake": 1798043928.5184054,
-  "stock|Funky Fidgets|needoh teenie fuzz ball": 1798109392.133361,
+  "stock|Funky Fidgets|needoh teenie fuzz ball": 1798116980.0206764,
   "stock|Funkytoystore|needoh nice ice baby (arrives after christmas) - random colour": 1797965776.0328164,
   "stock|JKDIRECT|needoh hot shots teenie 4 pack": 1798108017.5345533,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798108840.608004,
@@ -515,7 +515,6 @@
   "Funky Fidgets|needoh-nice-cube": 1797703693.6299388,
   "Funky Fidgets|needoh-nice-cube-glitter-glow": 1798109744.9237723,
   "Funky Fidgets|needoh-nice-sicle": 1798054931.9705849,
-  "Funky Fidgets|needoh-tiny-fuzz": 1798109443.9465613,
   "Funkytoystore|needoh-color-change": 1797766395.5741963,
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": 1797074615.4305253,
   "Funkytoystore|needoh-nice-berg-blue": 1797358931.3091714,
@@ -759,7 +758,6 @@
    "56642696053115": 1798054931.9705849
   },
   "Funky Fidgets|needoh-tiny-fuzz": {
-   "56240483205499": 1797275219.9223514,
    "56240483238267": 1798109443.9465613
   },
   "Funkytoystore|needoh-color-change": {
@@ -3343,8 +3341,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-teenie-swirls"
   },
   "Funky Fidgets|needoh-tiny-fuzz": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/56240483205499:1",
+   "options": {
+    "56240483205499": "3 pack"
+   },
    "price": "£11.00",
    "title": "NeeDoh Teenie Fuzz Ball",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-tiny-fuzz"
