@@ -460,11 +460,11 @@
  },
  "full_scan_slot": 998930,
  "last_checked": {
-  "Austins": 1798074087.4405015,
-  "Hobbycraft": 1798074087.4403133,
-  "John Lewis": 1798074087.4403076,
-  "Toytown": 1798074087.4389493,
-  "Urban Outfitters": 1798074087.4399564
+  "Austins": 1798074588.3188179,
+  "Hobbycraft": 1798074588.3185902,
+  "John Lewis": 1798074588.3185818,
+  "Toytown": 1798074588.3173606,
+  "Urban Outfitters": 1798074588.3182256
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -4922,7 +4922,7 @@
   "JKDIRECT|needoh-blue-bundle-5-items-included": {
    "available": false,
    "options": {},
-   "price": "£39.00",
+   "price": "£40.00",
    "title": "NeeDoh Blue Bundle - 5 Items Included",
    "url": "https://jkdirectstore.com/products/needoh-blue-bundle-5-items-included"
   },
@@ -4936,7 +4936,7 @@
   "JKDIRECT|needoh-blue-nice-ice-baby-bundle-5-items-included": {
    "available": false,
    "options": {},
-   "price": "£39.00",
+   "price": "£40.00",
    "title": "NeeDoh Blue Nice Ice Baby Bundle - 5 Items Included",
    "url": "https://jkdirectstore.com/products/needoh-blue-nice-ice-baby-bundle-5-items-included"
   },
@@ -5047,7 +5047,7 @@
   "JKDIRECT|needoh-donut-random-colours": {
    "available": false,
    "options": {},
-   "price": "£39.00",
+   "price": "£40.00",
    "title": "NeeDoh Donut - Random Colours",
    "url": "https://jkdirectstore.com/products/needoh-donut-random-colours"
   },
@@ -5141,7 +5141,7 @@
   "JKDIRECT|needoh-groovy-fruit": {
    "available": false,
    "options": {},
-   "price": "£39.00",
+   "price": "£40.00",
    "title": "NeeDoh Groovy Fruit",
    "url": "https://jkdirectstore.com/products/needoh-groovy-fruit"
   },
@@ -5337,21 +5337,21 @@
   "JKDIRECT|needoh-pink-bundle-5-items-included": {
    "available": false,
    "options": {},
-   "price": "£39.00",
+   "price": "£40.00",
    "title": "NeeDoh Pink Bundle - 5 Items Included",
    "url": "https://jkdirectstore.com/products/needoh-pink-bundle-5-items-included"
   },
   "JKDIRECT|needoh-pink-bundle-5-items-included-1": {
    "available": false,
    "options": {},
-   "price": "£39.00",
+   "price": "£40.00",
    "title": "NeeDoh Pink Bundle - 5 Items Included",
    "url": "https://jkdirectstore.com/products/needoh-pink-bundle-5-items-included-1"
   },
   "JKDIRECT|needoh-pink-colour-change-bundle-5-items-included": {
    "available": false,
    "options": {},
-   "price": "£39.00",
+   "price": "£40.00",
    "title": "NeeDoh Pink Colour Change Bundle - 5 Items Included",
    "url": "https://jkdirectstore.com/products/needoh-pink-colour-change-bundle-5-items-included"
   },
@@ -5365,14 +5365,14 @@
   "JKDIRECT|needoh-polar-glow-penguin": {
    "available": false,
    "options": {},
-   "price": "£39.00",
+   "price": "£40.00",
    "title": "NeeDoh Polar Glow Penguin",
    "url": "https://jkdirectstore.com/products/needoh-polar-glow-penguin"
   },
   "JKDIRECT|needoh-purple-funky-pup-bundle-4-items-included": {
    "available": false,
    "options": {},
-   "price": "£39.00",
+   "price": "£40.00",
    "title": "NeeDoh Purple Funky Pup Bundle - 4 Items Included",
    "url": "https://jkdirectstore.com/products/needoh-purple-funky-pup-bundle-4-items-included"
   },
@@ -5400,7 +5400,7 @@
   "JKDIRECT|needoh-squisher-the-reindoh-bundle-w-sticker-pack-blue": {
    "available": false,
    "options": {},
-   "price": "£39.00",
+   "price": "£40.00",
    "title": "NeeDoh Squisher the Reindoh w/ Sticker Pack",
    "url": "https://jkdirectstore.com/products/needoh-squisher-the-reindoh-bundle-w-sticker-pack-blue"
   },
@@ -5421,7 +5421,7 @@
   "JKDIRECT|needoh-sugar-skull-cats": {
    "available": false,
    "options": {},
-   "price": "£39.00",
+   "price": "£40.00",
    "title": "NeeDoh Sugar Skull Cats",
    "url": "https://jkdirectstore.com/products/needoh-sugar-skull-cats"
   },
@@ -5549,7 +5549,7 @@
    "options": {
     "55838882627911": "Default Title"
    },
-   "price": "£39.00",
+   "price": "£40.00",
    "title": "NeeDoh Teenie Groovy Glob Bundle - 6 Items Included",
    "url": "https://jkdirectstore.com/products/needoh-teenie-groovy-glob-bundle-6-items-included"
   },
@@ -5604,7 +5604,7 @@
    "options": {
     "56365035520327": "Default Title"
    },
-   "price": "£39.00",
+   "price": "£40.00",
    "title": "RARE MYSTERY NEEDOH! - COAL, GINGERBREAD MAN + MORE",
    "url": "https://jkdirectstore.com/products/rare-mystery-needoh-coal-glitter-glow-berg-more"
   },
@@ -7390,7 +7390,7 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.49",
+   "price": "£19.50",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
@@ -9202,5 +9202,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1798073264.4877346
+ "saved_at": 1798074588.3188295
 }
