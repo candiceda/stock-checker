@@ -476,6 +476,7 @@
   "Chocoloons|needoh-sploot-splat-squishy-fidget-toy": 1798145035.154513,
   "Chocoloons|nice-cube-swirl-needoh": 1797076054.504146,
   "Cloud Nine Boutique|needoh-classic-groovy-squishy-fidget-toy": 1797666362.2313585,
+  "Cloud Nine Boutique|needoh-cool-cats-teenie-4-pack-squishy-fidget-toy": 1798150133.792099,
   "Cloud Nine Boutique|needoh-dream-drop-raindrop-squishy-fidget-toy": 1797538258.1308167,
   "Cloud Nine Boutique|needoh-fuzzball-wonder-waves-velvet-squeeze-squishy-fidget-toy": 1797640919.646405,
   "Cloud Nine Boutique|needoh-mello-mallo-marshmallow-groovy-squishy-fidget-toy": 1797640198.616035,
@@ -642,6 +643,9 @@
   },
   "Cloud Nine Boutique|needoh-classic-groovy-squishy-fidget-toy": {
    "54693722718541": 1797666362.2313585
+  },
+  "Cloud Nine Boutique|needoh-cool-cats-teenie-4-pack-squishy-fidget-toy": {
+   "68563164135757": 1798150133.792099
   },
   "Cloud Nine Boutique|needoh-dream-drop-raindrop-squishy-fidget-toy": {
    "54693716853069": 1797538258.1308167
@@ -2109,12 +2113,9 @@
    "url": "https://cloudnineboutique.net/products/needoh-color-changing-classic-groovy-squishy-fidget-toy"
   },
   "Cloud Nine Boutique|needoh-cool-cats-teenie-4-pack-squishy-fidget-toy": {
-   "available": true,
-   "checkout": "https://cloudnineboutique.net/cart/68563164135757:1",
-   "options": {
-    "68563164135757": "Default Title"
-   },
-   "price": "£15.00",
+   "available": false,
+   "options": {},
+   "price": "£9.00",
    "title": "NeeDoh Cool Cats Teenie 4 Pack Squishy Fidget Toy",
    "url": "https://cloudnineboutique.net/products/needoh-cool-cats-teenie-4-pack-squishy-fidget-toy"
   },
@@ -7440,7 +7441,7 @@
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£10.43",
+   "price": "£10.42",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
@@ -7475,7 +7476,7 @@
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£10.43",
+   "price": "£10.42",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
