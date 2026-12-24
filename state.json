@@ -23,7 +23,7 @@
   "stock|Funky Fidgets|needoh dream drop": 1798053566.4789732,
   "stock|Funky Fidgets|needoh fuzz ball - wonder waves (random colour)": 1798053566.705309,
   "stock|Funky Fidgets|needoh hotshot 4pack": 1798053566.584592,
-  "stock|Funky Fidgets|needoh mello mallo - colour changing": 1798105359.790992,
+  "stock|Funky Fidgets|needoh mello mallo - colour changing": 1798112496.2969885,
   "stock|Funky Fidgets|needoh nice cube glitter & glow": 1798109410.20634,
   "stock|Funky Fidgets|needoh nice cube swirl": 1798107518.3070703,
   "stock|Funky Fidgets|needoh nice-sicle": 1798053566.2385302,
@@ -511,7 +511,6 @@
   "Funky Fidgets|needoh-dream-drop": 1798060383.5034716,
   "Funky Fidgets|needoh-fuzz-ball-wonder-waves": 1798053601.6393964,
   "Funky Fidgets|needoh-hotshot-4pack": 1798053636.7270498,
-  "Funky Fidgets|needoh-mello-mallo-colour-changing": 1798105799.512335,
   "Funky Fidgets|needoh-nice-cube": 1797703693.6299388,
   "Funky Fidgets|needoh-nice-cube-glitter-glow": 1798109744.9237723,
   "Funky Fidgets|needoh-nice-sicle": 1798054931.9705849,
@@ -742,9 +741,6 @@
   },
   "Funky Fidgets|needoh-hotshot-4pack": {
    "56110185939323": 1798053636.7270498
-  },
-  "Funky Fidgets|needoh-mello-mallo-colour-changing": {
-   "55592061665659": 1798105799.512335
   },
   "Funky Fidgets|needoh-nice-cube": {
    "44893236363497": 1797703693.6299388
@@ -3247,8 +3243,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-hotshot-4pack"
   },
   "Funky Fidgets|needoh-mello-mallo-colour-changing": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/55592061665659:1",
+   "options": {
+    "55592061665659": "Default Title"
+   },
    "price": "£11.00",
    "title": "NeeDoh Mello Mallo - Colour changing",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-mello-mallo-colour-changing"
