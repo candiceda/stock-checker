@@ -454,11 +454,11 @@
  },
  "full_scan_slot": 998974,
  "last_checked": {
-  "Austins": 1798153264.8936365,
-  "Hobbycraft": 1798153264.8933227,
-  "John Lewis": 1798153264.8933103,
-  "Toytown": 1798153264.8918157,
-  "Urban Outfitters": 1798153264.8928363
+  "Austins": 1798153759.681018,
+  "Hobbycraft": 1798153759.6808472,
+  "John Lewis": 1798153759.680841,
+  "Toytown": 1798153759.6795568,
+  "Urban Outfitters": 1798153759.680558
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -7410,7 +7410,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£7.82",
+   "price": "£7.81",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -7459,7 +7459,7 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.56",
+   "price": "£19.55",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
