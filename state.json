@@ -1,5 +1,6 @@
 {
  "announced": {
+  "listing|Bigjigs Toys|needoh advent calendar - damaged box": 1798078092.5630217,
   "listing|Bigjigs Toys|needoh teenie sparkle hearts - damaged box": 1798045641.630914,
   "listing|Bigjigs Toys|niceberg needoh - damaged box": 1798050920.4405153,
   "listing|Bigjigs Toys|retail nice cube needoh - damaged box": 1798050273.6496124,
@@ -144,7 +145,8 @@
    "nice-cube-needoh-sold-individually-damaged-box",
    "niceberg-needoh-damaged-box-x-rtsysncbnd",
    "super-needoh-fuzz-ball-damaged-box-x-rtsysfzbnd",
-   "teenie-needoh-fuzz-ball-damaged-box-x-rtsyfzbtnd"
+   "teenie-needoh-fuzz-ball-damaged-box-x-rtsyfzbtnd",
+   "needoh-advent-calendar-damaged-box-x-rtsysqmac26"
   ],
   "Chocoloons": [
    "scrunchems-marshmallow-squishy"
@@ -1508,6 +1510,13 @@
    "price": "£3.49",
    "title": "NeeDoh Classic Groovy Glob Original Sensory Toy Stress Ball",
    "url": "https://www.bigjigstoys.co.uk/products/needoh"
+  },
+  "Bigjigs Toys|needoh-advent-calendar-damaged-box-x-rtsysqmac26": {
+   "available": false,
+   "options": {},
+   "price": "£20.99",
+   "title": "NeeDoh Advent Calendar - Damaged Box",
+   "url": "https://www.bigjigstoys.co.uk/products/needoh-advent-calendar-damaged-box-x-rtsysqmac26"
   },
   "Bigjigs Toys|needoh-advent-calendar-sysqmac26": {
    "available": false,
