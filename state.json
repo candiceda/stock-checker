@@ -6,7 +6,7 @@
   "listing|Bigjigs Toys|niceberg needoh - damaged box": 1798050920.4405153,
   "listing|Bigjigs Toys|retail nice cube needoh - damaged box": 1798050273.6496124,
   "listing|Chocoloons|needoh peace o' cake squishy": 1798065788.3089225,
-  "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1798023222.7428586,
+  "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1798112478.3621378,
   "stock|Bigjigs Toys|needoh nice-sicle squishy fidget toy for kids": 1798014911.7263644,
   "stock|Chocoloons|needoh nice cream cone": 1798065788.3408606,
   "stock|Chocoloons|needoh nice-icle squishy": 1798065788.251605,
@@ -471,7 +471,6 @@
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
-  "Bigjigs Toys|needoh-nice-cube-swirl": 1798023273.4904928,
   "Bigjigs Toys|needoh-polar-glow-penguins-sysqmpnd26": 1797857470.2066424,
   "Bigjigs Toys|needoh-squisher-the-reindoh-sysqmsrnd26": 1797520574.2227435,
   "Bigjigs Toys|nice-cream-cone-needoh-synccnd": 1797928871.0231931,
@@ -612,9 +611,6 @@
   },
   "Bigjigs Toys|needoh-nice-cube": {
    "44312078090543": 1797002506.5086248
-  },
-  "Bigjigs Toys|needoh-nice-cube-swirl": {
-   "54970522599797": 1798023273.4904928
   },
   "Bigjigs Toys|needoh-polar-glow-penguins-sysqmpnd26": {
    "57186598453621": 1797857470.2066424
@@ -1694,8 +1690,11 @@
    "url": "https://www.bigjigstoys.co.uk/products/needoh-nice-cube-glow-in-the-dark"
   },
   "Bigjigs Toys|needoh-nice-cube-swirl": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.bigjigstoys.co.uk/cart/54970522599797:1",
+   "options": {
+    "54970522599797": "Default Title"
+   },
    "price": "£6.99",
    "title": "NeeDoh Nice Cube Swirl Super Solid Squish Stress Relieving Fidget Toy",
    "url": "https://www.bigjigstoys.co.uk/products/needoh-nice-cube-swirl"
