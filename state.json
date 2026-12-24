@@ -31,6 +31,7 @@
   "stock|Funky Fidgets|teenie needoh singles (assorted)": 1798117234.8585298,
   "stock|Funkytoystore|needoh nice ice baby (arrives after christmas) - random colour": 1797965776.0328164,
   "stock|JKDIRECT|needoh hot shots teenie 4 pack": 1798108017.5345533,
+  "stock|JKDIRECT|needoh nice lump of coal - us exclusive": 1798133386.2662497,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798108840.608004,
   "stock|Jukupop|needoh nice ice baby teenie squishy nice cube 3.5cm - sensory squishy fidget toy for stress relief": 1797970867.9982874,
   "stock|Jukupop|needoh® nice-sicle": 1797970867.6659968,
@@ -531,7 +532,6 @@
   "JKDIRECT|needoh-nice-cube-blue": 1797779047.9898224,
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
   "JKDIRECT|needoh-nice-ice-baby-4-pack": 1797552074.1735651,
-  "JKDIRECT|needoh-nice-lump-of-coal-us-exclusive": 1797604528.3184006,
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": 1797275922.5305865,
   "JKDIRECT|needoh-squisher-the-reindoh-bundle-w-sticker-pack-blue": 1797628497.6251087,
   "JKDIRECT|needoh-stack-pack-pink-us-exclusive": 1797609671.2803245,
@@ -847,9 +847,6 @@
   },
   "JKDIRECT|needoh-nice-ice-baby-4-pack": {
    "55652007575879": 1797552074.1735651
-  },
-  "JKDIRECT|needoh-nice-lump-of-coal-us-exclusive": {
-   "56323608084807": 1797604528.3184006
   },
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": {
    "55392445497671": 1797275922.5305865
@@ -5339,8 +5336,11 @@
    "url": "https://jkdirectstore.com/products/needoh-nice-ice-baby-pink-bundle-4-items"
   },
   "JKDIRECT|needoh-nice-lump-of-coal-us-exclusive": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56323608084807:1",
+   "options": {
+    "56323608084807": "Default Title"
+   },
    "price": "£66.00",
    "title": "NeeDoh Nice Lump Of Coal - US Exclusive",
    "url": "https://jkdirectstore.com/products/needoh-nice-lump-of-coal-us-exclusive"
