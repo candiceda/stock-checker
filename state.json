@@ -578,6 +578,7 @@
   "Scribbler|needoh-nice-cube-swirl-rt9817": 1797529782.8269658,
   "Scribbler|sploot-splat-needoh": 1796983943.6203384,
   "Scribbler|teenie-needoh-fuzz-ball": 1797522147.1008122,
+  "The Dyslexia Shop|color-changing-needoh": 1798147265.5513148,
   "The Dyslexia Shop|needoh": 1797851753.5998323,
   "The Dyslexia Shop|needoh-color-change-cube": 1797953893.2728832,
   "The Dyslexia Shop|needoh-gumdrop": 1797527633.903166,
@@ -1039,6 +1040,9 @@
   },
   "TDMM Family|needoh-nice-cube": {
    "57953141358936": 1797505639.9773486
+  },
+  "The Dyslexia Shop|color-changing-needoh": {
+   "57024578716030": 1798147265.5513148
   },
   "The Dyslexia Shop|needoh": {
    "45314322366713": 1797851753.5998323
@@ -7877,11 +7881,8 @@
    "url": "https://teddystrove.co.uk/products/schylling-swirl-nee-doh"
   },
   "The Dyslexia Shop|color-changing-needoh": {
-   "available": true,
-   "checkout": "https://www.thedyslexiashop.co.uk/cart/57024578716030:1",
-   "options": {
-    "57024578716030": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£7.99",
    "title": "Color Changing Needoh",
    "url": "https://www.thedyslexiashop.co.uk/products/color-changing-needoh"
