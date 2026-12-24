@@ -462,13 +462,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998939,
+ "full_scan_slot": 998940,
  "last_checked": {
-  "Austins": 1798091684.482275,
-  "Hobbycraft": 1798091684.4818678,
-  "John Lewis": 1798091684.4818513,
-  "Toytown": 1798091684.4801059,
-  "Urban Outfitters": 1798091684.4812107
+  "Austins": 1798092204.0037408,
+  "Hobbycraft": 1798092204.0034711,
+  "John Lewis": 1798092204.0034652,
+  "Toytown": 1798092204.0024683,
+  "Urban Outfitters": 1798092204.0031855
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -3005,7 +3005,7 @@
    "available": false,
    "options": {},
    "price": "£8.99",
-   "title": "Needoh Jelly Squish - Pink, Blue or Purple NOT FOR CHRISTMAS DELIVERY",
+   "title": "Needoh Jelly Squish - Pink, Blue or Purple",
    "url": "https://funhousetoys.co.uk/products/needoh-jelly-squish-pink-blue-or-purple"
   },
   "Funhouse Toys|needoh-mello-mallo-classic-groovy-soft-pastel-marshmellow-squishy": {
@@ -3064,7 +3064,7 @@
     "58719802098009": "Default Title"
    },
    "price": "£8.99",
-   "title": "NeeDoh Nice-Sicle Squish - ONE PICKED AT RANDOM (Colours vary) NOT FOR  CHRISTMAS DELIVERY",
+   "title": "NeeDoh Nice-Sicle Squish - ONE PICKED AT RANDOM (Colours vary)",
    "url": "https://funhousetoys.co.uk/products/needoh-nice-sicle"
   },
   "Funhouse Toys|needoh-niceberg-jumbo-squishy": {
@@ -3092,7 +3092,7 @@
    "available": false,
    "options": {},
    "price": "£7.99",
-   "title": "Coming Soon... Needoh Peace O' Cake - NEW FOR 2026",
+   "title": "NeeDoh Peace O' Cake",
    "url": "https://funhousetoys.co.uk/products/needoh-piece-o-cake-new-for-2026-launching-august"
   },
   "Funhouse Toys|needoh-sploot-splat-3-pack": {
