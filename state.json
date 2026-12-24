@@ -458,13 +458,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998930,
+ "full_scan_slot": 998931,
  "last_checked": {
-  "Austins": 1798075528.4208763,
-  "Hobbycraft": 1798075528.420617,
-  "John Lewis": 1798075528.4206011,
-  "Toytown": 1798075528.419154,
-  "Urban Outfitters": 1798075528.420168
+  "Austins": 1798076012.573058,
+  "Hobbycraft": 1798076012.5728147,
+  "John Lewis": 1798076012.5727994,
+  "Toytown": 1798076012.5715706,
+  "Urban Outfitters": 1798076012.5723724
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -1645,7 +1645,7 @@
   "Bigjigs Toys|needoh-jelly-hops-damaged-box-x-rtsyjhnd26": {
    "available": false,
    "options": {},
-   "price": "£6.29",
+   "price": "£4.89",
    "title": "Needoh Jelly Hops - Damaged Box",
    "url": "https://www.bigjigstoys.co.uk/products/needoh-jelly-hops-damaged-box-x-rtsyjhnd26"
   },
