@@ -41,11 +41,7 @@
   "stock|The Dyslexia Shop|color changing needoh": 1797954850.8042574,
   "stock|The Dyslexia Shop|needoh color change cube": 1797950504.4618247,
   "stock|The Dyslexia Shop|needoh jelly squish": 1797952439.0028157,
-  "stock|The Kid Collective|needoh gumdrop": 1797935509.9754834,
-  "stock|The Kid Collective|needoh hot shots teenie multi-pack": 1797935510.2484295,
   "stock|The Kid Collective|needoh jelly squish": 1797936327.7501154,
-  "stock|The Kid Collective|needoh mello mallo": 1797935510.137538,
-  "stock|The Kid Collective|needoh niceberg glitter & glow": 1797935510.5166135,
   "stock|Toy Barnhaus|needoh - nice ice cube baby (random colour) 2 per customer - orders over 2 will be cancelled!": 1797941306.0219133,
   "stock|Toys4you|needoh nice berg swirl giant marbled fidget cube (random colour supplied)": 1798027925.9499261,
   "stock|Toys4you|needoh nice ice baby fidget cube": 1798029367.8914382,
@@ -256,6 +252,7 @@
    "needoh-gum-drop",
    "needoh-gummy-bear",
    "needoh-hot-shots-football-rare-discontinued",
+   "needoh-hot-shots-teenie-4-pack",
    "needoh-knittens",
    "needoh-mellow-mallow",
    "needoh-nice-berg",
@@ -303,8 +300,7 @@
    "speks-gump-tree",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh",
-   "needoh-hot-shots-teenie-4-pack"
+   "world-s-smallest-needoh"
   ],
   "Jadlam Toys": [
    "needoh-teenie-nice-ice-baby-cube-bundle"
@@ -463,13 +459,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998948,
+ "full_scan_slot": 998949,
  "last_checked": {
-  "Austins": 1798107896.819221,
-  "Hobbycraft": 1798107896.8189726,
-  "John Lewis": 1798107896.8189638,
-  "Toytown": 1798107896.8174512,
-  "Urban Outfitters": 1798107896.8186026
+  "Austins": 1798108380.2648287,
+  "Hobbycraft": 1798108380.264378,
+  "John Lewis": 1798108380.2643468,
+  "Toytown": 1798108380.2627096,
+  "Urban Outfitters": 1798108380.2639327
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
