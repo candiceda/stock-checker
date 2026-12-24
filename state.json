@@ -30,6 +30,7 @@
   "stock|Funky Fidgets|needoh nice-sicle": 1798053566.2385302,
   "stock|Funky Fidgets|needoh peace o’cake": 1798043928.5184054,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1798116980.0206764,
+  "stock|Funky Fidgets|teenie needoh singles (assorted)": 1798117234.8585298,
   "stock|Funkytoystore|needoh nice ice baby (arrives after christmas) - random colour": 1797965776.0328164,
   "stock|JKDIRECT|needoh hot shots teenie 4 pack": 1798108017.5345533,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798108840.608004,
@@ -223,7 +224,8 @@
    "needoh-squisher-the-reindoh",
    "needoh-super-fuzz",
    "needoh-teenie-swirls",
-   "needoh-tiny-fuzz"
+   "needoh-tiny-fuzz",
+   "teeny-needoh-singles"
   ],
   "Funkytoystore": [],
   "Giftology": [],
@@ -3356,6 +3358,16 @@
    "price": "£7.00",
    "title": "Scrunchems Squishy Marshmallow",
    "url": "https://funkyfidgetsshop.co.uk/products/scrunchems-squishy-marshmallow"
+  },
+  "Funky Fidgets|teeny-needoh-singles": {
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/55118883291515:1",
+   "options": {
+    "55118883291515": "Default Title"
+   },
+   "price": "£6.00",
+   "title": "Teenie NeeDoh singles (assorted)",
+   "url": "https://funkyfidgetsshop.co.uk/products/teeny-needoh-singles"
   },
   "Funkytoystore|needoh-2026-advent-calendar": {
    "available": false,
