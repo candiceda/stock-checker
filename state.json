@@ -30,8 +30,10 @@
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1798116980.0206764,
   "stock|Funky Fidgets|teenie needoh singles (assorted)": 1798117234.8585298,
   "stock|Funkytoystore|needoh nice ice baby (arrives after christmas) - random colour": 1797965776.0328164,
+  "stock|JKDIRECT|needoh cloud pleaser": 1798133543.486695,
   "stock|JKDIRECT|needoh hot shots teenie 4 pack": 1798108017.5345533,
   "stock|JKDIRECT|needoh nice lump of coal - us exclusive": 1798133386.2662497,
+  "stock|JKDIRECT|needoh wow flake - us exclusive": 1798133543.6672113,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798108840.608004,
   "stock|Jukupop|needoh nice ice baby teenie squishy nice cube 3.5cm - sensory squishy fidget toy for stress relief": 1797970867.9982874,
   "stock|Jukupop|needoh® nice-sicle": 1797970867.6659968,
@@ -232,6 +234,7 @@
    "needoh-blue-nice-ice-baby-bundle-5-items-included",
    "needoh-candy-swirl-bundle",
    "needoh-clip-it-blue",
+   "needoh-cloud-pleaser",
    "needoh-color-change",
    "needoh-color-change-4-pack",
    "needoh-colour-change-cube-random-colour",
@@ -456,7 +459,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 998962,
+ "full_scan_slot": 998963,
  "last_checked": {
   "Austins": 1798133261.5276263,
   "Hobbycraft": 1798133261.527319,
@@ -4995,9 +4998,12 @@
    "url": "https://jkdirectstore.com/products/needoh-clip-it-blue"
   },
   "JKDIRECT|needoh-cloud-pleaser": {
-   "available": false,
-   "options": {},
-   "price": "£39.00",
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55435989549383:1",
+   "options": {
+    "55435989549383": "Default Title"
+   },
+   "price": "£40.00",
    "title": "NeeDoh Cloud Pleaser",
    "url": "https://jkdirectstore.com/products/needoh-cloud-pleaser"
   },
@@ -5613,9 +5619,12 @@
    "url": "https://jkdirectstore.com/products/needoh-the-groovy-glob-random-colours"
   },
   "JKDIRECT|needoh-wow-flake-us-exclusive": {
-   "available": false,
-   "options": {},
-   "price": "£46.00",
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55665122509127:1",
+   "options": {
+    "55665122509127": "Default Title"
+   },
+   "price": "£33.00",
    "title": "NeeDoh WOW FLAKE - US Exclusive",
    "url": "https://jkdirectstore.com/products/needoh-wow-flake-us-exclusive"
   },
