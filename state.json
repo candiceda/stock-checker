@@ -22,6 +22,7 @@
   "stock|Funhouse Toys|needoh teenie single nice ice baby mini cube - (one supplied)": 1797977519.7016325,
   "stock|Funky Fidgets|needoh dream drop": 1798053566.4789732,
   "stock|Funky Fidgets|needoh fuzz ball - wonder waves (random colour)": 1798053566.705309,
+  "stock|Funky Fidgets|needoh gumdrop": 1798116757.7481027,
   "stock|Funky Fidgets|needoh hotshot 4pack": 1798053566.584592,
   "stock|Funky Fidgets|needoh mello mallo - colour changing": 1798112496.2969885,
   "stock|Funky Fidgets|needoh nice cube glitter & glow": 1798109410.20634,
@@ -3232,10 +3233,13 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-fuzz-ball-wonder-waves"
   },
   "Funky Fidgets|needoh-gum-drop": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/45727078875369:1",
+   "options": {
+    "45727078875369": "Default Title"
+   },
    "price": "£11.00",
-   "title": "NeeDoh Gum Drop",
+   "title": "NeeDoh GumDrop",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-gum-drop"
   },
   "Funky Fidgets|needoh-hotshot-4pack": {
