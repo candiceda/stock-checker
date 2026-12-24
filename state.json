@@ -516,6 +516,7 @@
   "Funky Fidgets|needoh-mello-mallo-colour-changing": 1798105799.512335,
   "Funky Fidgets|needoh-nice-cube": 1797703693.6299388,
   "Funky Fidgets|needoh-nice-sicle": 1798054931.9705849,
+  "Funky Fidgets|needoh-tiny-fuzz": 1798109443.9465613,
   "Funkytoystore|needoh-color-change": 1797766395.5741963,
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": 1797074615.4305253,
   "Funkytoystore|needoh-nice-berg-blue": 1797358931.3091714,
@@ -755,7 +756,8 @@
    "56642696053115": 1798054931.9705849
   },
   "Funky Fidgets|needoh-tiny-fuzz": {
-   "56240483205499": 1797275219.9223514
+   "56240483205499": 1797275219.9223514,
+   "56240483238267": 1798109443.9465613
   },
   "Funkytoystore|needoh-color-change": {
    "68653101777227": 1797766395.5741963,
@@ -3335,11 +3337,8 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-teenie-swirls"
   },
   "Funky Fidgets|needoh-tiny-fuzz": {
-   "available": true,
-   "checkout": "https://funkyfidgetsshop.co.uk/cart/56240483238267:1",
-   "options": {
-    "56240483238267": "4 pack"
-   },
+   "available": false,
+   "options": {},
    "price": "£11.00",
    "title": "NeeDoh Teenie Fuzz Ball",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-tiny-fuzz"
