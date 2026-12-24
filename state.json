@@ -12,6 +12,7 @@
   "stock|Chocoloons|needoh nice-icle squishy": 1798065788.251605,
   "stock|Chocoloons|needoh sploot splat squishy fidget toy - 2 pack": 1798065329.9390562,
   "stock|Chocoloons|needoh teenie nice ice baby 3 pack": 1798028849.782393,
+  "stock|Cloud Nine Boutique|needoh cool cats teenie 4 pack squishy fidget toy": 1798149172.9149003,
   "stock|Funhouse Toys|1 x needoh nice cream cone squishy fidget toy - one colour picked at random": 1797980124.389994,
   "stock|Funhouse Toys|needoh glitter and glow nice berg - choice of 3 colours": 1798122501.37445,
   "stock|Funhouse Toys|needoh jelly squish - pink, blue or purple not for christmas delivery": 1798049594.7284493,
@@ -143,7 +144,8 @@
    "scrunchems-marshmallow-squishy"
   ],
   "Cloud Nine Boutique": [
-   "scrunchems-marshmallow-flump-groovy-squishy-fidget-toy"
+   "scrunchems-marshmallow-flump-groovy-squishy-fidget-toy",
+   "needoh-cool-cats-teenie-4-pack-squishy-fidget-toy"
   ],
   "Fantastic Fidgets UK": [
    "dream-drop-needoh",
@@ -2106,6 +2108,16 @@
    "price": "£3.49",
    "title": "NeeDoh Color Changing Classic Groovy Squishy Fidget Toy",
    "url": "https://cloudnineboutique.net/products/needoh-color-changing-classic-groovy-squishy-fidget-toy"
+  },
+  "Cloud Nine Boutique|needoh-cool-cats-teenie-4-pack-squishy-fidget-toy": {
+   "available": true,
+   "checkout": "https://cloudnineboutique.net/cart/68563164135757:1",
+   "options": {
+    "68563164135757": "Default Title"
+   },
+   "price": "£15.00",
+   "title": "NeeDoh Cool Cats Teenie 4 Pack Squishy Fidget Toy",
+   "url": "https://cloudnineboutique.net/products/needoh-cool-cats-teenie-4-pack-squishy-fidget-toy"
   },
   "Cloud Nine Boutique|needoh-dig-it-pig-squishy-fidget-toy": {
    "available": false,
