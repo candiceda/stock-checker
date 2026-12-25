@@ -6,6 +6,7 @@
   "listing|Bigjigs Toys|niceberg needoh - damaged box": 1798050920.4405153,
   "listing|Bigjigs Toys|retail nice cube needoh - damaged box": 1798050273.6496124,
   "listing|Chocoloons|needoh peace o' cake squishy": 1798065788.3089225,
+  "stock|Bigjigs Toys|needoh gumdrop super solid squish sweet themed hard squeeze fidget toy": 1798208646.2179925,
   "stock|Bigjigs Toys|needoh nice cube swirl fidget toy - damaged box": 1798162534.5049913,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1798112478.3621378,
   "stock|Chocoloons|needoh nice cream cone": 1798122377.7076166,
@@ -1640,8 +1641,11 @@
    "url": "https://www.bigjigstoys.co.uk/products/needoh-glowy-ghost-syndwgg26"
   },
   "Bigjigs Toys|needoh-gumdrop": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.bigjigstoys.co.uk/cart/46194379227439:1",
+   "options": {
+    "46194379227439": "Default Title"
+   },
    "price": "£5.99",
    "title": "NeeDoh Gumdrop Super Solid Squish Sweet Themed Hard Squeeze Fidget Toy",
    "url": "https://www.bigjigstoys.co.uk/products/needoh-gumdrop"
