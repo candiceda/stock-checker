@@ -35,7 +35,6 @@
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798108840.608004,
   "stock|Plush Paradise|needoh nice-sicle sensory fidget toy – 1 supplied, random style (max 3 per customer/household)": 1798117958.0210738,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1798112410.5682776,
-  "stock|Toys4you|needoh nice berg swirl giant marbled fidget cube (random colour supplied)": 1798027925.9499261,
   "stock|Toys4you|needoh nice ice baby fidget cube": 1798029367.8914382
  },
  "baselined": [
@@ -452,11 +451,11 @@
  },
  "full_scan_slot": 999000,
  "last_checked": {
-  "Austins": 1798200295.6479728,
-  "Hobbycraft": 1798200295.6476803,
-  "John Lewis": 1798200295.6476681,
-  "Toytown": 1798200295.6462362,
-  "Urban Outfitters": 1798200295.6471946
+  "Austins": 1798200787.7229998,
+  "Hobbycraft": 1798200787.722646,
+  "John Lewis": 1798200787.7226307,
+  "Toytown": 1798200787.7205763,
+  "Urban Outfitters": 1798200787.722011
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
