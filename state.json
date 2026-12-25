@@ -455,11 +455,11 @@
  },
  "full_scan_slot": 998980,
  "last_checked": {
-  "Austins": 1798164168.686234,
-  "Hobbycraft": 1798164168.6859815,
-  "John Lewis": 1798164168.6859734,
-  "Toytown": 1798164168.6843617,
-  "Urban Outfitters": 1798164168.6855848
+  "Austins": 1798164625.7376354,
+  "Hobbycraft": 1798164625.737344,
+  "John Lewis": 1798164625.7373362,
+  "Toytown": 1798164625.736241,
+  "Urban Outfitters": 1798164625.7370174
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -5219,7 +5219,7 @@
    "options": {
     "55505951162695": "Default Title"
    },
-   "price": "£163.00",
+   "price": "£164.00",
    "title": "NeeDoh Hot Shots Football - RARE DISCONTINUED",
    "url": "https://jkdirectstore.com/products/needoh-hot-shots-football-rare-discontinued"
   },
@@ -7428,7 +7428,7 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£9.11",
+   "price": "£9.12",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
@@ -7463,14 +7463,14 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.54",
+   "price": "£19.55",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£9.11",
+   "price": "£9.12",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
