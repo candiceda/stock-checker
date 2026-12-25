@@ -11,14 +11,10 @@
   "stock|Chocoloons|needoh sploot splat squishy fidget toy - 2 pack": 1798204732.536749,
   "stock|Cloud Nine Boutique|needoh cool cats teenie 4 pack squishy fidget toy": 1798219725.338048,
   "stock|Funhouse Toys|needoh glitter and glow nice berg - choice of 3 colours": 1798197390.4426963,
-  "stock|Funky Fidgets|needoh dream drop": 1798053566.4789732,
-  "stock|Funky Fidgets|needoh fuzz ball - wonder waves (random colour)": 1798053566.705309,
   "stock|Funky Fidgets|needoh gumdrop": 1798116757.7481027,
-  "stock|Funky Fidgets|needoh hotshot 4pack": 1798053566.584592,
   "stock|Funky Fidgets|needoh mello mallo - colour changing": 1798112496.2969885,
   "stock|Funky Fidgets|needoh nice cube glitter & glow": 1798109410.20634,
   "stock|Funky Fidgets|needoh nice cube swirl": 1798107518.3070703,
-  "stock|Funky Fidgets|needoh nice-sicle": 1798053566.2385302,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1798116980.0206764,
   "stock|Funky Fidgets|teenie needoh singles (assorted)": 1798117234.8585298,
   "stock|JKDIRECT|needoh cloud pleaser": 1798133543.486695,
@@ -444,11 +440,11 @@
  },
  "full_scan_slot": 999014,
  "last_checked": {
-  "Austins": 1798225979.2422247,
-  "Hobbycraft": 1798225979.2419403,
-  "John Lewis": 1798225979.2419312,
-  "Toytown": 1798225979.240834,
-  "Urban Outfitters": 1798225979.2415895
+  "Austins": 1798226473.9566689,
+  "Hobbycraft": 1798226473.956513,
+  "John Lewis": 1798226473.9565058,
+  "Toytown": 1798226473.955618,
+  "Urban Outfitters": 1798226473.9562411
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
