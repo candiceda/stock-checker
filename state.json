@@ -12,7 +12,7 @@
   "stock|Chocoloons|needoh nice-icle squishy": 1798065788.251605,
   "stock|Chocoloons|needoh sploot splat squishy fidget toy - 2 pack": 1798065329.9390562,
   "stock|Chocoloons|needoh teenie nice ice baby 3 pack": 1798028849.782393,
-  "stock|Cloud Nine Boutique|needoh cool cats teenie 4 pack squishy fidget toy": 1798149172.9149003,
+  "stock|Cloud Nine Boutique|needoh cool cats teenie 4 pack squishy fidget toy": 1798188941.0603547,
   "stock|Funhouse Toys|needoh glitter and glow nice berg - choice of 3 colours": 1798122501.37445,
   "stock|Funhouse Toys|needoh jelly squish - pink, blue or purple not for christmas delivery": 1798049594.7284493,
   "stock|Funhouse Toys|needoh nice-sicle squish - one picked at random (colours vary)": 1798022276.9017231,
@@ -474,7 +474,6 @@
   "Chocoloons|needoh-sploot-splat-squishy-fidget-toy": 1798145035.154513,
   "Chocoloons|nice-cube-swirl-needoh": 1797076054.504146,
   "Cloud Nine Boutique|needoh-classic-groovy-squishy-fidget-toy": 1797666362.2313585,
-  "Cloud Nine Boutique|needoh-cool-cats-teenie-4-pack-squishy-fidget-toy": 1798150133.792099,
   "Cloud Nine Boutique|needoh-dream-drop-raindrop-squishy-fidget-toy": 1797538258.1308167,
   "Cloud Nine Boutique|needoh-fuzzball-wonder-waves-velvet-squeeze-squishy-fidget-toy": 1797640919.646405,
   "Cloud Nine Boutique|needoh-mello-mallo-marshmallow-groovy-squishy-fidget-toy": 1797640198.616035,
@@ -645,9 +644,6 @@
   },
   "Cloud Nine Boutique|needoh-classic-groovy-squishy-fidget-toy": {
    "54693722718541": 1797666362.2313585
-  },
-  "Cloud Nine Boutique|needoh-cool-cats-teenie-4-pack-squishy-fidget-toy": {
-   "68563164135757": 1798150133.792099
   },
   "Cloud Nine Boutique|needoh-dream-drop-raindrop-squishy-fidget-toy": {
    "54693716853069": 1797538258.1308167
@@ -2116,9 +2112,12 @@
    "url": "https://cloudnineboutique.net/products/needoh-color-changing-classic-groovy-squishy-fidget-toy"
   },
   "Cloud Nine Boutique|needoh-cool-cats-teenie-4-pack-squishy-fidget-toy": {
-   "available": false,
-   "options": {},
-   "price": "£9.00",
+   "available": true,
+   "checkout": "https://cloudnineboutique.net/cart/68563164135757:1",
+   "options": {
+    "68563164135757": "Default Title"
+   },
+   "price": "£15.00",
    "title": "NeeDoh Cool Cats Teenie 4 Pack Squishy Fidget Toy",
    "url": "https://cloudnineboutique.net/products/needoh-cool-cats-teenie-4-pack-squishy-fidget-toy"
   },
