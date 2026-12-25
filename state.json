@@ -469,6 +469,7 @@
   "Bigjigs Toys|needoh-squisher-the-reindoh-sysqmsrnd26": 1797520574.2227435,
   "Bigjigs Toys|nice-cream-cone-needoh-synccnd": 1797928871.0231931,
   "Bigjigs Toys|nice-icle-needoh-synind": 1798016181.3725939,
+  "Bigjigs Toys|retail-nice-cube-swirl-needoh-damaged-box": 1798175762.5848558,
   "Bigjigs Toys|swirl-teenie-needoh-multipack-symptswnd": 1797415424.1200254,
   "Chocoloons|needoh-nice-berg-swirl-giant-marbled-fidget-cube": 1797551732.8246112,
   "Chocoloons|needoh-nice-cream-cone": 1798122725.41844,
@@ -625,6 +626,9 @@
   },
   "Bigjigs Toys|nice-icle-needoh-synind": {
    "56995721445749": 1798016181.3725939
+  },
+  "Bigjigs Toys|retail-nice-cube-swirl-needoh-damaged-box": {
+   "56787872973173": 1798175762.5848558
   },
   "Bigjigs Toys|swirl-teenie-needoh-multipack-symptswnd": {
    "56739774038389": 1797415424.1200254
@@ -1861,11 +1865,8 @@
    "url": "https://www.bigjigstoys.co.uk/products/peace-o-cake-needoh-sypocnd"
   },
   "Bigjigs Toys|retail-nice-cube-swirl-needoh-damaged-box": {
-   "available": true,
-   "checkout": "https://www.bigjigstoys.co.uk/cart/56787872973173:1",
-   "options": {
-    "56787872973173": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£4.89",
    "title": "NeeDoh Nice Cube Swirl Fidget Toy - Damaged Box",
    "url": "https://www.bigjigstoys.co.uk/products/retail-nice-cube-swirl-needoh-damaged-box"
