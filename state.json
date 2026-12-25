@@ -13,7 +13,7 @@
   "stock|Chocoloons|needoh sploot splat squishy fidget toy - 2 pack": 1798065329.9390562,
   "stock|Chocoloons|needoh teenie nice ice baby 3 pack": 1798028849.782393,
   "stock|Cloud Nine Boutique|needoh cool cats teenie 4 pack squishy fidget toy": 1798188941.0603547,
-  "stock|Funhouse Toys|needoh glitter and glow nice berg - choice of 3 colours": 1798122501.37445,
+  "stock|Funhouse Toys|needoh glitter and glow nice berg - choice of 3 colours": 1798197390.4426963,
   "stock|Funhouse Toys|needoh jelly squish - pink, blue or purple not for christmas delivery": 1798049594.7284493,
   "stock|Funhouse Toys|needoh nice-sicle squish - one picked at random (colours vary) not for christmas delivery": 1798031374.4209406,
   "stock|Funky Fidgets|needoh dream drop": 1798053566.4789732,
@@ -452,11 +452,11 @@
  },
  "full_scan_slot": 998998,
  "last_checked": {
-  "Austins": 1798196926.5274496,
-  "Hobbycraft": 1798196926.527219,
-  "John Lewis": 1798196926.5272095,
-  "Toytown": 1798196926.5259473,
-  "Urban Outfitters": 1798196926.526828
+  "Austins": 1798197390.6399355,
+  "Hobbycraft": 1798197390.6397676,
+  "John Lewis": 1798197390.6397607,
+  "Toytown": 1798197390.4418244,
+  "Urban Outfitters": 1798197390.639373
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -493,7 +493,6 @@
   "Fidget Fables|needoh-teenie-cool-cats-3-pack": 1797333442.9293578,
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
   "Funhouse Toys|needoh-cool-cats-teenie-velvet-squeeze-mini-cat-fidget-toy-4-pack": 1797437672.9484777,
-  "Funhouse Toys|needoh-glitter-and-glow-nice-berg-choice-of-3-colours": 1798122725.4185336,
   "Funhouse Toys|needoh-jelly-squish-pink-blue-or-purple": 1798049939.093505,
   "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": 1797801721.299034,
   "Funhouse Toys|needoh-nice-cream-cone-3-pack-one-of-each-colour": 1797723106.9588282,
@@ -711,8 +710,6 @@
    "61053662986585": 1797437672.9484777
   },
   "Funhouse Toys|needoh-glitter-and-glow-nice-berg-choice-of-3-colours": {
-   "61330676679001": 1798122725.4185336,
-   "61330676711769": 1798122725.4185336,
    "61330676744537": 1798122725.4185336
   },
   "Funhouse Toys|needoh-jelly-squish-pink-blue-or-purple": {
@@ -3011,8 +3008,12 @@
    "url": "https://funhousetoys.co.uk/products/needoh-donut-colour-picked-at-random"
   },
   "Funhouse Toys|needoh-glitter-and-glow-nice-berg-choice-of-3-colours": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funhousetoys.co.uk/cart/61330676679001:1",
+   "options": {
+    "61330676679001": "Pink",
+    "61330676711769": "Blue"
+   },
    "price": "£15.99",
    "title": "NeeDoh Glitter and Glow Nice Berg - Choice of 3 Colours",
    "url": "https://funhousetoys.co.uk/products/needoh-glitter-and-glow-nice-berg-choice-of-3-colours"
