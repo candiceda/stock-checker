@@ -10,7 +10,7 @@
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1798112478.3621378,
   "stock|Chocoloons|needoh nice cream cone": 1798122377.7076166,
   "stock|Chocoloons|needoh nice-icle squishy": 1798065788.251605,
-  "stock|Chocoloons|needoh sploot splat squishy fidget toy - 2 pack": 1798065329.9390562,
+  "stock|Chocoloons|needoh sploot splat squishy fidget toy - 2 pack": 1798204732.536749,
   "stock|Cloud Nine Boutique|needoh cool cats teenie 4 pack squishy fidget toy": 1798188941.0603547,
   "stock|Funhouse Toys|needoh glitter and glow nice berg - choice of 3 colours": 1798197390.4426963,
   "stock|Funhouse Toys|needoh jelly squish - pink, blue or purple not for christmas delivery": 1798049594.7284493,
@@ -466,7 +466,6 @@
   "Bigjigs Toys|swirl-teenie-needoh-multipack-symptswnd": 1797415424.1200254,
   "Chocoloons|needoh-nice-berg-swirl-giant-marbled-fidget-cube": 1797551732.8246112,
   "Chocoloons|needoh-nice-cream-cone": 1798122725.41844,
-  "Chocoloons|needoh-sploot-splat-squishy-fidget-toy": 1798145035.154513,
   "Chocoloons|nice-cube-swirl-needoh": 1797076054.504146,
   "Cloud Nine Boutique|needoh-classic-groovy-squishy-fidget-toy": 1797666362.2313585,
   "Cloud Nine Boutique|needoh-cool-cats-teenie-4-pack-squishy-fidget-toy": 1798189282.855241,
@@ -631,9 +630,6 @@
   },
   "Chocoloons|needoh-nice-cream-cone": {
    "60965070176640": 1798122725.41844
-  },
-  "Chocoloons|needoh-sploot-splat-squishy-fidget-toy": {
-   "57385136914816": 1798145035.154513
   },
   "Chocoloons|nice-cube-swirl-needoh": {
    "56270510260608": 1797076054.504146
@@ -1983,10 +1979,13 @@
    "url": "https://chocoloonstoys.com/products/needoh-snow-ball-crunch"
   },
   "Chocoloons|needoh-sploot-splat-squishy-fidget-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://chocoloonstoys.com/cart/57385136914816:1",
+   "options": {
+    "57385136914816": "Default Title"
+   },
    "price": "£16.00",
-   "title": "NeeDoh Sploot Splat Squishy Fidget Toy",
+   "title": "NeeDoh Sploot Splat Squishy Fidget Toy - 2 Pack",
    "url": "https://chocoloonstoys.com/products/needoh-sploot-splat-squishy-fidget-toy"
   },
   "Chocoloons|needoh-teenie-singles-assortment": {
