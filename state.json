@@ -33,8 +33,7 @@
   "stock|JKDIRECT|needoh wow flake - us exclusive": 1798133543.6672113,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798108840.608004,
   "stock|Plush Paradise|needoh nice-sicle sensory fidget toy – 1 supplied, random style (max 3 per customer/household)": 1798117958.0210738,
-  "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1798112410.5682776,
-  "stock|Toys4you|needoh nice ice baby fidget cube": 1798029367.8914382
+  "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1798112410.5682776
  },
  "baselined": [
   "Bigjigs Toys",
@@ -450,11 +449,11 @@
  },
  "full_scan_slot": 999001,
  "last_checked": {
-  "Austins": 1798201736.204871,
-  "Hobbycraft": 1798201736.2045367,
-  "John Lewis": 1798201736.2045212,
-  "Toytown": 1798201736.2024775,
-  "Urban Outfitters": 1798201736.203876
+  "Austins": 1798202240.970276,
+  "Hobbycraft": 1798202240.9699404,
+  "John Lewis": 1798202240.969928,
+  "Toytown": 1798202240.9681664,
+  "Urban Outfitters": 1798202240.9694023
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
