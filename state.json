@@ -6,6 +6,7 @@
   "listing|Bigjigs Toys|niceberg needoh - damaged box": 1798050920.4405153,
   "listing|Bigjigs Toys|retail nice cube needoh - damaged box": 1798050273.6496124,
   "listing|Chocoloons|needoh peace o' cake squishy": 1798065788.3089225,
+  "stock|Bigjigs Toys|needoh nice cube swirl fidget toy - damaged box": 1798162534.5049913,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1798112478.3621378,
   "stock|Bigjigs Toys|needoh nice-sicle squishy fidget toy for kids": 1798014911.7263644,
   "stock|Chocoloons|needoh nice cream cone": 1798122377.7076166,
@@ -1860,8 +1861,11 @@
    "url": "https://www.bigjigstoys.co.uk/products/peace-o-cake-needoh-sypocnd"
   },
   "Bigjigs Toys|retail-nice-cube-swirl-needoh-damaged-box": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.bigjigstoys.co.uk/cart/56787872973173:1",
+   "options": {
+    "56787872973173": "Default Title"
+   },
    "price": "£4.89",
    "title": "NeeDoh Nice Cube Swirl Fidget Toy - Damaged Box",
    "url": "https://www.bigjigstoys.co.uk/products/retail-nice-cube-swirl-needoh-damaged-box"
