@@ -286,7 +286,9 @@
    "speks-gump-christmas-tree"
   ],
   "Junior Edition": [],
-  "Learning Space": [],
+  "Learning Space": [
+   "snow-ball-crunch-stress-toy"
+  ],
   "Maple Gifts": [
    "bigjigs-fuzz-ball-needoh-copy",
    "bigjigs-toys-needoh-candy-swirl-nice-cube",
@@ -432,7 +434,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 999030,
+ "full_scan_slot": 999031,
  "last_checked": {
   "Austins": 1798255661.0166962,
   "Hobbycraft": 1798255661.0164583,
@@ -6524,7 +6526,7 @@
   "Learning Space|snow-ball-crunch-stress-toy": {
    "available": false,
    "options": {},
-   "price": "£7.79",
+   "price": "£4.99",
    "title": "NeeDoh Snow Ball Crunch Stress Toy",
    "url": "https://learningspace.co.uk/products/snow-ball-crunch-stress-toy"
   },
