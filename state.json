@@ -24,7 +24,11 @@
   "stock|JKDIRECT|needoh sensory sampler - us exclusive": 1798133766.3809943,
   "stock|JKDIRECT|needoh wow flake - us exclusive": 1798133543.6672113,
   "stock|Plush Paradise|needoh nice-sicle sensory fidget toy – 1 supplied, random style (max 3 per customer/household)": 1798117958.0210738,
-  "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1798112410.5682776
+  "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1798112410.5682776,
+  "stock|Tinker & Tot|dream drop needoh": 1798282672.046575,
+  "stock|Tinker & Tot|hot shots teenie needoh - pack of 4": 1798282672.1583772,
+  "stock|Tinker & Tot|nice-sicle ice lolly needoh": 1798282672.2670984,
+  "stock|Tinker & Tot|peace o' cake needoh": 1798282672.381103
  },
  "baselined": [
   "Bigjigs Toys",
@@ -448,11 +452,11 @@
  },
  "full_scan_slot": 999045,
  "last_checked": {
-  "Austins": 1798282205.286242,
-  "Hobbycraft": 1798282205.286038,
-  "John Lewis": 1798282205.2860284,
-  "Toytown": 1798282205.2849014,
-  "Urban Outfitters": 1798282205.2856922
+  "Austins": 1798282672.4996686,
+  "Hobbycraft": 1798282672.4994135,
+  "John Lewis": 1798282672.4994037,
+  "Toytown": 1798282672.0460017,
+  "Urban Outfitters": 1798282672.4990437
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -8815,8 +8819,11 @@
    "url": "https://www.tinknstink.co.uk/teenie-needoh-cool-cats.html"
   },
   "Tinker & Tot|dream-drop-needoh": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://tinkerandtot.co.uk/cart/61375792808281:1",
+   "options": {
+    "61375792808281": "Default Title"
+   },
    "price": "£11.00",
    "title": "Dream Drop NeeDoh",
    "url": "https://tinkerandtot.co.uk/products/dream-drop-needoh"
@@ -8843,8 +8850,11 @@
    "url": "https://tinkerandtot.co.uk/products/hot-shots-teenie-needoh-pack-of-4"
   },
   "Tinker & Tot|hot-shots-teenie-needoh-pack-of-5": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://tinkerandtot.co.uk/cart/61375674909017:1",
+   "options": {
+    "61375674909017": "Default Title"
+   },
    "price": "£14.00",
    "title": "Hot Shots Teenie NeeDoh - Pack of 4",
    "url": "https://tinkerandtot.co.uk/products/hot-shots-teenie-needoh-pack-of-5"
@@ -8906,8 +8916,11 @@
    "url": "https://tinkerandtot.co.uk/products/nice-sicle-ice-lolly-needoh"
   },
   "Tinker & Tot|nice-sicle-ice-lolly-needoh-1": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://tinkerandtot.co.uk/cart/61375644565849:1",
+   "options": {
+    "61375644565849": "Default Title"
+   },
    "price": "£11.00",
    "title": "Nice-Sicle Ice Lolly NeeDoh",
    "url": "https://tinkerandtot.co.uk/products/nice-sicle-ice-lolly-needoh-1"
@@ -8934,8 +8947,11 @@
    "url": "https://tinkerandtot.co.uk/products/niceberg-swirl-needoh"
   },
   "Tinker & Tot|peace-o-cake-needoh": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://tinkerandtot.co.uk/cart/61375578276185:1",
+   "options": {
+    "61375578276185": "Default Title"
+   },
    "price": "£10.00",
    "title": "Peace O' Cake NeeDoh",
    "url": "https://tinkerandtot.co.uk/products/peace-o-cake-needoh"
@@ -9311,5 +9327,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1798281395.565557
+ "saved_at": 1798282672.151333
 }
