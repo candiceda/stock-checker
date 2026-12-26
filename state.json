@@ -191,23 +191,23 @@
    "needoh-colour-change-cube",
    "needoh-cool-cats-4pack",
    "needoh-dream-drop",
+   "needoh-fuzz-ball-wonder-waves",
    "needoh-gum-drop",
    "needoh-hotshot-4pack",
+   "needoh-jelly-squish-jellyfish-with-glitter-filling",
    "needoh-mello-mallo-colour-changing",
    "needoh-nice-cube",
    "needoh-nice-cube-baby",
    "needoh-nice-cube-glitter-glow",
    "needoh-nice-cube-swirl",
+   "needoh-nice-sicle",
    "needoh-snowball-crunch",
    "needoh-sploot-splat",
    "needoh-squisher-the-reindoh",
    "needoh-super-fuzz",
    "needoh-teenie-swirls",
    "needoh-tiny-fuzz",
-   "teeny-needoh-singles",
-   "needoh-fuzz-ball-wonder-waves",
-   "needoh-nice-sicle",
-   "needoh-jelly-squish-jellyfish-with-glitter-filling"
+   "teeny-needoh-singles"
   ],
   "Funkytoystore": [],
   "Giftology": [],
@@ -369,10 +369,10 @@
   ],
   "The Kid Collective": [],
   "Tinker & Tot": [
-   "peace-o-cake-needoh",
-   "nice-sicle-ice-lolly-needoh-1",
+   "dream-drop-needoh",
    "hot-shots-teenie-needoh-pack-of-5",
-   "dream-drop-needoh"
+   "nice-sicle-ice-lolly-needoh-1",
+   "peace-o-cake-needoh"
   ],
   "Toy Barnhaus": [
    "nee-doh-nice-ice-cube-baby"
@@ -450,7 +450,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 999045,
+ "full_scan_slot": 999046,
  "last_checked": {
   "Austins": 1798282672.4996686,
   "Hobbycraft": 1798282672.4994135,
