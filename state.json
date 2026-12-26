@@ -436,11 +436,11 @@
  },
  "full_scan_slot": 999043,
  "last_checked": {
-  "Austins": 1798277932.2329075,
-  "Hobbycraft": 1798277932.2326608,
-  "John Lewis": 1798277932.2326493,
-  "Toytown": 1798277932.231158,
-  "Urban Outfitters": 1798277932.23224
+  "Austins": 1798278407.3615785,
+  "Hobbycraft": 1798278407.3612313,
+  "John Lewis": 1798278407.3612196,
+  "Toytown": 1798278407.3596656,
+  "Urban Outfitters": 1798278407.360789
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -483,6 +483,7 @@
   "Funhouse Toys|needoh-nice-cream-cone-3-pack-one-of-each-colour": 1797723106.9588282,
   "Funhouse Toys|needoh-nice-cream-squishy-fidget-toy-one-colour-picked-at-random": 1797980251.0890803,
   "Funhouse Toys|needoh-sploot-splat-3-pack": 1797786825.0502017,
+  "Funhouse Toys|needoh-swirl-cube-set-of-4": 1798278407.360633,
   "Funky Fidgets|colour-change-needoh-1": 1797271299.8400183,
   "Funky Fidgets|needoh-cake": 1798043990.1986618,
   "Funky Fidgets|needoh-cool-cats-4pack": 1797447750.1762626,
@@ -718,6 +719,9 @@
   },
   "Funhouse Toys|needoh-sploot-splat-3-pack": {
    "61202476106073": 1797786825.0502017
+  },
+  "Funhouse Toys|needoh-swirl-cube-set-of-4": {
+   "60571884912985": 1798278407.360633
   },
   "Funky Fidgets|colour-change-needoh-1": {
    "46160482599145": 1797271299.8400183
@@ -3113,11 +3117,8 @@
    "url": "https://funhousetoys.co.uk/products/needoh-sploot-splat-3-pack"
   },
   "Funhouse Toys|needoh-swirl-cube-set-of-4": {
-   "available": true,
-   "checkout": "https://funhousetoys.co.uk/cart/60571884912985:1",
-   "options": {
-    "60571884912985": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£34.99",
    "title": "Needoh Swirl Cube - SET OF 4",
    "url": "https://funhousetoys.co.uk/products/needoh-swirl-cube-set-of-4"
