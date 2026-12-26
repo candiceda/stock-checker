@@ -1,5 +1,6 @@
 {
  "announced": {
+  "listing|Tinker & Tot|peace o' cake needoh": 1798281272.2937381,
   "stock|Bigjigs Toys|needoh gumdrop super solid squish sweet themed hard squeeze fidget toy": 1798208646.2179925,
   "stock|Bigjigs Toys|needoh nice cube swirl fidget toy - damaged box": 1798162534.5049913,
   "stock|Bigjigs Toys|needoh nice cube swirl super solid squish stress relieving fidget toy": 1798112478.3621378,
@@ -355,7 +356,9 @@
    "teenie-needoh-cool-cats-fidget-toys-3"
   ],
   "The Kid Collective": [],
-  "Tinker & Tot": [],
+  "Tinker & Tot": [
+   "peace-o-cake-needoh"
+  ],
   "Toy Barnhaus": [
    "nee-doh-nice-ice-cube-baby"
   ],
@@ -432,13 +435,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 999044,
+ "full_scan_slot": 999045,
  "last_checked": {
-  "Austins": 1798280789.9750178,
-  "Hobbycraft": 1798280789.9747517,
-  "John Lewis": 1798280789.974744,
-  "Toytown": 1798280789.9734416,
-  "Urban Outfitters": 1798280789.9743512
+  "Austins": 1798281272.445675,
+  "Hobbycraft": 1798281272.445382,
+  "John Lewis": 1798281272.4453552,
+  "Toytown": 1798281272.293108,
+  "Urban Outfitters": 1798281272.4449956
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -8887,6 +8890,13 @@
    "price": "£16.00",
    "title": "Niceberg Swirl NeeDoh",
    "url": "https://tinkerandtot.co.uk/products/niceberg-swirl-needoh"
+  },
+  "Tinker & Tot|peace-o-cake-needoh": {
+   "available": false,
+   "options": {},
+   "price": "£9.00",
+   "title": "Peace O' Cake NeeDoh",
+   "url": "https://tinkerandtot.co.uk/products/peace-o-cake-needoh"
   },
   "Tinker & Tot|peace-ocake-needoh": {
    "available": false,
