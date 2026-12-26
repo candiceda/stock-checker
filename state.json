@@ -1,5 +1,6 @@
 {
  "announced": {
+  "listing|Tinker & Tot|hot shots teenie needoh - pack of 4": 1798281518.4681852,
   "listing|Tinker & Tot|nice-sicle ice lolly needoh": 1798281395.4612975,
   "listing|Tinker & Tot|peace o' cake needoh": 1798281272.2937381,
   "stock|Bigjigs Toys|needoh gumdrop super solid squish sweet themed hard squeeze fidget toy": 1798208646.2179925,
@@ -15,6 +16,7 @@
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1798116980.0206764,
   "stock|Funky Fidgets|teenie needoh singles (assorted)": 1798117234.8585298,
   "stock|JKDIRECT|needoh cloud pleaser": 1798133543.486695,
+  "stock|JKDIRECT|needoh nice berg blue - damaged packaging": 1798281518.5812254,
   "stock|JKDIRECT|needoh nice lump of coal - us exclusive": 1798133386.2662497,
   "stock|JKDIRECT|needoh sensory sampler - us exclusive": 1798133766.3809943,
   "stock|JKDIRECT|needoh wow flake - us exclusive": 1798133543.6672113,
@@ -359,7 +361,8 @@
   "The Kid Collective": [],
   "Tinker & Tot": [
    "peace-o-cake-needoh",
-   "nice-sicle-ice-lolly-needoh-1"
+   "nice-sicle-ice-lolly-needoh-1",
+   "hot-shots-teenie-needoh-pack-of-5"
   ],
   "Toy Barnhaus": [
    "nee-doh-nice-ice-cube-baby"
@@ -515,7 +518,6 @@
   "JKDIRECT|needoh-gummy-bear": 1797245000.5738056,
   "JKDIRECT|needoh-knittens": 1797588920.5208297,
   "JKDIRECT|needoh-mellow-mallow": 1797591192.8446596,
-  "JKDIRECT|needoh-nice-berg": 1797779047.9897933,
   "JKDIRECT|needoh-nice-cube-blue": 1797779047.9898224,
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
   "JKDIRECT|needoh-nice-ice-baby-4-pack": 1797552074.1735651,
@@ -845,9 +847,6 @@
    "55506064769351": 1797552074.1735592,
    "55506064802119": 1797591192.8446596,
    "55526767755591": 1797591192.8446596
-  },
-  "JKDIRECT|needoh-nice-berg": {
-   "55436028576071": 1797779047.9897933
   },
   "JKDIRECT|needoh-nice-cube-blue": {
    "55700378386759": 1796870438.796852,
@@ -5279,10 +5278,13 @@
    "url": "https://jkdirectstore.com/products/needoh-mellow-mallow"
   },
   "JKDIRECT|needoh-nice-berg": {
-   "available": false,
-   "options": {},
-   "price": "£27.00",
-   "title": "NeeDoh Nice Berg Blue",
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55436028576071:1",
+   "options": {
+    "55436028576071": "Default Title"
+   },
+   "price": "£17.00",
+   "title": "NeeDoh Nice Berg Blue - Damaged Packaging",
    "url": "https://jkdirectstore.com/products/needoh-nice-berg"
   },
   "JKDIRECT|needoh-nice-berg-glitter-glow-random-colours": {
@@ -8815,6 +8817,13 @@
    "price": "£10.00",
    "title": "Hot Shots Teenie NeeDoh - Pack of 4",
    "url": "https://tinkerandtot.co.uk/products/hot-shots-teenie-needoh-pack-of-4"
+  },
+  "Tinker & Tot|hot-shots-teenie-needoh-pack-of-5": {
+   "available": false,
+   "options": {},
+   "price": "£14.00",
+   "title": "Hot Shots Teenie NeeDoh - Pack of 4",
+   "url": "https://tinkerandtot.co.uk/products/hot-shots-teenie-needoh-pack-of-5"
   },
   "Tinker & Tot|jelly-squish-needoh": {
    "available": false,
