@@ -12,10 +12,8 @@
   "stock|Funky Fidgets|needoh fuzz ball - wonder waves (random colour)": 1798281536.3938925,
   "stock|Funky Fidgets|needoh jelly squish - jellyfish with glitter filling (assorted)": 1798281536.627328,
   "stock|Funky Fidgets|needoh nice-sicle": 1798281536.502931,
-  "stock|JKDIRECT|needoh cloud pleaser": 1798133543.486695,
   "stock|JKDIRECT|needoh nice berg blue - damaged packaging": 1798281518.5812254,
   "stock|JKDIRECT|needoh sensory sampler - us exclusive": 1798133766.3809943,
-  "stock|JKDIRECT|needoh wow flake - us exclusive": 1798133543.6672113,
   "stock|Tinker & Tot|dream drop needoh": 1798282672.046575,
   "stock|Tinker & Tot|hot shots teenie needoh - pack of 4": 1798282672.1583772,
   "stock|Tinker & Tot|nice-sicle ice lolly needoh": 1798282672.2670984,
@@ -442,13 +440,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 999058,
+ "full_scan_slot": 999059,
  "last_checked": {
-  "Austins": 1798305867.417626,
-  "Hobbycraft": 1798305867.4173799,
-  "John Lewis": 1798305867.4173698,
-  "Toytown": 1798305867.4156032,
-  "Urban Outfitters": 1798305867.4168088
+  "Austins": 1798306356.4325643,
+  "Hobbycraft": 1798306356.4321601,
+  "John Lewis": 1798306356.4321446,
+  "Toytown": 1798306356.4299011,
+  "Urban Outfitters": 1798306356.4314811
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
