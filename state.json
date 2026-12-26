@@ -444,7 +444,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 999047,
+ "full_scan_slot": 999048,
  "last_checked": {
   "Austins": 1798286457.5805001,
   "Hobbycraft": 1798286457.5802307,
@@ -595,6 +595,7 @@
   "The Kid Collective|needoh-niceberg-glitter-glow": 1797936107.5038788,
   "The Kid Collective|needoh-teenie-nice-ice-baby": 1797852733.8966143,
   "Tinker & Tot|hot-shots-teenie-needoh-pack-of-5": 1798282805.50619,
+  "Tinker & Tot|nice-sicle-ice-lolly-needoh-1": 1798286615.294161,
   "Tinker & Tot|peace-o-cake-needoh": 1798282805.5061948,
   "Toys4you|needoh-fidget-toy-bundle-pack-of-5-sensory-stress-toys-perfect-christmas-gift-for-kids": 1798058946.5520508,
   "Toys4you|needoh-nice-berg-swirl-giant-marbled-fidget-cube": 1798212625.39442,
@@ -1123,6 +1124,9 @@
   },
   "Tinker & Tot|hot-shots-teenie-needoh-pack-of-5": {
    "61375674909017": 1798282805.50619
+  },
+  "Tinker & Tot|nice-sicle-ice-lolly-needoh-1": {
+   "61375644565849": 1798286615.294161
   },
   "Tinker & Tot|peace-o-cake-needoh": {
    "61375578276185": 1798282805.5061948
@@ -8916,11 +8920,8 @@
    "url": "https://tinkerandtot.co.uk/products/nice-sicle-ice-lolly-needoh"
   },
   "Tinker & Tot|nice-sicle-ice-lolly-needoh-1": {
-   "available": true,
-   "checkout": "https://tinkerandtot.co.uk/cart/61375644565849:1",
-   "options": {
-    "61375644565849": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£11.00",
    "title": "Nice-Sicle Ice Lolly NeeDoh",
    "url": "https://tinkerandtot.co.uk/products/nice-sicle-ice-lolly-needoh-1"
