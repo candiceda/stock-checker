@@ -408,7 +408,7 @@
   "John Lewis": 1793217833.1281118,
   "Plush Paradise": 1797619261.1722164,
   "Toy-Box Hampshire": 1796870438.6679862,
-  "Urban Outfitters": 1798234022.3651843
+  "Urban Outfitters": 1798320571.5845158
  },
  "failures": {
   "Austins": {
@@ -438,17 +438,17 @@
   },
   "Urban Outfitters": {
    "since": 1798287424.1993399,
-   "warned": false
+   "warned": true
   },
   "Waterstones": 2
  },
  "full_scan_slot": 999066,
  "last_checked": {
-  "Austins": 1798320111.7324214,
-  "Hobbycraft": 1798320111.7321277,
-  "John Lewis": 1798320111.7321007,
-  "Toytown": 1798320111.6621857,
-  "Urban Outfitters": 1798320111.6638103
+  "Austins": 1798320571.6153362,
+  "Hobbycraft": 1798320571.6148376,
+  "John Lewis": 1798320571.6148126,
+  "Toytown": 1798320571.582886,
+  "Urban Outfitters": 1798320571.5845134
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
