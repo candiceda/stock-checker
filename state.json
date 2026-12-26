@@ -1,5 +1,6 @@
 {
  "announced": {
+  "listing|Plush Paradise|needoh niceberg glitter & glow super fidget sensory toy approx 3.25 inch (x1 supplied)": 1798320111.6639636,
   "listing|Tinker & Tot|dream drop needoh": 1798282331.1667848,
   "listing|Tinker & Tot|hot shots teenie needoh - pack of 4": 1798281518.4681852,
   "listing|Tinker & Tot|nice-sicle ice lolly needoh": 1798281395.4612975,
@@ -307,7 +308,9 @@
    "needoh-advent-calendar-2025",
    "teeny-jack-glow-lanterns-pack-of-three-needoh"
   ],
-  "Plush Paradise": [],
+  "Plush Paradise": [
+   "needoh-niceberg-glitter-glow-super-fidget-sensory-toy"
+  ],
   "Polhill Garden Centre": [],
   "Rainbow Nation": [],
   "Roskai": [
@@ -441,11 +444,11 @@
  },
  "full_scan_slot": 999066,
  "last_checked": {
-  "Austins": 1798319640.5847297,
-  "Hobbycraft": 1798319640.5844572,
-  "John Lewis": 1798319640.58445,
-  "Toytown": 1798319640.5832171,
-  "Urban Outfitters": 1798319640.5840957
+  "Austins": 1798320111.7324214,
+  "Hobbycraft": 1798320111.7321277,
+  "John Lewis": 1798320111.7321007,
+  "Toytown": 1798320111.6621857,
+  "Urban Outfitters": 1798320111.6638103
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -6976,6 +6979,13 @@
    "price": "£8.99",
    "title": "NeeDoh Gumdrop Sensory Fidget Toy (x1 Supplied) Approx 2.25 Inch – Limited to x1 Colour per Customer/Household",
    "url": "https://plushparadise.co.uk/products/needoh-gumdrop-sensory-fidget-toy"
+  },
+  "Plush Paradise|needoh-niceberg-glitter-glow-super-fidget-sensory-toy": {
+   "available": false,
+   "options": {},
+   "price": "£14.99",
+   "title": "NeeDoh Niceberg Glitter & Glow Super Fidget Sensory Toy Approx 3.25 Inch (x1 Supplied)",
+   "url": "https://plushparadise.co.uk/products/needoh-niceberg-glitter-glow-super-fidget-sensory-toy"
   },
   "Plush Paradise|needoh-niceberg-super-fidget-sensory-toy-blue": {
    "available": false,
