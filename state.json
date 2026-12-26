@@ -25,7 +25,8 @@
   "stock|Tinker & Tot|dream drop needoh": 1798282672.046575,
   "stock|Tinker & Tot|hot shots teenie needoh - pack of 4": 1798282672.1583772,
   "stock|Tinker & Tot|nice-sicle ice lolly needoh": 1798282672.2670984,
-  "stock|Tinker & Tot|peace o' cake needoh": 1798282672.381103
+  "stock|Tinker & Tot|peace o' cake needoh": 1798282672.381103,
+  "stock|Urban Outfitters|needoh nice cube": 1798285992.8379889
  },
  "baselined": [
   "Bigjigs Toys",
@@ -441,19 +442,15 @@
    "since": 1796484082.755796,
    "warned": true
   },
-  "Urban Outfitters": {
-   "since": 1798285053.5184624,
-   "warned": false
-  },
   "Waterstones": 2
  },
  "full_scan_slot": 999047,
  "last_checked": {
-  "Austins": 1798285515.9118335,
-  "Hobbycraft": 1798285515.9115546,
-  "John Lewis": 1798285515.911547,
-  "Toytown": 1798285515.90996,
-  "Urban Outfitters": 1798285515.9111197
+  "Austins": 1798285993.0845451,
+  "Hobbycraft": 1798285993.0843086,
+  "John Lewis": 1798285993.0842972,
+  "Toytown": 1798285992.8368485,
+  "Urban Outfitters": 1798285992.8379645
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -9304,7 +9301,7 @@
   },
   "Urban Outfitters|https://www.urbanoutfitters.com/en-gb/shop/needoh-advent-calender": {
    "available": false,
-   "price": "£30",
+   "price": "£15",
    "title": "NeeDoh Advent Calender",
    "url": "https://www.urbanoutfitters.com/en-gb/shop/needoh-advent-calender"
   },
@@ -9315,15 +9312,15 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/needoh-dream-drop-fidget-toy"
   },
   "Urban Outfitters|https://www.urbanoutfitters.com/en-gb/shop/needoh-nice-cube": {
-   "available": false,
+   "available": true,
    "price": "£8",
-   "title": "Needoh Nice Cube",
+   "title": "NeeDoh Nice Cube",
    "url": "https://www.urbanoutfitters.com/en-gb/shop/needoh-nice-cube"
   },
   "Urban Outfitters|https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube": {
    "available": false,
    "price": "£14",
-   "title": "Niceberg NeeDoh Cube",
+   "title": "NeeDoh Niceberg Cube",
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
