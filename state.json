@@ -1,5 +1,6 @@
 {
  "announced": {
+  "listing|Tinker & Tot|nice-sicle ice lolly needoh": 1798281395.4612975,
   "listing|Tinker & Tot|peace o' cake needoh": 1798281272.2937381,
   "stock|Bigjigs Toys|needoh gumdrop super solid squish sweet themed hard squeeze fidget toy": 1798208646.2179925,
   "stock|Bigjigs Toys|needoh nice cube swirl fidget toy - damaged box": 1798162534.5049913,
@@ -357,7 +358,8 @@
   ],
   "The Kid Collective": [],
   "Tinker & Tot": [
-   "peace-o-cake-needoh"
+   "peace-o-cake-needoh",
+   "nice-sicle-ice-lolly-needoh-1"
   ],
   "Toy Barnhaus": [
    "nee-doh-nice-ice-cube-baby"
@@ -8870,6 +8872,13 @@
    "title": "Nice-Sicle Ice Lolly NeeDoh",
    "url": "https://tinkerandtot.co.uk/products/nice-sicle-ice-lolly-needoh"
   },
+  "Tinker & Tot|nice-sicle-ice-lolly-needoh-1": {
+   "available": false,
+   "options": {},
+   "price": "£11.00",
+   "title": "Nice-Sicle Ice Lolly NeeDoh",
+   "url": "https://tinkerandtot.co.uk/products/nice-sicle-ice-lolly-needoh-1"
+  },
   "Tinker & Tot|niceberg-glitter-glow-needoh": {
    "available": false,
    "options": {},
@@ -8894,7 +8903,7 @@
   "Tinker & Tot|peace-o-cake-needoh": {
    "available": false,
    "options": {},
-   "price": "£9.00",
+   "price": "£10.00",
    "title": "Peace O' Cake NeeDoh",
    "url": "https://tinkerandtot.co.uk/products/peace-o-cake-needoh"
   },
@@ -9269,5 +9278,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1798280155.8075745
+ "saved_at": 1798281395.565557
 }
