@@ -434,11 +434,11 @@
  },
  "full_scan_slot": 999034,
  "last_checked": {
-  "Austins": 1798261295.3793817,
-  "Hobbycraft": 1798261295.3790712,
-  "John Lewis": 1798261295.379063,
-  "Toytown": 1798261295.377768,
-  "Urban Outfitters": 1798261295.3786886
+  "Austins": 1798261778.1585631,
+  "Hobbycraft": 1798261778.1583133,
+  "John Lewis": 1798261778.1583064,
+  "Toytown": 1798261778.157077,
+  "Urban Outfitters": 1798261778.157974
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -6412,14 +6412,14 @@
   "Learning Space|marbleez-needoh": {
    "available": false,
    "options": {},
-   "price": "£6.23",
+   "price": "£6.24",
    "title": "Marbleez Needoh (Sold Individually)",
    "url": "https://learningspace.co.uk/products/marbleez-needoh"
   },
   "Learning Space|needoh": {
    "available": false,
    "options": {},
-   "price": "£6.23",
+   "price": "£6.24",
    "title": "NeeDoh Classic Funky Fidget Toy",
    "url": "https://learningspace.co.uk/products/needoh"
   },
@@ -6447,14 +6447,14 @@
   "Learning Space|needoh-donut": {
    "available": false,
    "options": {},
-   "price": "£14.02",
+   "price": "£14.03",
    "title": "Needoh Donut",
    "url": "https://learningspace.co.uk/products/needoh-donut"
   },
   "Learning Space|needoh-golden-egg-hunt-fidget-set": {
    "available": false,
    "options": {},
-   "price": "£23.38",
+   "price": "£23.39",
    "title": "Needoh Golden Egg Hunt Fidget Set",
    "url": "https://learningspace.co.uk/products/needoh-golden-egg-hunt-fidget-set"
   },
@@ -6531,7 +6531,7 @@
   "Learning Space|teenie-singles-nice-ice-baby-needoh": {
    "available": false,
    "options": {},
-   "price": "£3.89",
+   "price": "£3.90",
    "title": "Teenie Nice Ice Baby NeeDoh – Mini Squishy Fidget Cube",
    "url": "https://learningspace.co.uk/products/teenie-singles-nice-ice-baby-needoh"
   },
@@ -7403,7 +7403,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£11.21",
+   "price": "£11.22",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -7438,7 +7438,7 @@
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£16.83",
+   "price": "£16.84",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
