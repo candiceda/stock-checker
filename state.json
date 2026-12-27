@@ -9,6 +9,7 @@
   "stock|Funky Fidgets|needoh fuzz ball - wonder waves (random colour)": 1798281536.3938925,
   "stock|Funky Fidgets|needoh jelly squish - jellyfish with glitter filling (assorted)": 1798281536.627328,
   "stock|Funky Fidgets|needoh nice-sicle": 1798281536.502931,
+  "stock|Funky Fidgets|needoh peace o’cake": 1798394628.9004366,
   "stock|JKDIRECT|needoh nice berg blue - damaged packaging": 1798281518.5812254,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798387131.0095594,
   "stock|Jadlam Toys|needoh squisher the reindoh - assorted": 1798388094.2849903,
@@ -493,7 +494,6 @@
   "Funhouse Toys|needoh-sploot-splat-3-pack": 1797786825.0502017,
   "Funhouse Toys|needoh-swirl-cube-set-of-4": 1798278407.360633,
   "Funky Fidgets|colour-change-needoh-1": 1797271299.8400183,
-  "Funky Fidgets|needoh-cake": 1798043990.1986618,
   "Funky Fidgets|needoh-cool-cats-4pack": 1797447750.1762626,
   "Funky Fidgets|needoh-dream-drop": 1798060383.5034716,
   "Funky Fidgets|needoh-fuzz-ball-wonder-waves": 1798287099.3695602,
@@ -740,9 +740,6 @@
   },
   "Funky Fidgets|colour-change-needoh-1": {
    "46160482599145": 1797271299.8400183
-  },
-  "Funky Fidgets|needoh-cake": {
-   "56633767002491": 1798043990.1986618
   },
   "Funky Fidgets|needoh-cool-cats-4pack": {
    "56110184300923": 1797447750.1762626
@@ -3242,8 +3239,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/halloween-bundle"
   },
   "Funky Fidgets|needoh-cake": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/56633767002491:1",
+   "options": {
+    "56633767002491": "Default Title"
+   },
    "price": "£11.00",
    "title": "NeeDoh Peace O’cake",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-cake"
