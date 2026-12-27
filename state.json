@@ -11,6 +11,7 @@
   "stock|Funky Fidgets|needoh jelly squish - jellyfish with glitter filling (assorted)": 1798281536.627328,
   "stock|Funky Fidgets|needoh nice-sicle": 1798281536.502931,
   "stock|JKDIRECT|needoh nice berg blue - damaged packaging": 1798281518.5812254,
+  "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798387131.0095594,
   "stock|Tinker & Tot|dream drop needoh": 1798282672.046575,
   "stock|Tinker & Tot|hot shots teenie needoh - pack of 4": 1798282672.1583772,
   "stock|Tinker & Tot|nice-sicle ice lolly needoh": 1798282672.2670984,
@@ -443,11 +444,11 @@
  },
  "full_scan_slot": 999103,
  "last_checked": {
-  "Austins": 1798386660.5225155,
-  "Hobbycraft": 1798386660.522222,
-  "John Lewis": 1798386660.5222104,
-  "Toytown": 1798386660.5205355,
-  "Urban Outfitters": 1798386660.5218098
+  "Austins": 1798387131.3922398,
+  "Hobbycraft": 1798387131.391908,
+  "John Lewis": 1798387131.3918974,
+  "Toytown": 1798387131.39032,
+  "Urban Outfitters": 1798387131.3914137
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -543,7 +544,6 @@
   "JKDIRECT|world-s-smallest-needoh": 1796870438.796866,
   "Jadlam Toys|needoh-niceberg-swirl-large-ice-cube-sensory-fidget-toy": 1797730197.5866013,
   "Jadlam Toys|needoh-polar-glow-penguins-squishy-sensory-toy": 1797753294.804324,
-  "Jadlam Toys|needoh-snow-ball-crunch-fidget-stress-toy": 1798110350.781204,
   "Jadlam Toys|needoh-teenie-nice-ice-baby-cube-bundle": 1797851622.9609177,
   "Jukupop|jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys": 1796984708.6565976,
   "Jukupop|needoh-colour-change-stress-ball-fidget-sensory-toy": 1797954737.5464559,
@@ -941,9 +941,6 @@
   },
   "Jadlam Toys|needoh-polar-glow-penguins-squishy-sensory-toy": {
    "54861305807185": 1797753294.804324
-  },
-  "Jadlam Toys|needoh-snow-ball-crunch-fidget-stress-toy": {
-   "52340200636753": 1798110350.781204
   },
   "Jadlam Toys|needoh-teenie-nice-ice-baby-cube-bundle": {
    "56415632294225": 1797851622.9609177
@@ -5954,8 +5951,11 @@
    "url": "https://www.jadlamracingmodels.com/products/needoh-snow-ball-crunch-cute-critters-bundle"
   },
   "Jadlam Toys|needoh-snow-ball-crunch-fidget-stress-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.jadlamracingmodels.com/cart/52340200636753:1",
+   "options": {
+    "52340200636753": "Default Title"
+   },
    "price": "£6.99",
    "title": "NeeDoh Snow Ball Crunch Fidget Stress Toy",
    "url": "https://www.jadlamracingmodels.com/products/needoh-snow-ball-crunch-fidget-stress-toy"
