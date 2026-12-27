@@ -10,6 +10,7 @@
   "stock|Funky Fidgets|needoh jelly squish - jellyfish with glitter filling (assorted)": 1798281536.627328,
   "stock|Funky Fidgets|needoh nice-sicle": 1798281536.502931,
   "stock|Funky Fidgets|needoh peace o’cake": 1798394628.9004366,
+  "stock|JKDIRECT|needoh hot shots teenie 4 pack": 1798396892.6116965,
   "stock|JKDIRECT|needoh nice berg blue - damaged packaging": 1798281518.5812254,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798387131.0095594,
   "stock|Jadlam Toys|needoh squisher the reindoh - assorted": 1798388094.2849903,
@@ -520,7 +521,6 @@
   "JKDIRECT|needoh-groovy-fruit": 1797588793.0090678,
   "JKDIRECT|needoh-gum-drop": 1797363726.45341,
   "JKDIRECT|needoh-gummy-bear": 1797245000.5738056,
-  "JKDIRECT|needoh-hot-shots-teenie-4-pack": 1798371160.5167775,
   "JKDIRECT|needoh-knittens": 1797588920.5208297,
   "JKDIRECT|needoh-mellow-mallow": 1797591192.8446596,
   "JKDIRECT|needoh-nice-berg": 1798281862.7767036,
@@ -854,9 +854,6 @@
   },
   "JKDIRECT|needoh-gummy-bear": {
    "55665639424327": 1797245000.5738056
-  },
-  "JKDIRECT|needoh-hot-shots-teenie-4-pack": {
-   "55646219239751": 1798371160.5167775
   },
   "JKDIRECT|needoh-knittens": {
    "55669341323591": 1797588920.5208297
@@ -4948,7 +4945,7 @@
    "available": false,
    "options": {},
    "price": "£2.00",
-   "title": "NeeDoh £1 DROP!! - Follow our TikTok @JKDIRECT - TONIGHT 6PM UK TIME 12/12",
+   "title": "NeeDoh £1 DROP!! - Follow our TikTok @JKDIRECT",
    "url": "https://jkdirectstore.com/products/needoh-1-drop"
   },
   "JKDIRECT|needoh-2026-advent-calendar-replacement-spare-items": {
@@ -5260,8 +5257,11 @@
    "url": "https://jkdirectstore.com/products/needoh-hot-shots-football-rare-discontinued"
   },
   "JKDIRECT|needoh-hot-shots-teenie-4-pack": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/55646219239751:1",
+   "options": {
+    "55646219239751": "Default Title"
+   },
    "price": "£20.00",
    "title": "NeeDoh Hot Shots Teenie 4 Pack",
    "url": "https://jkdirectstore.com/products/needoh-hot-shots-teenie-4-pack"
