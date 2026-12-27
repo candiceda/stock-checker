@@ -438,7 +438,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 999094,
+ "full_scan_slot": 999095,
  "last_checked": {
   "Austins": 1798370865.5810869,
   "Hobbycraft": 1798370865.5807724,
@@ -515,6 +515,7 @@
   "JKDIRECT|needoh-groovy-fruit": 1797588793.0090678,
   "JKDIRECT|needoh-gum-drop": 1797363726.45341,
   "JKDIRECT|needoh-gummy-bear": 1797245000.5738056,
+  "JKDIRECT|needoh-hot-shots-teenie-4-pack": 1798371160.5167775,
   "JKDIRECT|needoh-knittens": 1797588920.5208297,
   "JKDIRECT|needoh-mellow-mallow": 1797591192.8446596,
   "JKDIRECT|needoh-nice-berg": 1798281862.7767036,
@@ -847,6 +848,9 @@
   },
   "JKDIRECT|needoh-gummy-bear": {
    "55665639424327": 1797245000.5738056
+  },
+  "JKDIRECT|needoh-hot-shots-teenie-4-pack": {
+   "55646219239751": 1798371160.5167775
   },
   "JKDIRECT|needoh-knittens": {
    "55669341323591": 1797588920.5208297
@@ -5251,11 +5255,8 @@
    "url": "https://jkdirectstore.com/products/needoh-hot-shots-football-rare-discontinued"
   },
   "JKDIRECT|needoh-hot-shots-teenie-4-pack": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55646219239751:1",
-   "options": {
-    "55646219239751": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£20.00",
    "title": "NeeDoh Hot Shots Teenie 4 Pack",
    "url": "https://jkdirectstore.com/products/needoh-hot-shots-teenie-4-pack"
