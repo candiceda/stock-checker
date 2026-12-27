@@ -12,6 +12,7 @@
   "stock|Funky Fidgets|needoh nice-sicle": 1798281536.502931,
   "stock|JKDIRECT|needoh nice berg blue - damaged packaging": 1798281518.5812254,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798387131.0095594,
+  "stock|Jadlam Toys|needoh squisher the reindoh - assorted": 1798388094.2849903,
   "stock|Tinker & Tot|dream drop needoh": 1798282672.046575,
   "stock|Tinker & Tot|hot shots teenie needoh - pack of 4": 1798282672.1583772,
   "stock|Tinker & Tot|nice-sicle ice lolly needoh": 1798282672.2670984,
@@ -444,11 +445,11 @@
  },
  "full_scan_slot": 999104,
  "last_checked": {
-  "Austins": 1798387624.8877382,
-  "Hobbycraft": 1798387624.8874495,
-  "John Lewis": 1798387624.8874347,
-  "Toytown": 1798387624.8860116,
-  "Urban Outfitters": 1798387624.8869612
+  "Austins": 1798388094.555392,
+  "Hobbycraft": 1798388094.555202,
+  "John Lewis": 1798388094.5551949,
+  "Toytown": 1798388094.5542107,
+  "Urban Outfitters": 1798388094.5549035
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -6009,8 +6010,11 @@
    "url": "https://www.jadlamracingmodels.com/products/needoh-squisher-the-reindoh-mystery-mix-bundle"
   },
   "Jadlam Toys|needoh-squisher-the-reindoh-squishy-sensory-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.jadlamracingmodels.com/cart/54861305872721:1",
+   "options": {
+    "54861305872721": "Default Title"
+   },
    "price": "£9.99",
    "title": "NeeDoh Squisher the Reindoh - Assorted",
    "url": "https://www.jadlamracingmodels.com/products/needoh-squisher-the-reindoh-squishy-sensory-toy"
