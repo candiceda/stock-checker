@@ -403,7 +403,7 @@
   "Hobbycraft": 1793217833.2333064,
   "Isaac's Treasures": 1797600711.8326614,
   "John Lewis": 1793217833.1281118,
-  "Plush Paradise": 1797619261.1722164,
+  "Plush Paradise": 1798390934.087157,
   "Toy-Box Hampshire": 1796870438.6679862,
   "Urban Outfitters": 1798320571.5845158
  },
@@ -431,7 +431,7 @@
   },
   "Plush Paradise": {
    "since": 1798379956.1454105,
-   "warned": false
+   "warned": true
   },
   "Toy-Box Hampshire": {
    "since": 1796484082.755796,
@@ -445,11 +445,11 @@
  },
  "full_scan_slot": 999105,
  "last_checked": {
-  "Austins": 1798390464.6652935,
-  "Hobbycraft": 1798390464.6649206,
-  "John Lewis": 1798390464.6649065,
-  "Toytown": 1798390464.6632934,
-  "Urban Outfitters": 1798390464.6643856
+  "Austins": 1798390934.3432477,
+  "Hobbycraft": 1798390934.3429437,
+  "John Lewis": 1798390934.3429253,
+  "Toytown": 1798390934.086033,
+  "Urban Outfitters": 1798390934.0870624
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
