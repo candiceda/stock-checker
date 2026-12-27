@@ -446,11 +446,11 @@
  },
  "full_scan_slot": 999118,
  "last_checked": {
-  "Austins": 1798412483.4117723,
-  "Hobbycraft": 1798412483.411347,
-  "John Lewis": 1798412483.4113307,
-  "Toytown": 1798412483.4092448,
-  "Urban Outfitters": 1798412483.4107242
+  "Austins": 1798412987.0210693,
+  "Hobbycraft": 1798412987.0207753,
+  "John Lewis": 1798412987.0207489,
+  "Toytown": 1798412987.0188155,
+  "Urban Outfitters": 1798412987.0201511
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -7474,7 +7474,7 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£9.13",
+   "price": "£9.12",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
@@ -7516,7 +7516,7 @@
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£9.13",
+   "price": "£9.12",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
