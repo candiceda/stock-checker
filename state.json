@@ -465,6 +465,7 @@
   "Bigjigs Toys|swirl-teenie-needoh-multipack-symptswnd": 1797415424.1200254,
   "Chocoloons|needoh-nice-berg-swirl-giant-marbled-fidget-cube": 1797551732.8246112,
   "Chocoloons|needoh-nice-cream-cone": 1798122725.41844,
+  "Chocoloons|needoh-nice-icle-squishy": 1798402012.0589578,
   "Chocoloons|nice-cube-swirl-needoh": 1797076054.504146,
   "Cloud Nine Boutique|needoh-classic-groovy-squishy-fidget-toy": 1797666362.2313585,
   "Cloud Nine Boutique|needoh-cool-cats-teenie-4-pack-squishy-fidget-toy": 1798225148.908183,
@@ -640,6 +641,9 @@
   },
   "Chocoloons|needoh-nice-cream-cone": {
    "60965070176640": 1798122725.41844
+  },
+  "Chocoloons|needoh-nice-icle-squishy": {
+   "60965083840896": 1798402012.0589578
   },
   "Chocoloons|nice-cube-swirl-needoh": {
    "56270510260608": 1797076054.504146
@@ -1990,11 +1994,8 @@
    "url": "https://chocoloonstoys.com/products/needoh-nice-cream-cone"
   },
   "Chocoloons|needoh-nice-icle-squishy": {
-   "available": true,
-   "checkout": "https://chocoloonstoys.com/cart/60965083840896:1",
-   "options": {
-    "60965083840896": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£9.00",
    "title": "NeeDoh Nice-icle Squishy",
    "url": "https://chocoloonstoys.com/products/needoh-nice-icle-squishy"
@@ -7468,7 +7469,7 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£9.12",
+   "price": "£9.13",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
@@ -7489,7 +7490,7 @@
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£11.73",
+   "price": "£11.74",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
@@ -7503,14 +7504,14 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.56",
+   "price": "£19.57",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£9.12",
+   "price": "£9.13",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
