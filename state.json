@@ -220,6 +220,7 @@
    "needoh-knittens",
    "needoh-mellow-mallow",
    "needoh-nice-berg",
+   "needoh-nice-berg-glitter-glow-random-colours",
    "needoh-nice-cream-cone",
    "needoh-nice-cube-blue",
    "needoh-nice-cube-glitter-glow",
@@ -265,8 +266,7 @@
    "speks-gump-tree",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh",
-   "needoh-nice-berg-glitter-glow-random-colours"
+   "world-s-smallest-needoh"
   ],
   "Jadlam Toys": [
    "needoh-teenie-nice-ice-baby-cube-bundle"
@@ -434,7 +434,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 999145,
+ "full_scan_slot": 999146,
  "last_checked": {
   "Austins": 1798462674.6735654,
   "Hobbycraft": 1798462674.6732202,
