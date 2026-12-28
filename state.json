@@ -815,7 +815,8 @@
    "52568052138312": 1797775860.4761631
   },
   "Giftology|stress-ball-nice-cube-swirl-fidget-toy-individual-needoh": {
-   "51469369180488": 1798200439.1708052
+   "51469369180488": 1798200439.1708052,
+   "53108061667656": 1798445241.1977417
   },
   "Giftology|stress-ball-nice-icle-ice-lolly-individual-multi-needoh": {
    "53922536653128": 1798029949.6045318,
@@ -3650,8 +3651,7 @@
    "checkout": "https://giftology-uk.com/cart/51469369213256:1",
    "options": {
     "51469369213256": "Orange",
-    "51469369278792": "Pink",
-    "53108061667656": "Green"
+    "51469369278792": "Pink"
    },
    "price": "£13.00",
    "title": "Stress Ball: Nice Cube Swirl - Fidget Toy Individual - Needoh",
@@ -5381,7 +5381,7 @@
     "55478227239239": "Pink",
     "55478227272007": "Purple"
    },
-   "price": "£14.00",
+   "price": "£13.00",
    "title": "NeeDoh Nice Ice Baby",
    "url": "https://jkdirectstore.com/products/needoh-nice-ice-baby"
   },
@@ -5634,14 +5634,14 @@
   "JKDIRECT|needoh-teenie-glow-in-the-dark": {
    "available": false,
    "options": {},
-   "price": "£14.00",
+   "price": "£13.00",
    "title": "NeeDoh Teenie Glow In The Dark",
    "url": "https://jkdirectstore.com/products/needoh-teenie-glow-in-the-dark"
   },
   "JKDIRECT|needoh-teenie-groovy-glob": {
    "available": false,
    "options": {},
-   "price": "£14.00",
+   "price": "£13.00",
    "title": "NeeDoh Teenie Groovy Glob",
    "url": "https://jkdirectstore.com/products/needoh-teenie-groovy-glob"
   },
@@ -7471,7 +7471,7 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£9.11",
+   "price": "£9.10",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
@@ -7485,14 +7485,14 @@
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£10.41",
+   "price": "£10.40",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£11.71",
+   "price": "£11.70",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
@@ -7506,21 +7506,21 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.53",
+   "price": "£19.51",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£9.11",
+   "price": "£9.10",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£10.41",
+   "price": "£10.40",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
@@ -8874,7 +8874,7 @@
   "Tinker & Tot|hot-shots-teenie-needoh-pack-of-5": {
    "available": false,
    "options": {},
-   "price": "£14.00",
+   "price": "£13.00",
    "title": "Hot Shots Teenie NeeDoh - Pack of 4",
    "url": "https://tinkerandtot.co.uk/products/hot-shots-teenie-needoh-pack-of-5"
   },
