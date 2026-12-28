@@ -4,6 +4,7 @@
   "stock|Chocoloons|needoh nice cream cone": 1798472375.8267398,
   "stock|Chocoloons|needoh nice-icle squishy": 1798472375.9517372,
   "stock|Funhouse Toys|needoh jelly squish - pink, blue or purple": 1798383560.2937255,
+  "stock|Funky Fidgets|needoh fuzz ball - wonder waves (random colour)": 1798480723.7105944,
   "stock|Funky Fidgets|needoh peace o’cake": 1798394628.9004366,
   "stock|JKDIRECT|needoh hot shots teenie 4 pack": 1798396892.6116965,
   "stock|JKDIRECT|needoh nice berg glitter & glow - random colours": 1798462326.1926622,
@@ -493,7 +494,6 @@
   "Funky Fidgets|needoh-cake": 1798394646.6102805,
   "Funky Fidgets|needoh-cool-cats-4pack": 1797447750.1762626,
   "Funky Fidgets|needoh-dream-drop": 1798060383.5034716,
-  "Funky Fidgets|needoh-fuzz-ball-wonder-waves": 1798287099.3695602,
   "Funky Fidgets|needoh-gum-drop": 1798133784.0088515,
   "Funky Fidgets|needoh-hotshot-4pack": 1798053636.7270498,
   "Funky Fidgets|needoh-jelly-squish-jellyfish-with-glitter-filling": 1798282273.3640056,
@@ -755,9 +755,6 @@
   },
   "Funky Fidgets|needoh-dream-drop": {
    "53480641954171": 1798060383.5034716
-  },
-  "Funky Fidgets|needoh-fuzz-ball-wonder-waves": {
-   "55591471153531": 1798287099.3695602
   },
   "Funky Fidgets|needoh-gum-drop": {
    "45727078875369": 1798133784.0088515
@@ -3275,8 +3272,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-dream-drop"
   },
   "Funky Fidgets|needoh-fuzz-ball-wonder-waves": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/55591471153531:1",
+   "options": {
+    "55591471153531": "Default Title"
+   },
    "price": "£11.00",
    "title": "NeeDoh Fuzz Ball - Wonder Waves (random colour)",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-fuzz-ball-wonder-waves"
