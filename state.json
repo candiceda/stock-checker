@@ -1,6 +1,8 @@
 {
  "announced": {
   "listing|Plush Paradise|needoh niceberg glitter & glow super fidget sensory toy approx 3.25 inch (x1 supplied)": 1798320111.6639636,
+  "stock|Chocoloons|needoh nice cream cone": 1798472375.8267398,
+  "stock|Chocoloons|needoh nice-icle squishy": 1798472375.9517372,
   "stock|Funhouse Toys|needoh jelly squish - pink, blue or purple": 1798383560.2937255,
   "stock|Funky Fidgets|needoh peace o’cake": 1798394628.9004366,
   "stock|JKDIRECT|needoh hot shots teenie 4 pack": 1798396892.6116965,
@@ -454,8 +456,6 @@
   "Bigjigs Toys|retail-nice-cube-swirl-needoh-damaged-box": 1798175762.5848558,
   "Bigjigs Toys|swirl-teenie-needoh-multipack-symptswnd": 1797415424.1200254,
   "Chocoloons|needoh-nice-berg-swirl-giant-marbled-fidget-cube": 1797551732.8246112,
-  "Chocoloons|needoh-nice-cream-cone": 1798122725.41844,
-  "Chocoloons|needoh-nice-icle-squishy": 1798402012.0589578,
   "Chocoloons|nice-cube-swirl-needoh": 1797076054.504146,
   "Cloud Nine Boutique|needoh-classic-groovy-squishy-fidget-toy": 1797666362.2313585,
   "Cloud Nine Boutique|needoh-cool-cats-teenie-4-pack-squishy-fidget-toy": 1798225148.908183,
@@ -630,12 +630,6 @@
   },
   "Chocoloons|needoh-nice-berg-swirl-giant-marbled-fidget-cube": {
    "57506657501568": 1797551732.8246112
-  },
-  "Chocoloons|needoh-nice-cream-cone": {
-   "60965070176640": 1798122725.41844
-  },
-  "Chocoloons|needoh-nice-icle-squishy": {
-   "60965083840896": 1798402012.0589578
   },
   "Chocoloons|nice-cube-swirl-needoh": {
    "56270510260608": 1797076054.504146
@@ -1986,15 +1980,21 @@
    "url": "https://chocoloonstoys.com/products/needoh-nice-berg-swirl-giant-marbled-fidget-cube"
   },
   "Chocoloons|needoh-nice-cream-cone": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://chocoloonstoys.com/cart/60965070176640:1",
+   "options": {
+    "60965070176640": "Default Title"
+   },
    "price": "£9.00",
    "title": "NeeDoh Nice Cream Cone",
    "url": "https://chocoloonstoys.com/products/needoh-nice-cream-cone"
   },
   "Chocoloons|needoh-nice-icle-squishy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://chocoloonstoys.com/cart/60965083840896:1",
+   "options": {
+    "60965083840896": "Default Title"
+   },
    "price": "£9.00",
    "title": "NeeDoh Nice-icle Squishy",
    "url": "https://chocoloonstoys.com/products/needoh-nice-icle-squishy"
