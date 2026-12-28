@@ -4,6 +4,7 @@
   "stock|Funhouse Toys|needoh jelly squish - pink, blue or purple": 1798383560.2937255,
   "stock|Funky Fidgets|needoh peace o’cake": 1798394628.9004366,
   "stock|JKDIRECT|needoh hot shots teenie 4 pack": 1798396892.6116965,
+  "stock|JKDIRECT|needoh nice berg glitter & glow - random colours": 1798462326.1926622,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798387131.0095594,
   "stock|Jadlam Toys|needoh squisher the reindoh - assorted": 1798388094.2849903,
   "stock|Toy Barnhaus|needoh - nice ice cube baby (random colour)": 1798456197.3099072
@@ -264,7 +265,8 @@
    "speks-gump-tree",
    "untitled-30-oct-at-15-03",
    "untitled-30-oct-at-20-33",
-   "world-s-smallest-needoh"
+   "world-s-smallest-needoh",
+   "needoh-nice-berg-glitter-glow-random-colours"
   ],
   "Jadlam Toys": [
    "needoh-teenie-nice-ice-baby-cube-bundle"
@@ -5318,10 +5320,13 @@
    "url": "https://jkdirectstore.com/products/needoh-nice-berg"
   },
   "JKDIRECT|needoh-nice-berg-glitter-glow-random-colours": {
-   "available": false,
-   "options": {},
-   "price": "£67.00",
-   "title": "NeeDoh Nice Berg Glitter & Glow - Random Colours - PRE ORDER : Ships 7th December",
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56052166459719:1",
+   "options": {
+    "56052166459719": "Default Title"
+   },
+   "price": "£72.00",
+   "title": "NeeDoh Nice Berg Glitter & Glow - Random Colours",
    "url": "https://jkdirectstore.com/products/needoh-nice-berg-glitter-glow-random-colours"
   },
   "JKDIRECT|needoh-nice-berg-swirl-random-colour": {
