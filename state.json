@@ -6,10 +6,6 @@
   "stock|JKDIRECT|needoh hot shots teenie 4 pack": 1798396892.6116965,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798387131.0095594,
   "stock|Jadlam Toys|needoh squisher the reindoh - assorted": 1798388094.2849903,
-  "stock|Tinker & Tot|dream drop needoh": 1798282672.046575,
-  "stock|Tinker & Tot|hot shots teenie needoh - pack of 4": 1798282672.1583772,
-  "stock|Tinker & Tot|nice-sicle ice lolly needoh": 1798282672.2670984,
-  "stock|Tinker & Tot|peace o' cake needoh": 1798282672.381103,
   "stock|Urban Outfitters|needoh nice cube": 1798285992.8379889
  },
  "baselined": [
@@ -438,11 +434,11 @@
  },
  "full_scan_slot": 999141,
  "last_checked": {
-  "Austins": 1798455085.2457116,
-  "Hobbycraft": 1798455085.2453957,
-  "John Lewis": 1798455085.245368,
-  "Toytown": 1798455085.2435505,
-  "Urban Outfitters": 1798455085.244786
+  "Austins": 1798455557.1040046,
+  "Hobbycraft": 1798455557.103769,
+  "John Lewis": 1798455557.1037593,
+  "Toytown": 1798455557.1018286,
+  "Urban Outfitters": 1798455557.1032412
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
