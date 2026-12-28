@@ -438,15 +438,19 @@
    "since": 1796484082.755796,
    "warned": true
   },
+  "Urban Outfitters": {
+   "since": 1798440895.2269263,
+   "warned": false
+  },
   "Waterstones": 2
  },
  "full_scan_slot": 999133,
  "last_checked": {
-  "Austins": 1798440440.5742643,
-  "Hobbycraft": 1798440440.5740604,
-  "John Lewis": 1798440440.5740547,
-  "Toytown": 1798440440.572442,
-  "Urban Outfitters": 1798440440.573694
+  "Austins": 1798440895.2276974,
+  "Hobbycraft": 1798440895.2274606,
+  "John Lewis": 1798440895.2274404,
+  "Toytown": 1798440895.2257655,
+  "Urban Outfitters": 1798440895.2269206
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
