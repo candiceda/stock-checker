@@ -6,6 +6,7 @@
   "stock|JKDIRECT|needoh hot shots teenie 4 pack": 1798396892.6116965,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798387131.0095594,
   "stock|Jadlam Toys|needoh squisher the reindoh - assorted": 1798388094.2849903,
+  "stock|Toy Barnhaus|needoh - nice ice cube baby (random colour)": 1798456197.3099072,
   "stock|Urban Outfitters|needoh nice cube": 1798285992.8379889
  },
  "baselined": [
@@ -590,7 +591,6 @@
   "Tinker & Tot|hot-shots-teenie-needoh-pack-of-5": 1798282805.50619,
   "Tinker & Tot|nice-sicle-ice-lolly-needoh-1": 1798286615.294161,
   "Tinker & Tot|peace-o-cake-needoh": 1798282805.5061948,
-  "Toy Barnhaus|nee-doh-nice-ice-cube-baby": 1798411671.6517885,
   "Toys4you|needoh-fidget-toy-bundle-pack-of-5-sensory-stress-toys-perfect-christmas-gift-for-kids": 1798058946.5520508,
   "Toys4you|needoh-nice-berg-swirl-giant-marbled-fidget-cube": 1798212625.39442,
   "Toys4you|needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy": 1797729730.928571,
@@ -1141,9 +1141,6 @@
   },
   "Tinker & Tot|peace-o-cake-needoh": {
    "61375578276185": 1798282805.5061948
-  },
-  "Toy Barnhaus|nee-doh-nice-ice-cube-baby": {
-   "54168678957382": 1798411671.6517885
   },
   "Toys4you|needoh-fidget-toy-bundle-pack-of-5-sensory-stress-toys-perfect-christmas-gift-for-kids": {
    "65236285948234": 1798058946.5520508
@@ -7463,7 +7460,7 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£9.10",
+   "price": "£9.11",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
@@ -7477,14 +7474,14 @@
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£10.40",
+   "price": "£10.41",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£11.70",
+   "price": "£11.71",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
@@ -7498,21 +7495,21 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.51",
+   "price": "£19.53",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£9.10",
+   "price": "£9.11",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£10.40",
+   "price": "£10.41",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
@@ -8983,8 +8980,11 @@
    "url": "https://tinkerandtot.co.uk/products/teenie-nice-ice-baby-needoh-1"
   },
   "Toy Barnhaus|nee-doh-nice-ice-cube-baby": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://www.toybarnhaus.co.uk/cart/54168678957382:1",
+   "options": {
+    "54168678957382": "Default Title"
+   },
    "price": "£2.75",
    "title": "NeeDoh - Nice Ice Cube Baby (Random Colour)",
    "url": "https://www.toybarnhaus.co.uk/products/nee-doh-nice-ice-cube-baby"
