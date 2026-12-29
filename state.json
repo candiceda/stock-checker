@@ -2,6 +2,7 @@
  "announced": {
   "stock|Chocoloons|needoh nice cream cone": 1798472375.8267398,
   "stock|Chocoloons|needoh nice-icle squishy": 1798472375.9517372,
+  "stock|Funhouse Toys|needoh jelly squish - pink, blue or purple": 1798582374.320101,
   "stock|Funhouse Toys|needoh nice-sicle squish - one picked at random (colours vary)": 1798582248.260547,
   "stock|Funky Fidgets|needoh fuzz ball - wonder waves (random colour)": 1798480723.7105944,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1798540210.4600205,
@@ -485,7 +486,6 @@
   "Fidget Fables|scrunchems-marshmallow-squishy": 1796870438.6671174,
   "Funhouse Toys|needoh-cool-cats-teenie-velvet-squeeze-mini-cat-fidget-toy-4-pack": 1797437672.9484777,
   "Funhouse Toys|needoh-glitter-and-glow-nice-berg-choice-of-3-colours": 1798197524.9981205,
-  "Funhouse Toys|needoh-jelly-squish-pink-blue-or-purple": 1798383924.151716,
   "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": 1797801721.299034,
   "Funhouse Toys|needoh-nice-cream-cone-3-pack-one-of-each-colour": 1797723106.9588282,
   "Funhouse Toys|needoh-nice-cream-squishy-fidget-toy-one-colour-picked-at-random": 1797980251.0890803,
@@ -720,11 +720,6 @@
    "61330676679001": 1798197524.9981205,
    "61330676711769": 1798197524.9981205,
    "61330676744537": 1798122725.4185336
-  },
-  "Funhouse Toys|needoh-jelly-squish-pink-blue-or-purple": {
-   "58533302534489": 1798383924.151716,
-   "58533302567257": 1798049939.093505,
-   "58533302600025": 1798049721.4208884
   },
   "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": {
    "61170979963225": 1797801475.415383,
@@ -3049,8 +3044,13 @@
    "url": "https://funhousetoys.co.uk/products/needoh-glitter-and-glow-nice-berg-choice-of-3-colours"
   },
   "Funhouse Toys|needoh-jelly-squish-pink-blue-or-purple": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funhousetoys.co.uk/cart/58533302534489:1",
+   "options": {
+    "58533302534489": "Purple",
+    "58533302567257": "Pink",
+    "58533302600025": "Blue"
+   },
    "price": "£8.99",
    "title": "Needoh Jelly Squish - Pink, Blue or Purple",
    "url": "https://funhousetoys.co.uk/products/needoh-jelly-squish-pink-blue-or-purple"
