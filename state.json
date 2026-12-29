@@ -555,6 +555,7 @@
   "Jukupop|needoh-glow-in-the-dark-sensory-fidget-toy-for-stress-relief": 1797872772.4451978,
   "Jukupop|needoh-nice-cube-candy-swirl-fidget-toy": 1796984088.382327,
   "Jukupop|needoh-rainboh-teenie-fidget-toy-stress-relief-toy-for-kids-adults-rainbow-set-of-6-sensory-balls": 1797601410.0644052,
+  "Jukupop|needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy": 1798558063.8878915,
   "Jukupop|needoh-teenie-fuzz-ball-multipack-sensory-fidget-toy": 1797329238.4965196,
   "Jukupop|needoh-teenie-hot-shots-sports-themed-mini-fidget-toys-squishy-ball-fidget-toy-for-stress-anxiety-focus-adhd-autism": 1797883694.3708184,
   "Jukupop|needoh®-nice-cream-cone-sensory-squishy-fidget-toy": 1797601635.1398046,
@@ -985,6 +986,9 @@
   },
   "Jukupop|needoh-rainboh-teenie-fidget-toy-stress-relief-toy-for-kids-adults-rainbow-set-of-6-sensory-balls": {
    "54400012943684": 1797601410.0644052
+  },
+  "Jukupop|needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy": {
+   "56734482923844": 1798558063.8878915
   },
   "Jukupop|needoh-teenie-fuzz-ball-multipack-sensory-fidget-toy": {
    "56734343299396": 1797329238.4965196
@@ -6295,11 +6299,8 @@
    "url": "https://jukupop.com/products/needoh-sploot-splat-squishy-fidget-toy-for-stress-anxiety-adhd-autism"
   },
   "Jukupop|needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy": {
-   "available": true,
-   "checkout": "https://jukupop.com/cart/56734482923844:1",
-   "options": {
-    "56734482923844": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£7.99",
    "title": "NeeDoh Teenie Fuzz Ball (3 Pack)- Mini Fuzzy Sensory Toy",
    "url": "https://jukupop.com/products/needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy"
