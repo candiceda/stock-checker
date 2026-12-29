@@ -529,6 +529,7 @@
   "JKDIRECT|needoh-squisher-the-reindoh-bundle-w-sticker-pack-blue": 1797628497.6251087,
   "JKDIRECT|needoh-stack-pack-pink-us-exclusive": 1797609671.2803245,
   "JKDIRECT|needoh-sugar-skull-cats": 1797552074.1735299,
+  "JKDIRECT|needoh-super-fuzzball": 1798571819.6363063,
   "JKDIRECT|needoh-swirl-4-pack": 1797242640.4658148,
   "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
   "JKDIRECT|needoh-teenie-cool-cats-3-pack": 1797267983.6038742,
@@ -903,7 +904,8 @@
   },
   "JKDIRECT|needoh-super-fuzzball": {
    "55500721291591": 1797428364.028126,
-   "55500721324359": 1797723324.2439747
+   "55500721324359": 1797723324.2439747,
+   "55500721357127": 1798571819.6363063
   },
   "JKDIRECT|needoh-swirl-4-pack": {
    "55286519267655": 1797242640.4658148
@@ -5524,11 +5526,8 @@
    "url": "https://jkdirectstore.com/products/needoh-sugar-skull-cats"
   },
   "JKDIRECT|needoh-super-fuzzball": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55500721357127:1",
-   "options": {
-    "55500721357127": "Green"
-   },
+   "available": false,
+   "options": {},
    "price": "£46.00",
    "title": "NeeDoh Super Fuzzball",
    "url": "https://jkdirectstore.com/products/needoh-super-fuzzball"
