@@ -440,11 +440,11 @@
  },
  "full_scan_slot": 999182,
  "last_checked": {
-  "Austins": 1798527776.5148232,
-  "Hobbycraft": 1798527776.514629,
-  "John Lewis": 1798527776.5146236,
-  "Toytown": 1798527776.5136292,
-  "Urban Outfitters": 1798527776.5143793
+  "Austins": 1798528243.1070917,
+  "Hobbycraft": 1798528243.1068294,
+  "John Lewis": 1798528243.1068208,
+  "Toytown": 1798528243.1057281,
+  "Urban Outfitters": 1798528243.1065006
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -7454,7 +7454,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£7.81",
+   "price": "£7.80",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -7482,14 +7482,14 @@
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£10.42",
+   "price": "£10.41",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£11.72",
+   "price": "£11.71",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
@@ -7503,7 +7503,7 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.54",
+   "price": "£19.53",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
@@ -7517,7 +7517,7 @@
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£10.42",
+   "price": "£10.41",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
@@ -9195,7 +9195,7 @@
   "Toys4you|needoh-nice-berg-swirl-giant-marbled-fidget-cube": {
    "available": false,
    "options": {},
-   "price": "£44.00",
+   "price": "£43.00",
    "title": "NeeDoh Nice Berg Swirl Giant Marbled Fidget Cube (Random Colour Supplied)",
    "url": "https://www.toys4you.co.uk/products/needoh-nice-berg-swirl-giant-marbled-fidget-cube"
   },
