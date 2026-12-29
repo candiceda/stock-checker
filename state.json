@@ -593,6 +593,7 @@
   "The Kid Collective|needoh-hot-shots-teenie-multi-pack": 1797935860.9380658,
   "The Kid Collective|needoh-mello-mallo": 1797936107.5038707,
   "The Kid Collective|needoh-nice-icle": 1797851144.5237982,
+  "The Kid Collective|needoh-niceberg-glitter-glow": 1798540813.3939378,
   "Tinker & Tot|dream-drop-needoh": 1798293695.9285114,
   "Tinker & Tot|hot-shots-teenie-needoh-pack-of-5": 1798282805.50619,
   "Tinker & Tot|nice-sicle-ice-lolly-needoh-1": 1798286615.294161,
@@ -1124,6 +1125,9 @@
   },
   "The Kid Collective|needoh-nice-icle": {
    "57784492720463": 1797851144.5237982
+  },
+  "The Kid Collective|needoh-niceberg-glitter-glow": {
+   "56853088862543": 1798540813.3939378
   },
   "Tinker & Tot|dream-drop-needoh": {
    "61375792808281": 1798293695.9285114
@@ -8589,11 +8593,8 @@
    "url": "https://thekidcollective.co.uk/products/needoh-nice-icle"
   },
   "The Kid Collective|needoh-niceberg-glitter-glow": {
-   "available": true,
-   "checkout": "https://thekidcollective.co.uk/cart/56853088862543:1",
-   "options": {
-    "56853088862543": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£12.95",
    "title": "NeeDoh Niceberg Glitter & Glow",
    "url": "https://thekidcollective.co.uk/products/needoh-niceberg-glitter-glow"
