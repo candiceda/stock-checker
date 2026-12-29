@@ -13,7 +13,7 @@
   "stock|Jukupop|needoh teenie fuzz ball (3 pack)- mini fuzzy sensory toy": 1798557873.6817498,
   "stock|Jukupop|needoh® nice-sicle": 1798488743.7923176,
   "stock|The Kid Collective|needoh jelly squish": 1798540342.5708716,
-  "stock|The Kid Collective|needoh niceberg glitter & glow": 1798540342.67979,
+  "stock|The Kid Collective|needoh niceberg glitter & glow": 1798558611.6684334,
   "stock|The Kid Collective|needoh teenie nice ice baby": 1798540342.460478,
   "stock|Toy Barnhaus|needoh - nice ice cube baby (random colour)": 1798456197.3099072
  },
@@ -596,7 +596,6 @@
   "The Kid Collective|needoh-jelly-squish": 1798546419.9861994,
   "The Kid Collective|needoh-mello-mallo": 1797936107.5038707,
   "The Kid Collective|needoh-nice-icle": 1797851144.5237982,
-  "The Kid Collective|needoh-niceberg-glitter-glow": 1798540813.3939378,
   "Tinker & Tot|dream-drop-needoh": 1798293695.9285114,
   "Tinker & Tot|hot-shots-teenie-needoh-pack-of-5": 1798282805.50619,
   "Tinker & Tot|nice-sicle-ice-lolly-needoh-1": 1798286615.294161,
@@ -1138,9 +1137,6 @@
   },
   "The Kid Collective|needoh-nice-icle": {
    "57784492720463": 1797851144.5237982
-  },
-  "The Kid Collective|needoh-niceberg-glitter-glow": {
-   "56853088862543": 1798540813.3939378
   },
   "Tinker & Tot|dream-drop-needoh": {
    "61375792808281": 1798293695.9285114
@@ -8596,8 +8592,11 @@
    "url": "https://thekidcollective.co.uk/products/needoh-nice-icle"
   },
   "The Kid Collective|needoh-niceberg-glitter-glow": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thekidcollective.co.uk/cart/56853088862543:1",
+   "options": {
+    "56853088862543": "Default Title"
+   },
    "price": "£12.95",
    "title": "NeeDoh Niceberg Glitter & Glow",
    "url": "https://thekidcollective.co.uk/products/needoh-niceberg-glitter-glow"
@@ -9342,5 +9341,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1798557382.425041
+ "saved_at": 1798558611.8017108
 }
