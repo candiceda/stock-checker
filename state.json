@@ -2,6 +2,7 @@
  "announced": {
   "stock|Chocoloons|needoh nice cream cone": 1798472375.8267398,
   "stock|Chocoloons|needoh nice-icle squishy": 1798472375.9517372,
+  "stock|Funhouse Toys|needoh nice-sicle squish - one picked at random (colours vary)": 1798582248.260547,
   "stock|Funky Fidgets|needoh fuzz ball - wonder waves (random colour)": 1798480723.7105944,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1798540210.4600205,
   "stock|JKDIRECT|needoh nice berg glitter & glow - random colours": 1798462326.1926622,
@@ -440,11 +441,11 @@
  },
  "full_scan_slot": 999212,
  "last_checked": {
-  "Austins": 1798581761.6583762,
-  "Hobbycraft": 1798581761.65792,
-  "John Lewis": 1798581761.6578856,
-  "Toytown": 1798581761.6566677,
-  "Urban Outfitters": 1798581761.6575465
+  "Austins": 1798582248.4414747,
+  "Hobbycraft": 1798582248.441188,
+  "John Lewis": 1798582248.4411776,
+  "Toytown": 1798582248.2597241,
+  "Urban Outfitters": 1798582248.4406471
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -488,7 +489,6 @@
   "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": 1797801721.299034,
   "Funhouse Toys|needoh-nice-cream-cone-3-pack-one-of-each-colour": 1797723106.9588282,
   "Funhouse Toys|needoh-nice-cream-squishy-fidget-toy-one-colour-picked-at-random": 1797980251.0890803,
-  "Funhouse Toys|needoh-nice-sicle": 1798413113.478274,
   "Funhouse Toys|needoh-sploot-splat-3-pack": 1797786825.0502017,
   "Funhouse Toys|needoh-swirl-cube-set-of-4": 1798278407.360633,
   "Funky Fidgets|colour-change-needoh-1": 1797271299.8400183,
@@ -736,9 +736,6 @@
   },
   "Funhouse Toys|needoh-nice-cream-squishy-fidget-toy-one-colour-picked-at-random": {
    "61058977956185": 1797980251.0890803
-  },
-  "Funhouse Toys|needoh-nice-sicle": {
-   "58719802098009": 1798413113.478274
   },
   "Funhouse Toys|needoh-sploot-splat-3-pack": {
    "61202476106073": 1797786825.0502017
@@ -3108,8 +3105,11 @@
    "url": "https://funhousetoys.co.uk/products/needoh-nice-ice-baby-fidget-toy-4-pack"
   },
   "Funhouse Toys|needoh-nice-sicle": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funhousetoys.co.uk/cart/58719802098009:1",
+   "options": {
+    "58719802098009": "Default Title"
+   },
    "price": "£8.99",
    "title": "NeeDoh Nice-Sicle Squish - ONE PICKED AT RANDOM (Colours vary)",
    "url": "https://funhousetoys.co.uk/products/needoh-nice-sicle"
