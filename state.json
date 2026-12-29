@@ -442,11 +442,11 @@
  },
  "full_scan_slot": 999202,
  "last_checked": {
-  "Austins": 1798564131.4146633,
-  "Hobbycraft": 1798564131.414346,
-  "John Lewis": 1798564131.4143353,
-  "Toytown": 1798564131.4130833,
-  "Urban Outfitters": 1798564131.41388
+  "Austins": 1798564596.2690616,
+  "Hobbycraft": 1798564596.2685342,
+  "John Lewis": 1798564596.268521,
+  "Toytown": 1798564596.2670615,
+  "Urban Outfitters": 1798564596.2680771
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -569,6 +569,7 @@
   "Roskai|christmas-mixed-squishy-bundle-including-needoh-christmas-themed-5-items-in-total": 1797459994.6759527,
   "Roskai|needoh-nice-cream-cone-sensory-fidget": 1797459523.3104208,
   "Roskai|needoh-peace-o-cake-sensory-fidget": 1797459523.3104224,
+  "Roskai|sensory-fidgets-bundle-including-1-random-needoh": 1798564596.2671444,
   "Science Museum Shop|needoh-niceberg": 1796905876.6355236,
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": 1797522147.1008239,
   "Scribbler|needoh-nice-cube-stress-ball": 1797533456.7907894,
@@ -1047,6 +1048,8 @@
    "68106524655931": 1797866136.9945288,
    "68106524688699": 1798051979.774097,
    "68106524721467": 1797799218.6220932,
+   "68106529767739": 1798564596.2671444,
+   "68106529800507": 1798564596.2671444,
    "68197371740475": 1797235503.675586,
    "68197371773243": 1797953763.254189,
    "68197371806011": 1797835891.3941689,
@@ -7349,12 +7352,8 @@
    "url": "https://roskai.com/products/scrunchems-marshmallow-squishy"
   },
   "Roskai|sensory-fidgets-bundle-including-1-random-needoh": {
-   "available": true,
-   "checkout": "https://roskai.com/cart/68106529800507:1",
-   "options": {
-    "68106529767739": "5 piece bundle boys (ice cream sundae orange)",
-    "68106529800507": "5 piece bundle boys (ice cream sundae blue)"
-   },
+   "available": false,
+   "options": {},
    "price": "£19.99",
    "title": "Roskai Sensory Squishy Fidgets Bundle including 1 Random Needoh",
    "url": "https://roskai.com/products/sensory-fidgets-bundle-including-1-random-needoh"
