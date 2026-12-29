@@ -3,7 +3,6 @@
   "stock|Chocoloons|needoh nice cream cone": 1798472375.8267398,
   "stock|Chocoloons|needoh nice-icle squishy": 1798472375.9517372,
   "stock|Funky Fidgets|needoh fuzz ball - wonder waves (random colour)": 1798480723.7105944,
-  "stock|Funky Fidgets|needoh peace o’cake": 1798394628.9004366,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1798540210.4600205,
   "stock|JKDIRECT|needoh hot shots teenie 4 pack": 1798396892.6116965,
   "stock|JKDIRECT|needoh nice berg glitter & glow - random colours": 1798462326.1926622,
@@ -440,13 +439,13 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 999203,
+ "full_scan_slot": 999204,
  "last_checked": {
-  "Austins": 1798566955.7876222,
-  "Hobbycraft": 1798566955.787439,
-  "John Lewis": 1798566955.787433,
-  "Toytown": 1798566955.786316,
-  "Urban Outfitters": 1798566955.787176
+  "Austins": 1798567444.866181,
+  "Hobbycraft": 1798567444.8659203,
+  "John Lewis": 1798567444.8659108,
+  "Toytown": 1798567444.8647318,
+  "Urban Outfitters": 1798567444.865524
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
