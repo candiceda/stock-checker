@@ -12,6 +12,9 @@
   "stock|Jadlam Toys|needoh squisher the reindoh - assorted": 1798388094.2849903,
   "stock|Jukupop|needoh nice berg 3.5\" - swirl - glitter & glow - jumbo nice cube blue - sensory squishy fidget toy for stress relief": 1798488743.7451556,
   "stock|Jukupop|needoh® nice-sicle": 1798488743.7923176,
+  "stock|The Kid Collective|needoh jelly squish": 1798540342.5708716,
+  "stock|The Kid Collective|needoh niceberg glitter & glow": 1798540342.67979,
+  "stock|The Kid Collective|needoh teenie nice ice baby": 1798540342.460478,
   "stock|Toy Barnhaus|needoh - nice ice cube baby (random colour)": 1798456197.3099072
  },
  "baselined": [
@@ -439,7 +442,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 999188,
+ "full_scan_slot": 999189,
  "last_checked": {
   "Austins": 1798540176.5012853,
   "Hobbycraft": 1798540176.5010076,
@@ -588,11 +591,8 @@
   "The Kid Collective|needoh-fuzz-ball-wonder-waves": 1797851623.1752548,
   "The Kid Collective|needoh-gumdrop": 1797936794.182119,
   "The Kid Collective|needoh-hot-shots-teenie-multi-pack": 1797935860.9380658,
-  "The Kid Collective|needoh-jelly-squish": 1797936453.7920048,
   "The Kid Collective|needoh-mello-mallo": 1797936107.5038707,
   "The Kid Collective|needoh-nice-icle": 1797851144.5237982,
-  "The Kid Collective|needoh-niceberg-glitter-glow": 1797936107.5038788,
-  "The Kid Collective|needoh-teenie-nice-ice-baby": 1797852733.8966143,
   "Tinker & Tot|dream-drop-needoh": 1798293695.9285114,
   "Tinker & Tot|hot-shots-teenie-needoh-pack-of-5": 1798282805.50619,
   "Tinker & Tot|nice-sicle-ice-lolly-needoh-1": 1798286615.294161,
@@ -1119,20 +1119,11 @@
   "The Kid Collective|needoh-hot-shots-teenie-multi-pack": {
    "56853137686863": 1797935860.9380658
   },
-  "The Kid Collective|needoh-jelly-squish": {
-   "56853220688207": 1797936453.7920048
-  },
   "The Kid Collective|needoh-mello-mallo": {
    "55094170845519": 1797936107.5038707
   },
   "The Kid Collective|needoh-nice-icle": {
    "57784492720463": 1797851144.5237982
-  },
-  "The Kid Collective|needoh-niceberg-glitter-glow": {
-   "56853088862543": 1797936107.5038788
-  },
-  "The Kid Collective|needoh-teenie-nice-ice-baby": {
-   "55094170321231": 1797852733.8966143
   },
   "Tinker & Tot|dream-drop-needoh": {
    "61375792808281": 1798293695.9285114
@@ -8532,8 +8523,11 @@
    "url": "https://thekidcollective.co.uk/products/needoh-hot-shots-teenie-multi-pack"
   },
   "The Kid Collective|needoh-jelly-squish": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thekidcollective.co.uk/cart/56853220688207:1",
+   "options": {
+    "56853220688207": "Default Title"
+   },
    "price": "£6.95",
    "title": "NeeDoh Jelly Squish",
    "url": "https://thekidcollective.co.uk/products/needoh-jelly-squish"
@@ -8595,8 +8589,11 @@
    "url": "https://thekidcollective.co.uk/products/needoh-nice-icle"
   },
   "The Kid Collective|needoh-niceberg-glitter-glow": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thekidcollective.co.uk/cart/56853088862543:1",
+   "options": {
+    "56853088862543": "Default Title"
+   },
    "price": "£12.95",
    "title": "NeeDoh Niceberg Glitter & Glow",
    "url": "https://thekidcollective.co.uk/products/needoh-niceberg-glitter-glow"
@@ -8665,8 +8662,11 @@
    "url": "https://thekidcollective.co.uk/products/needoh-teenie"
   },
   "The Kid Collective|needoh-teenie-nice-ice-baby": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://thekidcollective.co.uk/cart/55094170321231:1",
+   "options": {
+    "55094170321231": "Default Title"
+   },
    "price": "£2.95",
    "title": "NeeDoh Teenie Nice Ice Baby",
    "url": "https://thekidcollective.co.uk/products/needoh-teenie-nice-ice-baby"
