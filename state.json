@@ -2,7 +2,6 @@
  "announced": {
   "stock|Chocoloons|needoh nice cream cone": 1798472375.8267398,
   "stock|Chocoloons|needoh nice-icle squishy": 1798472375.9517372,
-  "stock|Funhouse Toys|needoh jelly squish - pink, blue or purple": 1798383560.2937255,
   "stock|Funky Fidgets|needoh fuzz ball - wonder waves (random colour)": 1798480723.7105944,
   "stock|Funky Fidgets|needoh peace o’cake": 1798394628.9004366,
   "stock|Funky Fidgets|needoh teenie fuzz ball": 1798540210.4600205,
@@ -444,11 +443,11 @@
  },
  "full_scan_slot": 999197,
  "last_checked": {
-  "Austins": 1798555925.4071765,
-  "Hobbycraft": 1798555925.4068522,
-  "John Lewis": 1798555925.4068272,
-  "Toytown": 1798555925.404954,
-  "Urban Outfitters": 1798555925.4062479
+  "Austins": 1798556406.4967043,
+  "Hobbycraft": 1798556406.4963017,
+  "John Lewis": 1798556406.4962804,
+  "Toytown": 1798556406.4943788,
+  "Urban Outfitters": 1798556406.4956841
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
