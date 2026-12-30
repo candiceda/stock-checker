@@ -442,11 +442,11 @@
  },
  "full_scan_slot": 999228,
  "last_checked": {
-  "Austins": 1798610404.8904877,
-  "Hobbycraft": 1798610404.8902943,
-  "John Lewis": 1798610404.890287,
-  "Toytown": 1798610404.8890674,
-  "Urban Outfitters": 1798610404.8899398
+  "Austins": 1798610922.147052,
+  "Hobbycraft": 1798610922.146729,
+  "John Lewis": 1798610922.1467092,
+  "Toytown": 1798610922.1448736,
+  "Urban Outfitters": 1798610922.1461189
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -7484,7 +7484,7 @@
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£10.37",
+   "price": "£10.38",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
@@ -7505,7 +7505,7 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.46",
+   "price": "£19.47",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
@@ -7519,7 +7519,7 @@
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£10.37",
+   "price": "£10.38",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
