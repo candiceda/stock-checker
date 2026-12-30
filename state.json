@@ -10,7 +10,7 @@
   "stock|JKDIRECT|needoh nice berg glitter & glow - random colours": 1798462326.1926622,
   "stock|Jukupop|needoh nice berg 3.5\" - swirl - glitter & glow - jumbo nice cube blue - sensory squishy fidget toy for stress relief": 1798488743.7451556,
   "stock|Jukupop|needoh teenie fuzz ball (3 pack)- mini fuzzy sensory toy": 1798575511.7825232,
-  "stock|Jukupop|needoh® nice-sicle": 1798575512.1564553,
+  "stock|Jukupop|needoh® nice-sicle": 1798625316.828798,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1798617361.4162824,
   "stock|The Kid Collective|needoh jelly squish": 1798540342.5708716,
   "stock|The Kid Collective|needoh niceberg glitter & glow": 1798558611.6684334,
@@ -558,7 +558,6 @@
   "Jukupop|needoh-teenie-fuzz-ball-multipack-sensory-fidget-toy": 1797329238.4965196,
   "Jukupop|needoh-teenie-hot-shots-sports-themed-mini-fidget-toys-squishy-ball-fidget-toy-for-stress-anxiety-focus-adhd-autism": 1797883694.3708184,
   "Jukupop|needoh®-nice-cream-cone-sensory-squishy-fidget-toy": 1797601635.1398046,
-  "Jukupop|needoh®-nice-sicle": 1798616769.9830232,
   "Jukupop|speks-gump-christmas-tree": 1796982196.3547282,
   "Jukupop|teenie-needoh-cool-cats-fidget-toy-set-pack-of-3-sensory-toy": 1797329176.2333179,
   "Jukupop|teenie-needoh-pack-of-3-squishy-fidget-sensory-balls-for-stress-relief": 1797972301.436939,
@@ -1000,8 +999,7 @@
   },
   "Jukupop|needoh®-nice-sicle": {
    "58022073762116": 1798591340.4836915,
-   "58022073794884": 1798586585.4830859,
-   "58022081593668": 1798616769.9830232
+   "58022073794884": 1798586585.4830859
   },
   "Jukupop|speks-gump-christmas-tree": {
    "57951782469956": 1796982196.3547282
@@ -6349,8 +6347,11 @@
    "url": "https://jukupop.com/products/needoh®-nice-cream-cone-sensory-squishy-fidget-toy"
   },
   "Jukupop|needoh®-nice-sicle": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jukupop.com/cart/58022081593668:1",
+   "options": {
+    "58022081593668": "Purple & Blue"
+   },
    "price": "£7.99",
    "title": "NeeDoh® Nice-sicle",
    "url": "https://jukupop.com/products/needoh®-nice-sicle"
