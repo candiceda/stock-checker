@@ -14,8 +14,7 @@
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1798617361.4162824,
   "stock|The Kid Collective|needoh jelly squish": 1798540342.5708716,
   "stock|The Kid Collective|needoh niceberg glitter & glow": 1798558611.6684334,
-  "stock|The Kid Collective|needoh teenie nice ice baby": 1798540342.460478,
-  "stock|Toy Barnhaus|needoh - nice ice cube baby (random colour)": 1798456197.3099072
+  "stock|The Kid Collective|needoh teenie nice ice baby": 1798540342.460478
  },
  "baselined": [
   "Bigjigs Toys",
@@ -436,15 +435,19 @@
    "since": 1796484082.755796,
    "warned": true
   },
+  "Urban Outfitters": {
+   "since": 1798629068.8179483,
+   "warned": false
+  },
   "Waterstones": 2
  },
  "full_scan_slot": 999238,
  "last_checked": {
-  "Austins": 1798628606.1324396,
-  "Hobbycraft": 1798628606.1320455,
-  "John Lewis": 1798628606.1320112,
-  "Toytown": 1798628606.0534723,
-  "Urban Outfitters": 1798628606.054605
+  "Austins": 1798629068.8187118,
+  "Hobbycraft": 1798629068.8182888,
+  "John Lewis": 1798629068.8182802,
+  "Toytown": 1798629068.8167744,
+  "Urban Outfitters": 1798629068.8179467
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
