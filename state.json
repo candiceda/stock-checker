@@ -1013,7 +1013,8 @@
    "57991083786564": 1797601410.0643804
   },
   "Jukupop|needoh®-nice-sicle": {
-   "58022073794884": 1798665592.8384497
+   "58022073794884": 1798665592.8384497,
+   "58022081593668": 1798667481.1596208
   },
   "Jukupop|speks-gump-christmas-tree": {
    "57951782469956": 1796982196.3547282
@@ -6369,8 +6370,7 @@
    "available": true,
    "checkout": "https://jukupop.com/cart/58022073762116:1",
    "options": {
-    "58022073762116": "Sunset Orange",
-    "58022081593668": "Purple & Blue"
+    "58022073762116": "Sunset Orange"
    },
    "price": "£7.99",
    "title": "NeeDoh® Nice-sicle",
