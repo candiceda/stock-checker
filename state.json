@@ -12,6 +12,7 @@
   "stock|Jukupop|needoh teenie fuzz ball (3 pack)- mini fuzzy sensory toy": 1798575511.7825232,
   "stock|Jukupop|needoh® classic groovy glob sensory stress ball": 1798661381.1182983,
   "stock|Jukupop|needoh® nice-sicle": 1798661346.899756,
+  "stock|Roskai|needoh nice-sicle squishy sensory fidget": 1798665700.414107,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1798632404.3510642,
   "stock|The Kid Collective|needoh jelly squish": 1798540342.5708716,
   "stock|The Kid Collective|needoh niceberg glitter & glow": 1798558611.6684334,
@@ -7264,8 +7265,13 @@
    "url": "https://roskai.com/products/needoh-nice-ice-baby-teenie-multipack-fidget-cube-toys-kids-sensory-ice-cubes"
   },
   "Roskai|needoh-nice-slice": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://roskai.com/cart/68455935803707:1",
+   "options": {
+    "68455935803707": "orangey pink",
+    "68455935836475": "pink at top",
+    "68455935869243": "pink at bottom"
+   },
    "price": "£7.99",
    "title": "NeeDoh Nice-sicle Squishy Sensory Fidget",
    "url": "https://roskai.com/products/needoh-nice-slice"
