@@ -562,6 +562,7 @@
   "Jukupop|needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy": 1798648826.202239,
   "Jukupop|needoh-teenie-fuzz-ball-multipack-sensory-fidget-toy": 1797329238.4965196,
   "Jukupop|needoh-teenie-hot-shots-sports-themed-mini-fidget-toys-squishy-ball-fidget-toy-for-stress-anxiety-focus-adhd-autism": 1797883694.3708184,
+  "Jukupop|needoh®-classic-groovy-glob-sensory-stress-ball": 1798713061.17223,
   "Jukupop|needoh®-nice-cream-cone-sensory-squishy-fidget-toy": 1797601635.1398046,
   "Jukupop|needoh®-nice-sicle": 1798667623.4660563,
   "Jukupop|speks-gump-christmas-tree": 1796982196.3547282,
@@ -1011,7 +1012,11 @@
    "56442624016708": 1797883694.3708184
   },
   "Jukupop|needoh®-classic-groovy-glob-sensory-stress-ball": {
-   "58075434254660": 1798661790.7735782
+   "58075434254660": 1798661790.7735782,
+   "58075434287428": 1798713061.17223,
+   "58075434320196": 1798713061.17223,
+   "58075434352964": 1798713061.17223,
+   "58075434385732": 1798713061.17223
   },
   "Jukupop|needoh®-nice-cream-cone-sensory-squishy-fidget-toy": {
    "57991083721028": 1797601330.4756186,
@@ -6343,14 +6348,8 @@
    "url": "https://jukupop.com/products/needoh-teenie-swirl-multipack-mini-stress-balls-sensory-toy-pack"
   },
   "Jukupop|needoh®-classic-groovy-glob-sensory-stress-ball": {
-   "available": true,
-   "checkout": "https://jukupop.com/cart/58075434287428:1",
-   "options": {
-    "58075434287428": "Purple",
-    "58075434320196": "pink",
-    "58075434352964": "Blue",
-    "58075434385732": "Orange"
-   },
+   "available": false,
+   "options": {},
    "price": "£6.99",
    "title": "NeeDoh® Classic Groovy Glob Sensory Stress Ball",
    "url": "https://jukupop.com/products/needoh®-classic-groovy-glob-sensory-stress-ball"
