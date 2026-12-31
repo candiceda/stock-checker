@@ -582,6 +582,7 @@
   "Scribbler|needoh-nice-cube-swirl-rt9817": 1797529782.8269658,
   "Scribbler|sploot-splat-needoh": 1796983943.6203384,
   "Scribbler|teenie-needoh-fuzz-ball": 1797522147.1008122,
+  "Teddy's Trove|schylling-gum-ball-squeeze-ball": 1798707373.978395,
   "The Dyslexia Shop|color-changing-needoh": 1798147265.5513148,
   "The Dyslexia Shop|needoh": 1797851753.5998323,
   "The Dyslexia Shop|needoh-color-change-cube": 1797953893.2728832,
@@ -1094,6 +1095,9 @@
   },
   "TDMM Family|needoh-nice-cube": {
    "57953141358936": 1797505639.9773486
+  },
+  "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
+   "51111778386184": 1798707373.978395
   },
   "The Dyslexia Shop|color-changing-needoh": {
    "57024578716030": 1798147265.5513148
@@ -7933,11 +7937,8 @@
    "url": "https://teddystrove.co.uk/products/schylling-glow-in-the-dark-nee-doh"
   },
   "Teddy's Trove|schylling-gum-ball-squeeze-ball": {
-   "available": true,
-   "checkout": "https://teddystrove.co.uk/cart/51111778386184:1",
-   "options": {
-    "51111778386184": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£9.99",
    "title": "Schylling Gum Ball Nee Doh Squeeze Ball",
    "url": "https://teddystrove.co.uk/products/schylling-gum-ball-squeeze-ball"
