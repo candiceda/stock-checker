@@ -3,6 +3,9 @@
   "listing|Jukupop|needoh® classic groovy glob sensory stress ball": 1798656994.4454741,
   "listing|Roskai|needoh nice-sicle squishy sensory fidget": 1798665355.9753842,
   "stock|Be More Geek|fuzz ball wonder waves needoh": 1798718773.0923107,
+  "stock|Be More Geek|teenie needoh": 1798718898.9313343,
+  "stock|Be More Geek|teenie singles needoh assortment": 1798718899.0399678,
+  "stock|Be More Geek|teenie singles nice ice baby needoh": 1798718898.9805894,
   "stock|Bigjigs Toys|needoh gumdrop super solid squish sweet themed hard squeeze fidget toy": 1798702192.9515197,
   "stock|Bigjigs Toys|needoh jelly-squish super solid squish jellyfish fidget toy": 1798620760.4791036,
   "stock|Chocoloons|needoh nice-icle squishy": 1798652770.429333,
@@ -101,7 +104,10 @@
    "nice-cube-needoh-stress-toy-g99304",
    "teenie-needoh-cool-cats-fidget-toy-g99303",
    "world-s-smallest-nee-doh",
-   "fuzz-ball-wonder-waves-needoh"
+   "fuzz-ball-wonder-waves-needoh",
+   "teenie-needoh",
+   "teenie-singles-nice-ice-baby-needoh",
+   "teenie-singles-needoh-assortment"
   ],
   "Beanie Games": [],
   "Bigjigs Toys": [
@@ -1470,12 +1476,42 @@
    "title": "Nice Cube Needoh Stress Toy",
    "url": "https://www.bemoregeek.co.uk/products/nice-cube-needoh-stress-toy-g99304"
   },
+  "Be More Geek|teenie-needoh": {
+   "available": true,
+   "checkout": "https://www.bemoregeek.co.uk/cart/66884075094365:1",
+   "options": {
+    "66884075094365": "New"
+   },
+   "price": "£3.50",
+   "title": "Teenie Needoh",
+   "url": "https://www.bemoregeek.co.uk/products/teenie-needoh"
+  },
   "Be More Geek|teenie-needoh-cool-cats-fidget-toy-g99303": {
    "available": false,
    "options": {},
    "price": "£6.50",
    "title": "Teenie Needoh Cool Cats Fidget Toy",
    "url": "https://www.bemoregeek.co.uk/products/teenie-needoh-cool-cats-fidget-toy-g99303"
+  },
+  "Be More Geek|teenie-singles-needoh-assortment": {
+   "available": true,
+   "checkout": "https://www.bemoregeek.co.uk/cart/66884075159901:1",
+   "options": {
+    "66884075159901": "New"
+   },
+   "price": "£2.00",
+   "title": "Teenie Singles Needoh Assortment",
+   "url": "https://www.bemoregeek.co.uk/products/teenie-singles-needoh-assortment"
+  },
+  "Be More Geek|teenie-singles-nice-ice-baby-needoh": {
+   "available": true,
+   "checkout": "https://www.bemoregeek.co.uk/cart/66884075127133:1",
+   "options": {
+    "66884075127133": "New"
+   },
+   "price": "£3.00",
+   "title": "Teenie Singles Nice Ice Baby Needoh",
+   "url": "https://www.bemoregeek.co.uk/products/teenie-singles-nice-ice-baby-needoh"
   },
   "Be More Geek|world-s-smallest-nee-doh": {
    "available": false,
@@ -7504,7 +7540,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£7.77",
+   "price": "£7.76",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -7518,7 +7554,7 @@
   "Scribbler|needoh-candy-swirl-nice-cube": {
    "available": false,
    "options": {},
-   "price": "£9.07",
+   "price": "£9.06",
    "title": "NeeDoh Candy Swirl Nice Cube",
    "url": "https://www.scribbler.com/products/needoh-candy-swirl-nice-cube"
   },
@@ -7532,14 +7568,14 @@
   "Scribbler|needoh-nice-cube-stress-ball": {
    "available": false,
    "options": {},
-   "price": "£10.37",
+   "price": "£10.36",
    "title": "NeeDoh Nice Cube Stress Ball",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-stress-ball"
   },
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£11.66",
+   "price": "£11.65",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
@@ -7553,21 +7589,21 @@
   "Scribbler|super-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£19.45",
+   "price": "£19.43",
    "title": "Super Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/super-needoh-fuzz-ball"
   },
   "Scribbler|teenie-needoh-cool-cats": {
    "available": false,
    "options": {},
-   "price": "£9.07",
+   "price": "£9.06",
    "title": "Teenie Needoh Cool Cats",
    "url": "https://www.scribbler.com/products/teenie-needoh-cool-cats"
   },
   "Scribbler|teenie-needoh-fuzz-ball": {
    "available": false,
    "options": {},
-   "price": "£10.37",
+   "price": "£10.36",
    "title": "Teenie Needoh Fuzz Ball",
    "url": "https://www.scribbler.com/products/teenie-needoh-fuzz-ball"
   },
