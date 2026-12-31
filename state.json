@@ -17,6 +17,7 @@
   "stock|Jukupop|needoh teenie fuzz ball (3 pack)- mini fuzzy sensory toy": 1798575511.7825232,
   "stock|Jukupop|needoh® classic groovy glob sensory stress ball": 1798661381.1182983,
   "stock|Jukupop|needoh® nice-sicle": 1798661346.899756,
+  "stock|Learning Space|needoh niceberg – jumbo ice cube fidget toy": 1798721971.0828326,
   "stock|Roskai|needoh nice-sicle squishy sensory fidget": 1798665700.414107,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1798632404.3510642,
   "stock|The Kid Collective|needoh niceberg glitter & glow": 1798558611.6684334
@@ -452,11 +453,11 @@
  },
  "full_scan_slot": 999289,
  "last_checked": {
-  "Austins": 1798721501.0416353,
-  "Hobbycraft": 1798721501.0414093,
-  "John Lewis": 1798721501.041403,
-  "Toytown": 1798721501.0404847,
-  "Urban Outfitters": 1798721501.0411625
+  "Austins": 1798721971.4497614,
+  "Hobbycraft": 1798721971.0827928,
+  "John Lewis": 1798721971.0827856,
+  "Toytown": 1798721971.0815613,
+  "Urban Outfitters": 1798721971.0824323
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -575,7 +576,6 @@
   "Jukupop|speks-gump-christmas-tree": 1796982196.3547282,
   "Jukupop|teenie-needoh-cool-cats-fidget-toy-set-pack-of-3-sensory-toy": 1797329176.2333179,
   "Jukupop|teenie-needoh-pack-of-3-squishy-fidget-sensory-balls-for-stress-relief": 1797972301.436939,
-  "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": 1796870438.7970104,
   "Plush Paradise|needoh-dream-drop-sensory-fidget-toy": 1797010589.8961005,
   "Plush Paradise|needoh-peace-ocake-sensory-fidget-toy-x1-supplied-style-picked-at-random-limited-to-3-per-customer-duplicates-may-occur-copy": 1798144082.028395,
   "Rainbow Nation|needoh-nice-cube": 1797768106.9627583,
@@ -1043,9 +1043,6 @@
   },
   "Jukupop|teenie-needoh-pack-of-3-squishy-fidget-sensory-balls-for-stress-relief": {
    "54399978733892": 1797972301.436939
-  },
-  "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": {
-   "55704737350016": 1796870438.7970104
   },
   "Plush Paradise|needoh-dream-drop-sensory-fidget-toy": {
    "68302720958845": 1797010589.8961005,
@@ -6604,8 +6601,11 @@
    "url": "https://learningspace.co.uk/products/needoh-nice-cube-swirl-fidget-toy"
   },
   "Learning Space|needoh-niceberg-jumbo-ice-cube-fidget-toy": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://learningspace.co.uk/cart/55704737350016:1",
+   "options": {
+    "55704737350016": "Default Title"
+   },
    "price": "£12.99",
    "title": "NeeDoh Niceberg – Jumbo Ice Cube Fidget Toy",
    "url": "https://learningspace.co.uk/products/needoh-niceberg-jumbo-ice-cube-fidget-toy"
