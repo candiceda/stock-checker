@@ -14,9 +14,7 @@
   "stock|Jukupop|needoh® nice-sicle": 1798661346.899756,
   "stock|Roskai|needoh nice-sicle squishy sensory fidget": 1798665700.414107,
   "stock|Teddy's Trove|schylling gum ball nee doh squeeze ball": 1798632404.3510642,
-  "stock|The Kid Collective|needoh jelly squish": 1798540342.5708716,
-  "stock|The Kid Collective|needoh niceberg glitter & glow": 1798558611.6684334,
-  "stock|The Kid Collective|needoh teenie nice ice baby": 1798540342.460478
+  "stock|The Kid Collective|needoh niceberg glitter & glow": 1798558611.6684334
  },
  "baselined": [
   "Bigjigs Toys",
@@ -443,7 +441,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 999284,
+ "full_scan_slot": 999285,
  "last_checked": {
   "Austins": 1798712915.893832,
   "Hobbycraft": 1798712915.8935199,
