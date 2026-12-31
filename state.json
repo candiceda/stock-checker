@@ -452,14 +452,15 @@
  },
  "full_scan_slot": 999288,
  "last_checked": {
-  "Austins": 1798718649.6888788,
-  "Hobbycraft": 1798718649.6886082,
-  "John Lewis": 1798718649.6885934,
-  "Toytown": 1798718649.6872704,
-  "Urban Outfitters": 1798718649.6881976
+  "Austins": 1798719117.0452738,
+  "Hobbycraft": 1798719117.044886,
+  "John Lewis": 1798719117.0448751,
+  "Toytown": 1798719117.0432937,
+  "Urban Outfitters": 1798719117.0444312
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
+  "Be More Geek|fuzz-ball-wonder-waves-needoh": 1798719117.0443532,
   "Bigjigs Toys|jelly-squish-needoh-rtsyjsnd": 1798661790.7732944,
   "Bigjigs Toys|needoh-gumdrop": 1798702433.9280076,
   "Bigjigs Toys|needoh-nice-cube": 1797002506.5086248,
@@ -621,6 +622,9 @@
  "opt_gone": {
   "Ali's Sensory Boxes|peace-o-cake": {
    "55962190512466": 1797356985.2766032
+  },
+  "Be More Geek|fuzz-ball-wonder-waves-needoh": {
+   "66884075192669": 1798719117.0443532
   },
   "Bigjigs Toys|jelly-squish-needoh-rtsyjsnd": {
    "56669314351477": 1798661790.7732944
@@ -1439,11 +1443,8 @@
    "url": "https://www.alissensoryboxes.com/products/teenie-nice-ice-baby-needoh"
   },
   "Be More Geek|fuzz-ball-wonder-waves-needoh": {
-   "available": true,
-   "checkout": "https://www.bemoregeek.co.uk/cart/66884075192669:1",
-   "options": {
-    "66884075192669": "New"
-   },
+   "available": false,
+   "options": {},
    "price": "£5.50",
    "title": "Fuzz Ball Wonder Waves Needoh",
    "url": "https://www.bemoregeek.co.uk/products/fuzz-ball-wonder-waves-needoh"
