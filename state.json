@@ -15,6 +15,7 @@
   "stock|Funhouse Toys|needoh jelly squish - pink, blue or purple": 1798653886.5610158,
   "stock|Funhouse Toys|needoh nice-sicle squish - one picked at random (colours vary)": 1798582248.260547,
   "stock|JKDIRECT|needoh nice cream cone - random colour": 1798738198.7546926,
+  "stock|JKDIRECT|needoh nice lump of coal - us exclusive": 1798748644.7222128,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798718773.0144317,
   "stock|Jukupop|needoh nice berg 3.5\" - swirl - glitter & glow - jumbo nice cube blue - sensory squishy fidget toy for stress relief": 1798661346.7034662,
   "stock|Jukupop|needoh® classic groovy glob sensory stress ball": 1798661381.1182983,
@@ -452,11 +453,11 @@
  },
  "full_scan_slot": 999304,
  "last_checked": {
-  "Austins": 1798748186.617033,
-  "Hobbycraft": 1798748186.616583,
-  "John Lewis": 1798748186.616563,
-  "Toytown": 1798748186.614573,
-  "Urban Outfitters": 1798748186.6160228
+  "Austins": 1798748644.7930121,
+  "Hobbycraft": 1798748644.7926786,
+  "John Lewis": 1798748644.792664,
+  "Toytown": 1798748644.7202394,
+  "Urban Outfitters": 1798748644.72182
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -536,7 +537,6 @@
   "JKDIRECT|needoh-nice-cube-blue": 1797779047.9898224,
   "JKDIRECT|needoh-nice-cube-glow-random-colours": 1797174611.705489,
   "JKDIRECT|needoh-nice-ice-baby-4-pack": 1797552074.1735651,
-  "JKDIRECT|needoh-nice-lump-of-coal-us-exclusive": 1798632532.788133,
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": 1797275922.5305865,
   "JKDIRECT|needoh-squisher-the-reindoh-bundle-w-sticker-pack-blue": 1797628497.6251087,
   "JKDIRECT|needoh-stack-pack-pink-us-exclusive": 1797609671.2803245,
@@ -900,9 +900,6 @@
   },
   "JKDIRECT|needoh-nice-ice-baby-4-pack": {
    "55652007575879": 1797552074.1735651
-  },
-  "JKDIRECT|needoh-nice-lump-of-coal-us-exclusive": {
-   "56323608084807": 1798632532.788133
   },
   "JKDIRECT|needoh-snowball-crunch-bundle-w-sticker-pack": {
    "55392445497671": 1797275922.5305865
@@ -5474,8 +5471,11 @@
    "url": "https://jkdirectstore.com/products/needoh-nice-ice-baby-pink-bundle-4-items"
   },
   "JKDIRECT|needoh-nice-lump-of-coal-us-exclusive": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://jkdirectstore.com/cart/56323608084807:1",
+   "options": {
+    "56323608084807": "Default Title"
+   },
    "price": "£65.00",
    "title": "NeeDoh Nice Lump Of Coal - US Exclusive",
    "url": "https://jkdirectstore.com/products/needoh-nice-lump-of-coal-us-exclusive"
