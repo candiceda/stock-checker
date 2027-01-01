@@ -453,11 +453,11 @@
  },
  "full_scan_slot": 999332,
  "last_checked": {
-  "Austins": 1798798746.7453437,
-  "Hobbycraft": 1798798746.745153,
-  "John Lewis": 1798798746.7451482,
-  "Toytown": 1798798746.743913,
-  "Urban Outfitters": 1798798746.7448618
+  "Austins": 1798799202.2495656,
+  "Hobbycraft": 1798799202.2493644,
+  "John Lewis": 1798799202.2493594,
+  "Toytown": 1798799202.248258,
+  "Urban Outfitters": 1798799202.2490637
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -1072,6 +1072,7 @@
    "68241251893563": 1797459523.3104208
   },
   "Roskai|needoh-nice-slice": {
+   "68455935803707": 1798799202.248326,
    "68455935836475": 1798677623.0506904
   },
   "Roskai|needoh-peace-o-cake-sensory-fidget": {
@@ -7321,9 +7322,8 @@
   },
   "Roskai|needoh-nice-slice": {
    "available": true,
-   "checkout": "https://roskai.com/cart/68455935803707:1",
+   "checkout": "https://roskai.com/cart/68455935869243:1",
    "options": {
-    "68455935803707": "orangey pink",
     "68455935869243": "pink at bottom"
    },
    "price": "£7.99",
