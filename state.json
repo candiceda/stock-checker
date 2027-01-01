@@ -13,6 +13,7 @@
   "stock|Chocoloons|needoh sploot splat squishy fidget toy - 2 pack": 1798652770.1873438,
   "stock|Funhouse Toys|needoh glitter and glow nice berg - choice of 3 colours": 1798733311.408849,
   "stock|Funhouse Toys|needoh jelly squish - pink, blue or purple": 1798653886.5610158,
+  "stock|Funhouse Toys|needoh nice cream cone 3 pack - one of each colour": 1798788310.480308,
   "stock|JKDIRECT|needoh nice cream cone - random colour": 1798738198.7546926,
   "stock|JKDIRECT|needoh nice lump of coal - us exclusive": 1798748644.7222128,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798718773.0144317,
@@ -452,11 +453,11 @@
  },
  "full_scan_slot": 999326,
  "last_checked": {
-  "Austins": 1798787841.3546636,
-  "Hobbycraft": 1798787841.3544986,
-  "John Lewis": 1798787841.3544924,
-  "Toytown": 1798787841.353473,
-  "Urban Outfitters": 1798787841.3542411
+  "Austins": 1798788310.75021,
+  "Hobbycraft": 1798788310.7499905,
+  "John Lewis": 1798788310.7499816,
+  "Toytown": 1798788310.4796295,
+  "Urban Outfitters": 1798788310.7496157
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -497,7 +498,6 @@
   "Funhouse Toys|needoh-glitter-and-glow-nice-berg-choice-of-3-colours": 1798733535.031941,
   "Funhouse Toys|needoh-jelly-squish-pink-blue-or-purple": 1798664633.5140996,
   "Funhouse Toys|needoh-nice-berg-swirl-fidget-toy-squish": 1797801721.299034,
-  "Funhouse Toys|needoh-nice-cream-cone-3-pack-one-of-each-colour": 1797723106.9588282,
   "Funhouse Toys|needoh-nice-cream-squishy-fidget-toy-one-colour-picked-at-random": 1797980251.0890803,
   "Funhouse Toys|needoh-sploot-splat-3-pack": 1797786825.0502017,
   "Funhouse Toys|needoh-swirl-cube-set-of-4": 1798278407.360633,
@@ -742,9 +742,6 @@
    "61170979963225": 1797801475.415383,
    "61170979995993": 1797801721.299034,
    "61170980028761": 1797801133.68691
-  },
-  "Funhouse Toys|needoh-nice-cream-cone-3-pack-one-of-each-colour": {
-   "61195523916121": 1797723106.9588282
   },
   "Funhouse Toys|needoh-nice-cream-squishy-fidget-toy-one-colour-picked-at-random": {
    "61058977956185": 1797980251.0890803
@@ -3160,8 +3157,11 @@
    "url": "https://funhousetoys.co.uk/products/needoh-nice-cream-cone"
   },
   "Funhouse Toys|needoh-nice-cream-cone-3-pack-one-of-each-colour": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funhousetoys.co.uk/cart/61195523916121:1",
+   "options": {
+    "61195523916121": "Default Title"
+   },
    "price": "£27.99",
    "title": "NeeDoh Nice Cream Cone 3 PACK - One of Each Colour",
    "url": "https://funhousetoys.co.uk/products/needoh-nice-cream-cone-3-pack-one-of-each-colour"
