@@ -445,11 +445,11 @@
  },
  "full_scan_slot": 999358,
  "last_checked": {
-  "Austins": 1798844490.9813511,
-  "Hobbycraft": 1798844490.9811835,
-  "John Lewis": 1798844490.9811778,
-  "Toytown": 1798844490.9802928,
-  "Urban Outfitters": 1798844490.980968
+  "Austins": 1798844980.6572769,
+  "Hobbycraft": 1798844980.6570182,
+  "John Lewis": 1798844980.657009,
+  "Toytown": 1798844980.6556227,
+  "Urban Outfitters": 1798844980.6565716
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -7544,7 +7544,7 @@
   "Scribbler|nee-doh-snow-crunch-stress-ball-rt6245": {
    "available": false,
    "options": {},
-   "price": "£7.75",
+   "price": "£7.74",
    "title": "Needoh Snow Crunch Stress Ball",
    "url": "https://www.scribbler.com/products/nee-doh-snow-crunch-stress-ball-rt6245"
   },
@@ -7579,7 +7579,7 @@
   "Scribbler|needoh-nice-cube-swirl-rt9817": {
    "available": false,
    "options": {},
-   "price": "£11.63",
+   "price": "£11.62",
    "title": "NeeDoh Nice Cube Swirl",
    "url": "https://www.scribbler.com/products/needoh-nice-cube-swirl-rt9817"
   },
@@ -9440,5 +9440,5 @@
    "url": "https://www.urbanoutfitters.com/en-gb/shop/niceberg-needoh-cube"
   }
  },
- "saved_at": 1798843769.2103572
+ "saved_at": 1798844980.657288
 }
