@@ -445,11 +445,11 @@
  },
  "full_scan_slot": 999357,
  "last_checked": {
-  "Austins": 1798843048.8460555,
-  "Hobbycraft": 1798843048.8457372,
-  "John Lewis": 1798843048.8457253,
-  "Toytown": 1798843048.8439913,
-  "Urban Outfitters": 1798843048.8452682
+  "Austins": 1798843517.6454046,
+  "Hobbycraft": 1798843517.645087,
+  "John Lewis": 1798843517.6450615,
+  "Toytown": 1798843517.64338,
+  "Urban Outfitters": 1798843517.6445546
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -1138,6 +1138,9 @@
    "55653193580929": 1797862337.4555426,
    "55653193613697": 1797862680.7402704,
    "55653193646465": 1797862460.2955978
+  },
+  "The Fidget Works|needoh-groovy-glob": {
+   "56713917399425": 1798843517.6446707
   },
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
    "55588184326529": 1797263556.7184467
@@ -8483,7 +8486,6 @@
    "options": {
     "56713917333889": "Purple",
     "56713917366657": "Blue",
-    "56713917399425": "Green",
     "56713917432193": "Orange",
     "56713917464961": "Pink"
    },
