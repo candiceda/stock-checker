@@ -15,6 +15,7 @@
   "stock|Funhouse Toys|needoh glitter and glow nice berg - choice of 3 colours": 1798733311.408849,
   "stock|Funhouse Toys|needoh jelly squish - pink, blue or purple": 1798653886.5610158,
   "stock|Funhouse Toys|needoh nice cream cone 3 pack - one of each colour": 1798788310.480308,
+  "stock|Funky Fidgets|needoh nice cube baby": 1798809769.1702635,
   "stock|JKDIRECT|needoh nice cream cone - random colour": 1798738198.7546926,
   "stock|JKDIRECT|needoh nice lump of coal - us exclusive": 1798748644.7222128,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798718773.0144317,
@@ -516,7 +517,6 @@
   "Funky Fidgets|needoh-jelly-squish-jellyfish-with-glitter-filling": 1798282273.3640056,
   "Funky Fidgets|needoh-mello-mallo-colour-changing": 1798112652.6480596,
   "Funky Fidgets|needoh-nice-cube": 1797703693.6299388,
-  "Funky Fidgets|needoh-nice-cube-baby": 1798798544.5822592,
   "Funky Fidgets|needoh-nice-cube-glitter-glow": 1798109744.9237723,
   "Funky Fidgets|needoh-nice-cube-swirl": 1798128247.7174938,
   "Funky Fidgets|needoh-nice-sicle": 1798285241.0625713,
@@ -797,9 +797,6 @@
   },
   "Funky Fidgets|needoh-nice-cube": {
    "44893236363497": 1797703693.6299388
-  },
-  "Funky Fidgets|needoh-nice-cube-baby": {
-   "55059768213883": 1798798544.5822592
   },
   "Funky Fidgets|needoh-nice-cube-glitter-glow": {
    "55671534092667": 1798109744.9237723
@@ -3431,8 +3428,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cube"
   },
   "Funky Fidgets|needoh-nice-cube-baby": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/55059768213883:1",
+   "options": {
+    "55059768213883": "Default Title"
+   },
    "price": "£7.00",
    "title": "NeeDoh Nice Cube Baby",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cube-baby"
