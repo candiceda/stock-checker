@@ -528,6 +528,7 @@
   "JKDIRECT|needoh-groovy-fruit": 1797588793.0090678,
   "JKDIRECT|needoh-gum-drop": 1797363726.45341,
   "JKDIRECT|needoh-gummy-bear": 1797245000.5738056,
+  "JKDIRECT|needoh-hot-shots-football-rare-discontinued": 1798797940.104486,
   "JKDIRECT|needoh-hot-shots-teenie-4-pack": 1798545738.0217602,
   "JKDIRECT|needoh-knittens": 1797588920.5208297,
   "JKDIRECT|needoh-mellow-mallow": 1797591192.8446596,
@@ -870,6 +871,9 @@
   },
   "JKDIRECT|needoh-gummy-bear": {
    "55665639424327": 1797245000.5738056
+  },
+  "JKDIRECT|needoh-hot-shots-football-rare-discontinued": {
+   "55505951162695": 1798797940.104486
   },
   "JKDIRECT|needoh-hot-shots-teenie-4-pack": {
    "55646219239751": 1798545738.0217602
@@ -5323,11 +5327,8 @@
    "url": "https://jkdirectstore.com/products/needoh-gummy-bear"
   },
   "JKDIRECT|needoh-hot-shots-football-rare-discontinued": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/55505951162695:1",
-   "options": {
-    "55505951162695": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£162.00",
    "title": "NeeDoh Hot Shots Football - RARE DISCONTINUED",
    "url": "https://jkdirectstore.com/products/needoh-hot-shots-football-rare-discontinued"
