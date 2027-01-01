@@ -1084,10 +1084,6 @@
    "68241251860795": 1797459523.3104208,
    "68241251893563": 1797459523.3104208
   },
-  "Roskai|needoh-nice-slice": {
-   "68455935803707": 1798799202.248326,
-   "68455935836475": 1798677623.0506904
-  },
   "Roskai|needoh-peace-o-cake-sensory-fidget": {
    "68241248092475": 1797459523.3104224
   },
@@ -7332,8 +7328,10 @@
   },
   "Roskai|needoh-nice-slice": {
    "available": true,
-   "checkout": "https://roskai.com/cart/68455935869243:1",
+   "checkout": "https://roskai.com/cart/68455935803707:1",
    "options": {
+    "68455935803707": "orangey pink",
+    "68455935836475": "pink at top",
     "68455935869243": "pink at bottom"
    },
    "price": "£7.99",
