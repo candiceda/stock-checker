@@ -9,8 +9,10 @@
   "stock|Funhouse Toys|1 x needoh nice cream cone squishy fidget toy": 1798798061.6503232,
   "stock|Funhouse Toys|needoh glitter and glow nice berg - choice of 3 colours": 1798733311.408849,
   "stock|Funhouse Toys|needoh nice cream cone 3 pack - one of each colour": 1798788310.480308,
+  "stock|Funky Fidgets|needoh fuzz ball - wonder waves (random colour)": 1798887002.7216365,
   "stock|Funky Fidgets|needoh gumdrop": 1798810048.7401218,
   "stock|Funky Fidgets|needoh nice cube baby": 1798809769.1702635,
+  "stock|Funky Fidgets|needoh nice-sicle": 1798887002.9200058,
   "stock|JKDIRECT|needoh nice cream cone - random colour": 1798738198.7546926,
   "stock|JKDIRECT|needoh nice lump of coal - us exclusive": 1798748644.7222128,
   "stock|Jadlam Toys|needoh snow ball crunch fidget stress toy": 1798718773.0144317,
@@ -497,7 +499,6 @@
   "Funky Fidgets|needoh-cake": 1798394646.6102805,
   "Funky Fidgets|needoh-cool-cats-4pack": 1797447750.1762626,
   "Funky Fidgets|needoh-dream-drop": 1798060383.5034716,
-  "Funky Fidgets|needoh-fuzz-ball-wonder-waves": 1798480912.528206,
   "Funky Fidgets|needoh-gum-drop": 1798810174.592332,
   "Funky Fidgets|needoh-hotshot-4pack": 1798053636.7270498,
   "Funky Fidgets|needoh-jelly-squish-jellyfish-with-glitter-filling": 1798282273.3640056,
@@ -506,7 +507,6 @@
   "Funky Fidgets|needoh-nice-cube-baby": 1798813366.8201602,
   "Funky Fidgets|needoh-nice-cube-glitter-glow": 1798109744.9237723,
   "Funky Fidgets|needoh-nice-cube-swirl": 1798128247.7174938,
-  "Funky Fidgets|needoh-nice-sicle": 1798285241.0625713,
   "Funky Fidgets|needoh-tiny-fuzz": 1798540245.9825742,
   "Funkytoystore|needoh-color-change": 1797766395.5741963,
   "Funkytoystore|needoh-dream-drop-sparkle-fidget-toy": 1797074615.4305253,
@@ -767,9 +767,6 @@
   "Funky Fidgets|needoh-dream-drop": {
    "53480641954171": 1798060383.5034716
   },
-  "Funky Fidgets|needoh-fuzz-ball-wonder-waves": {
-   "55591471153531": 1798480912.528206
-  },
   "Funky Fidgets|needoh-gum-drop": {
    "45727078875369": 1798810174.592332
   },
@@ -793,9 +790,6 @@
   },
   "Funky Fidgets|needoh-nice-cube-swirl": {
    "55512488870267": 1798128247.7174938
-  },
-  "Funky Fidgets|needoh-nice-sicle": {
-   "56642696053115": 1798285241.0625713
   },
   "Funky Fidgets|needoh-tiny-fuzz": {
    "56240483205499": 1798540245.9825742,
@@ -3365,8 +3359,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-dream-drop"
   },
   "Funky Fidgets|needoh-fuzz-ball-wonder-waves": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/55591471153531:1",
+   "options": {
+    "55591471153531": "Default Title"
+   },
    "price": "£11.00",
    "title": "NeeDoh Fuzz Ball - Wonder Waves (random colour)",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-fuzz-ball-wonder-waves"
@@ -3438,8 +3435,11 @@
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-cube-swirl"
   },
   "Funky Fidgets|needoh-nice-sicle": {
-   "available": false,
-   "options": {},
+   "available": true,
+   "checkout": "https://funkyfidgetsshop.co.uk/cart/56642696053115:1",
+   "options": {
+    "56642696053115": "Default Title"
+   },
    "price": "£11.00",
    "title": "NeeDoh Nice-sicle",
    "url": "https://funkyfidgetsshop.co.uk/products/needoh-nice-sicle"
