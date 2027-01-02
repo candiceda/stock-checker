@@ -445,11 +445,11 @@
  },
  "full_scan_slot": 999384,
  "last_checked": {
-  "Austins": 1798891046.3837812,
-  "Hobbycraft": 1798891046.3834198,
-  "John Lewis": 1798891046.3834078,
-  "Toytown": 1798891046.3818614,
-  "Urban Outfitters": 1798891046.3829772
+  "Austins": 1798891551.7003586,
+  "Hobbycraft": 1798891551.7001507,
+  "John Lewis": 1798891551.7001433,
+  "Toytown": 1798891551.6991026,
+  "Urban Outfitters": 1798891551.6998608
  },
  "oos_since": {
   "Ali's Sensory Boxes|peace-o-cake": 1797356985.2766032,
@@ -539,6 +539,7 @@
   "JKDIRECT|needoh-stack-pack-pink-us-exclusive": 1797609671.2803245,
   "JKDIRECT|needoh-sugar-skull-cats": 1797552074.1735299,
   "JKDIRECT|needoh-super-fuzzball": 1798571819.6363063,
+  "JKDIRECT|needoh-super-groovy-glob-random-colour": 1798891551.7000606,
   "JKDIRECT|needoh-swirl-4-pack": 1797242640.4658148,
   "JKDIRECT|needoh-swirl-pink-white-black-purple": 1797023013.2753413,
   "JKDIRECT|needoh-teenie-cool-cats-3-pack": 1797267983.6038742,
@@ -928,6 +929,9 @@
    "55500721291591": 1797428364.028126,
    "55500721324359": 1797723324.2439747,
    "55500721357127": 1798571819.6363063
+  },
+  "JKDIRECT|needoh-super-groovy-glob-random-colour": {
+   "56050194579783": 1798891551.7000606
   },
   "JKDIRECT|needoh-swirl-4-pack": {
    "55286519267655": 1797242640.4658148
@@ -5610,11 +5614,8 @@
    "url": "https://jkdirectstore.com/products/needoh-super-fuzzball"
   },
   "JKDIRECT|needoh-super-groovy-glob-random-colour": {
-   "available": true,
-   "checkout": "https://jkdirectstore.com/cart/56050194579783:1",
-   "options": {
-    "56050194579783": "Default Title"
-   },
+   "available": false,
+   "options": {},
    "price": "£46.00",
    "title": "NeeDoh Super Groovy Glob - Random Colour",
    "url": "https://jkdirectstore.com/products/needoh-super-groovy-glob-random-colour"
