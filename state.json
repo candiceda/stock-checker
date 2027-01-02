@@ -440,7 +440,7 @@
   },
   "Waterstones": 2
  },
- "full_scan_slot": 999384,
+ "full_scan_slot": 999385,
  "last_checked": {
   "Austins": 1798892966.763499,
   "Hobbycraft": 1798892966.7631428,
@@ -1129,6 +1129,7 @@
    "55653193646465": 1797862460.2955978
   },
   "The Fidget Works|needoh-groovy-glob": {
+   "56713917366657": 1798893121.2325656,
    "56713917399425": 1798843517.6446707
   },
   "The Fidget Works|needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget": {
@@ -8482,7 +8483,6 @@
    "checkout": "https://thefidgetworks.co.uk/cart/56713917333889:1",
    "options": {
     "56713917333889": "Purple",
-    "56713917366657": "Blue",
     "56713917432193": "Orange",
     "56713917464961": "Pink"
    },
